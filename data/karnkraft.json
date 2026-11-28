@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T16:16Z",
+ "uppdaterad": "2026-11-28T17:16Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -64,6 +64,18 @@
   }
  ],
  "avbrott": [
+  {
+   "namn": "Olkiluoto 1",
+   "typ": "planerat",
+   "start": "2026-11-30T07:00Z",
+   "slut": "2026-12-02T04:00Z",
+   "nominell_mw": 890.0,
+   "tillganglig_mw": 465.0,
+   "orsak": "Repair",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "FI"
+  },
   {
    "namn": "Olkiluoto 2",
    "typ": "planerat",
