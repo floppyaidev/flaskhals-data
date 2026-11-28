@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T15:59Z",
+ "uppdaterad": "2026-11-28T16:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3085,16 +3085,6 @@
      "orsak": null
     },
     {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 335.0,
-     "status": "begransad",
-     "slut": "2026-11-28T16:00Z",
-     "typ": "planerat",
-     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
-    },
-    {
      "namn": "GuD Dormagen",
      "kraftslag": "gas",
      "mw": 562,
@@ -3121,16 +3111,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Merkur Offshore GmbH",
-     "kraftslag": "vind_hav",
-     "mw": 396,
-     "tillganglig_mw": 265.0,
-     "status": "begransad",
-     "slut": "2026-11-28T16:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3230,6 +3210,13 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 725,
      "status": "drift"
     },
     {
@@ -3363,6 +3350,13 @@
      "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Merkur Offshore GmbH",
+     "kraftslag": "vind_hav",
+     "mw": 396,
+     "tillganglig_mw": 396,
      "status": "drift"
     },
     {
