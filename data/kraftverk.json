@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T15:29Z",
+ "uppdaterad": "2026-11-28T15:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2263,6 +2263,17 @@
    "produktion_tid": "2026-11-23T15:15Z",
    "verk": [
     {
+     "namn": "Olkiluoto 3",
+     "kraftslag": "karnkraft",
+     "mw": 1600,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T01:00Z",
+     "typ": "oplanerat",
+     "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
+     "produktion_mw": 1574
+    },
+    {
      "namn": "Vuosaari",
      "kraftslag": "gas",
      "mw": 480,
@@ -2283,17 +2294,6 @@
      "typ": "planerat",
      "orsak": "Yearly maintenance break.",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Olkiluoto 3",
-     "kraftslag": "karnkraft",
-     "mw": 1600,
-     "tillganglig_mw": 100.0,
-     "status": "begransad",
-     "slut": "2026-11-29T23:00Z",
-     "typ": "oplanerat",
-     "orsak": "OL3 net power output is limited to approximately 440 MW due to fault investigation until 30 November 2026 at 01:00.\nShort test is performed at approximately 100",
-     "produktion_mw": 1574
     },
     {
      "namn": "Olkiluoto 2",
@@ -2665,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-28T11:45Z",
+   "produktion_tid": "2026-11-28T14:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2681,7 +2681,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 177
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
