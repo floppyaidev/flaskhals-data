@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T16:29Z",
+ "uppdaterad": "2026-11-28T16:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2761,7 +2761,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-27T14:00Z",
+   "produktion_tid": "2026-11-27T16:30Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2844,16 +2844,6 @@
   "DE": {
    "produktion_tid": null,
    "verk": [
-    {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-28T16:30Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
     {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
@@ -3119,6 +3109,13 @@
      "kraftslag": "brunkol",
      "mw": 2470,
      "tillganglig_mw": 2470,
+     "status": "drift"
+    },
+    {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 2197,
      "status": "drift"
     },
     {
