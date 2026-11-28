@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T18:29Z",
+ "uppdaterad": "2026-11-28T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2665,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-28T14:45Z",
+   "produktion_tid": "2026-11-28T17:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2673,7 +2673,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 162
+     "produktion_mw": 161
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2681,7 +2681,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 177
+     "produktion_mw": 148
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2873,6 +2873,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Lippendorf",
+     "kraftslag": "brunkol",
+     "mw": 1782,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T11:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Weisweiler",
@@ -3125,16 +3135,6 @@
      "orsak": null
     },
     {
-     "namn": "Merkur Offshore GmbH",
-     "kraftslag": "vind_hav",
-     "mw": 396,
-     "tillganglig_mw": 265.0,
-     "status": "begransad",
-     "slut": "2026-11-28T18:45Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3146,13 +3146,6 @@
      "kraftslag": "brunkol",
      "mw": 2197,
      "tillganglig_mw": 2197,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Lippendorf",
-     "kraftslag": "brunkol",
-     "mw": 1782,
-     "tillganglig_mw": 1782,
      "status": "drift"
     },
     {
@@ -3363,6 +3356,13 @@
      "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Merkur Offshore GmbH",
+     "kraftslag": "vind_hav",
+     "mw": 396,
+     "tillganglig_mw": 396,
      "status": "drift"
     },
     {
