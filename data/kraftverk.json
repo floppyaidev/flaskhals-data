@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T22:59Z",
+ "uppdaterad": "2026-11-28T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3038,16 +3038,6 @@
      "orsak": null
     },
     {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-28T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Offshore Windpark",
      "kraftslag": "vind_hav",
      "mw": 288,
@@ -3376,6 +3366,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3911,16 +3908,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "Turów",
-     "kraftslag": "brunkol",
-     "mw": 1830,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-28T23:00Z",
-     "typ": "planerat",
-     "orsak": "Medium-term planned overhaul"
-    },
-    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4069,6 +4056,16 @@
      "slut": "2026-12-07T11:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
+    },
+    {
+     "namn": "Turów",
+     "kraftslag": "brunkol",
+     "mw": 1830,
+     "tillganglig_mw": 103.0,
+     "status": "begransad",
+     "slut": "2026-11-29T12:30Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Baltic Power",
