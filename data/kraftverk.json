@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T20:28Z",
+ "uppdaterad": "2026-11-28T20:50Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2717,17 +2717,20 @@
    "produktion_tid": "2026-11-27T21:00Z",
    "verk": [
     {
+     "namn": "RTEC2-1",
+     "kraftslag": "gas",
+     "mw": 441,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T22:59Z",
+     "typ": "oplanerat",
+     "orsak": "CHP-2 Block-1 failure."
+    },
+    {
      "namn": "Plavinas HPP",
      "kraftslag": "stromkraft",
      "mw": 894,
      "tillganglig_mw": 894,
-     "status": "drift"
-    },
-    {
-     "namn": "RTEC2-1",
-     "kraftslag": "gas",
-     "mw": 441,
-     "tillganglig_mw": 441,
      "status": "drift"
     },
     {
