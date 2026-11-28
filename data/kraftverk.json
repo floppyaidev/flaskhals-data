@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-28T23:28Z",
+ "uppdaterad": "2026-11-28T23:47Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2717,20 +2717,17 @@
    "produktion_tid": "2026-11-27T21:00Z",
    "verk": [
     {
-     "namn": "RTEC2-1",
-     "kraftslag": "gas",
-     "mw": 441,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T22:59Z",
-     "typ": "oplanerat",
-     "orsak": "CHP-2 Block-1 failure."
-    },
-    {
      "namn": "Plavinas HPP",
      "kraftslag": "stromkraft",
      "mw": 894,
      "tillganglig_mw": 894,
+     "status": "drift"
+    },
+    {
+     "namn": "RTEC2-1",
+     "kraftslag": "gas",
+     "mw": 441,
+     "tillganglig_mw": 441,
      "status": "drift"
     },
     {
@@ -2908,16 +2905,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -3034,6 +3021,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2027-01-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Huntorf",
+     "kraftslag": "gas",
+     "mw": 321,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T09:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3163,6 +3160,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3422,13 +3426,6 @@
      "kraftslag": "vind_hav",
      "mw": 332,
      "tillganglig_mw": 332,
-     "status": "drift"
-    },
-    {
-     "namn": "Huntorf",
-     "kraftslag": "gas",
-     "mw": 321,
-     "tillganglig_mw": 321,
      "status": "drift"
     },
     {
