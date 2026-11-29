@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T18:28Z",
+ "uppdaterad": "2026-11-29T18:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -341,13 +341,20 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4576.0,
+     "tillganglig_mw": 3133.6,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
        "tillganglig_mw": 0.0,
        "nominell_mw": 2142,
        "slut": "2026-12-04T15:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Vianden",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 1294,
+       "slut": "2026-12-31T23:00Z",
        "orsak": null
       },
       {
@@ -376,6 +383,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-11-29T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Koepchenwerk",
+       "tillganglig_mw": 13.6,
+       "nominell_mw": 162,
+       "slut": "2026-11-29T21:00Z",
        "orsak": null
       }
      ],

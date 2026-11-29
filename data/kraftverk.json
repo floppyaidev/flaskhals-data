@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T18:28Z",
+ "uppdaterad": "2026-11-29T18:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2895,6 +2895,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2920,8 +2930,8 @@
      "mw": 900,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-11-30T23:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-11-29T20:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3075,6 +3085,16 @@
      "orsak": null
     },
     {
+     "namn": "Koepchenwerk",
+     "kraftslag": "pumpkraft",
+     "mw": 162,
+     "tillganglig_mw": 13.6,
+     "status": "begransad",
+     "slut": "2026-11-29T21:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3100,13 +3120,6 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3658,13 +3671,6 @@
     {
      "namn": "HKW Halle Dieselstraße",
      "kraftslag": "gas",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift"
-    },
-    {
-     "namn": "Koepchenwerk",
-     "kraftslag": "pumpkraft",
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
@@ -4484,7 +4490,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-11-27T22:30Z",
+   "produktion_tid": "2026-11-28T22:00Z",
    "verk": [
     {
      "namn": "Velsen",
@@ -4593,7 +4599,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 904
+     "produktion_mw": 0
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4622,7 +4628,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 717
+     "produktion_mw": 718
     },
     {
      "namn": "Diemen",
@@ -4651,7 +4657,7 @@
      "mw": 485,
      "tillganglig_mw": 485,
      "status": "drift",
-     "produktion_mw": 483
+     "produktion_mw": 484
     },
     {
      "namn": "FLEVO 5",
@@ -4659,7 +4665,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 494
+     "produktion_mw": 132
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4674,7 +4680,7 @@
      "mw": 443,
      "tillganglig_mw": 443,
      "status": "drift",
-     "produktion_mw": 442
+     "produktion_mw": 0
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4724,7 +4730,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 366
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 5",
@@ -4732,7 +4738,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 370
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 4",
@@ -4740,7 +4746,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 373
+     "produktion_mw": 0
     },
     {
      "namn": "Delesto 2",
@@ -4756,7 +4762,7 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift",
-     "produktion_mw": 215
+     "produktion_mw": 211
     },
     {
      "namn": "Merwedekanaal 12",
@@ -4764,7 +4770,7 @@
      "mw": 225,
      "tillganglig_mw": 225,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 0
     },
     {
      "namn": "RoCa",
@@ -4815,7 +4821,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 118
+     "produktion_mw": 78
     },
     {
      "namn": "PERGEN 2",
@@ -4823,7 +4829,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 119
+     "produktion_mw": 71
     },
     {
      "namn": "Prinses Alexia Windpark",
