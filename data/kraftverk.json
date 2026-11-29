@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T17:59Z",
+ "uppdaterad": "2026-11-29T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3025,16 +3025,6 @@
      "orsak": null
     },
     {
-     "namn": "KMW_GENERATION",
-     "kraftslag": "gas",
-     "mw": 870,
-     "tillganglig_mw": 11.0,
-     "status": "begransad",
-     "slut": "2026-11-29T18:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3131,6 +3121,13 @@
      "kraftslag": "vind_hav",
      "mw": 900,
      "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "KMW_GENERATION",
+     "kraftslag": "gas",
+     "mw": 870,
+     "tillganglig_mw": 870,
      "status": "drift"
     },
     {
