@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T16:29Z",
+ "uppdaterad": "2026-11-29T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2665,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-29T12:45Z",
+   "produktion_tid": "2026-11-29T15:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2681,7 +2681,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 168
+     "produktion_mw": 154
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3035,6 +3035,26 @@
      "orsak": null
     },
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 493.0,
+     "status": "begransad",
+     "slut": "2026-11-29T17:46Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Irsching",
+     "kraftslag": "gas",
+     "mw": 1422,
+     "tillganglig_mw": 380.0,
+     "status": "begransad",
+     "slut": "2026-11-30T17:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3102,13 +3122,6 @@
      "status": "drift"
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 2197,
-     "status": "drift"
-    },
-    {
      "namn": "KW Lippendorf",
      "kraftslag": "brunkol",
      "mw": 1782,
@@ -3120,13 +3133,6 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
-     "status": "drift"
-    },
-    {
-     "namn": "Irsching",
-     "kraftslag": "gas",
-     "mw": 1422,
-     "tillganglig_mw": 1422,
      "status": "drift"
     },
     {
