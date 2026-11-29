@@ -1,27 +1,109 @@
 {
- "uppdaterad": "2026-11-29T06:48Z",
+ "uppdaterad": "2026-11-29T07:47Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-11-29T06:30Z",
-  "SE2": "2026-11-29T06:30Z",
-  "SE3": "2026-11-29T06:30Z",
-  "SE4": "2026-11-29T06:30Z",
-  "NO1": "2026-11-29T06:30Z",
-  "NO2": "2026-11-29T06:30Z",
-  "NO3": "2026-11-29T06:30Z",
-  "NO4": "2026-11-29T06:30Z",
-  "NO5": "2026-11-29T06:30Z",
-  "DK1": "2026-11-29T06:30Z",
-  "DK2": "2026-11-29T06:30Z",
-  "FI": "2026-11-29T06:30Z",
-  "EE": "2026-11-29T06:30Z",
-  "LV": "2026-11-29T06:30Z",
-  "LT": "2026-11-29T06:30Z",
-  "DE": "2026-11-29T06:30Z",
-  "PL": "2026-11-29T06:30Z",
-  "NL": "2026-11-29T05:30Z"
+  "SE1": "2026-11-29T07:30Z",
+  "SE2": "2026-11-29T07:30Z",
+  "SE3": "2026-11-29T07:30Z",
+  "SE4": "2026-11-29T07:30Z",
+  "NO1": "2026-11-29T07:30Z",
+  "NO2": "2026-11-29T07:30Z",
+  "NO3": "2026-11-29T07:30Z",
+  "NO4": "2026-11-29T07:30Z",
+  "NO5": "2026-11-29T07:30Z",
+  "DK1": "2026-11-29T07:30Z",
+  "DK2": "2026-11-29T07:30Z",
+  "FI": "2026-11-29T07:30Z",
+  "EE": "2026-11-29T07:30Z",
+  "LV": "2026-11-29T07:30Z",
+  "LT": "2026-11-29T07:30Z",
+  "DE": "2026-11-29T07:30Z",
+  "PL": "2026-11-29T07:30Z",
+  "NL": "2026-11-29T07:30Z"
  },
  "zoner": {
+  "NL": [
+   {
+    "namn": "Hollandse Kust West VI",
+    "typ": "planerat",
+    "start": "2026-11-20T07:30Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 760.0,
+    "tillganglig_mw": 156.0,
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "Hemweg",
+    "typ": "planerat",
+    "start": "2026-08-28T08:00Z",
+    "slut": "2026-12-18T23:00Z",
+    "nominell_mw": 440.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 6",
+    "typ": "planerat",
+    "start": "2026-10-08T05:00Z",
+    "slut": "2026-12-13T23:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 3",
+    "typ": "planerat",
+    "start": "2026-11-18T18:00Z",
+    "slut": "2026-11-30T23:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-11-27T19:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2025-12-31T23:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2027-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Hollandse Kust Zuid",
+    "typ": "planerat",
+    "start": "2026-11-29T07:30Z",
+    "slut": "2026-11-29T15:30Z",
+    "nominell_mw": 1420.0,
+    "tillganglig_mw": 1408.0,
+    "orsak": null,
+    "kraftslag": "vind_hav"
+   }
+  ],
   "SE1": [
    {
     "namn": "Messaure",
@@ -100,6 +182,16 @@
     "nominell_mw": 310.0,
     "tillganglig_mw": 0.0,
     "orsak": "Repair fine water leak",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "planerat",
+    "start": "2026-11-30T07:00Z",
+    "slut": "2026-12-02T07:00Z",
+    "nominell_mw": 175.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Preparation for efficiency measurement",
     "kraftslag": "vattenkraft"
    },
    {
@@ -281,6 +373,16 @@
     "nominell_mw": 1600.0,
     "tillganglig_mw": 0.0,
     "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
+    "kraftslag": "karnkraft"
+   },
+   {
+    "namn": "Olkiluoto 1",
+    "typ": "planerat",
+    "start": "2026-11-30T07:00Z",
+    "slut": "2026-12-02T04:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 465.0,
+    "orsak": "Repair",
     "kraftslag": "karnkraft"
    },
    {
@@ -600,6 +702,16 @@
     "kraftslag": "vind_hav"
    },
    {
+    "namn": "Waldeck II",
+    "typ": "planerat",
+    "start": "2026-11-29T07:45Z",
+    "slut": "2026-11-29T13:00Z",
+    "nominell_mw": 240.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "pumpkraft"
+   },
+   {
     "namn": "Schluchseewerk AG",
     "typ": "planerat",
     "start": "2026-11-29T23:00Z",
@@ -720,32 +832,22 @@
     "kraftslag": "pumpkraft"
    },
    {
-    "namn": "Sued GuD1",
+    "namn": "PSW Markersbach",
     "typ": "planerat",
-    "start": "2026-11-03T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 108.0,
+    "start": "2026-11-30T07:00Z",
+    "slut": "2026-11-30T15:00Z",
+    "nominell_mw": 160.0,
     "tillganglig_mw": 0.0,
-    "orsak": "External Factors",
-    "kraftslag": "gas"
+    "orsak": null,
+    "kraftslag": "pumpkraft"
    },
    {
-    "namn": "HKW Reuter West",
-    "typ": "planerat",
-    "start": "2026-11-25T15:00Z",
-    "slut": "2026-12-12T23:00Z",
-    "nominell_mw": 282.0,
-    "tillganglig_mw": 175.0,
-    "orsak": "Other",
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Vianden",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 100.0,
-    "tillganglig_mw": 0.0,
+    "namn": "Waldeck II",
+    "typ": "oplanerat",
+    "start": "2026-11-29T07:30Z",
+    "slut": "2026-11-29T07:45Z",
+    "nominell_mw": 240.0,
+    "tillganglig_mw": 80.0,
     "orsak": null,
     "kraftslag": "pumpkraft"
    }
@@ -1150,88 +1252,6 @@
     "tillganglig_mw": 0.0,
     "orsak": "Unplanned outage",
     "kraftslag": "kol"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-11-20T07:30Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 156.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "Hemweg",
-    "typ": "planerat",
-    "start": "2026-08-28T08:00Z",
-    "slut": "2026-12-18T23:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-10-08T05:00Z",
-    "slut": "2026-12-13T23:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 3",
-    "typ": "planerat",
-    "start": "2026-11-18T18:00Z",
-    "slut": "2026-11-30T23:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-11-27T19:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2027-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust Zuid",
-    "typ": "planerat",
-    "start": "2026-11-29T07:30Z",
-    "slut": "2026-11-29T15:30Z",
-    "nominell_mw": 1420.0,
-    "tillganglig_mw": 1408.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
    }
   ]
  }
