@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T14:28Z",
+ "uppdaterad": "2026-11-29T14:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2761,7 +2761,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-28T11:30Z",
+   "produktion_tid": "2026-11-28T15:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2895,16 +2895,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2995,6 +2985,16 @@
      "orsak": "External Factors; Other"
     },
     {
+     "namn": "Offshore-Windpark Veja Mate",
+     "kraftslag": "vind_hav",
+     "mw": 402,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3015,6 +3015,26 @@
      "orsak": null
     },
     {
+     "namn": "Offshore Windpark",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Deutsche Bucht",
+     "kraftslag": "vind_hav",
+     "mw": 252,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Mittelsbueren",
      "kraftslag": "gas",
      "mw": 176,
@@ -3025,12 +3045,22 @@
      "orsak": null
     },
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 493.0,
+     "status": "begransad",
+     "slut": "2026-11-29T15:46Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
      "tillganglig_mw": 11.0,
      "status": "begransad",
-     "slut": "2026-11-29T23:00Z",
+     "slut": "2026-11-29T18:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3092,13 +3122,6 @@
      "status": "drift"
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 2197,
-     "status": "drift"
-    },
-    {
      "namn": "KW Lippendorf",
      "kraftslag": "brunkol",
      "mw": 1782,
@@ -3117,6 +3140,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3309,13 +3339,6 @@
      "status": "drift"
     },
     {
-     "namn": "Offshore-Windpark Veja Mate",
-     "kraftslag": "vind_hav",
-     "mw": 402,
-     "tillganglig_mw": 402,
-     "status": "drift"
-    },
-    {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
      "mw": 400,
@@ -3470,13 +3493,6 @@
      "status": "drift"
     },
     {
-     "namn": "Offshore Windpark",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 288,
-     "status": "drift"
-    },
-    {
      "namn": "OWP Meerwind Süd|Ost",
      "kraftslag": "vind_hav",
      "mw": 288,
@@ -3537,13 +3553,6 @@
      "kraftslag": "vind_hav",
      "mw": 257,
      "tillganglig_mw": 257,
-     "status": "drift"
-    },
-    {
-     "namn": "Deutsche Bucht",
-     "kraftslag": "vind_hav",
-     "mw": 252,
-     "tillganglig_mw": 252,
      "status": "drift"
     },
     {
@@ -4510,16 +4519,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Rijnmond 1",
-     "kraftslag": "gas",
-     "mw": 750,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T19:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4588,7 +4587,7 @@
      "mw": 600,
      "tillganglig_mw": 496.0,
      "status": "begransad",
-     "slut": "2026-11-29T18:00Z",
+     "slut": "2026-11-29T16:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4626,6 +4625,13 @@
      "kraftslag": "vind_hav",
      "mw": 760,
      "tillganglig_mw": 760,
+     "status": "drift"
+    },
+    {
+     "namn": "Rijnmond 1",
+     "kraftslag": "gas",
+     "mw": 750,
+     "tillganglig_mw": 750,
      "status": "drift"
     },
     {
