@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T01:13Z",
+ "uppdaterad": "2026-11-29T01:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3035,6 +3035,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Huntorf",
      "kraftslag": "gas",
      "mw": 321,
@@ -3373,13 +3383,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
