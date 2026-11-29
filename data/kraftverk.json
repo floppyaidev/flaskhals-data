@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T13:59Z",
+ "uppdaterad": "2026-11-29T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2995,16 +2995,6 @@
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Offshore-Windpark Veja Mate",
-     "kraftslag": "vind_hav",
-     "mw": 402,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T14:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3022,16 +3012,6 @@
      "status": "still",
      "slut": "2026-11-29T23:00Z",
      "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "Offshore Windpark",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T14:00Z",
-     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3332,6 +3312,13 @@
      "status": "drift"
     },
     {
+     "namn": "Offshore-Windpark Veja Mate",
+     "kraftslag": "vind_hav",
+     "mw": 402,
+     "tillganglig_mw": 402,
+     "status": "drift"
+    },
+    {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
      "mw": 400,
@@ -3480,6 +3467,13 @@
     },
     {
      "namn": "DanTysk",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
+     "status": "drift"
+    },
+    {
+     "namn": "Offshore Windpark",
      "kraftslag": "vind_hav",
      "mw": 288,
      "tillganglig_mw": 288,
