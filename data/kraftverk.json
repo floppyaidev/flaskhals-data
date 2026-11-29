@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T17:29Z",
+ "uppdaterad": "2026-11-29T17:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3015,16 +3015,6 @@
      "orsak": null
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 493.0,
-     "status": "begransad",
-     "slut": "2026-11-29T17:46Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Irsching",
      "kraftslag": "gas",
      "mw": 1422,
@@ -3099,6 +3089,13 @@
      "kraftslag": "brunkol",
      "mw": 2470,
      "tillganglig_mw": 2470,
+     "status": "drift"
+    },
+    {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 2197,
      "status": "drift"
     },
     {
@@ -3963,6 +3960,16 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Porąbka Żar",
+     "kraftslag": "pumpkraft",
+     "mw": 582,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2030-02-10T22:45Z",
+     "typ": "planerat",
+     "orsak": "Long-term planned overhaul"
+    },
+    {
      "namn": "EC Żerań 2",
      "kraftslag": "gas",
      "mw": 484,
@@ -3991,6 +3998,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul"
+    },
+    {
+     "namn": "Siersza",
+     "kraftslag": "kol",
+     "mw": 278,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T23:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
     },
     {
      "namn": "Połaniec 2-Pasywna",
@@ -4048,13 +4065,6 @@
      "status": "drift"
     },
     {
-     "namn": "Porąbka Żar",
-     "kraftslag": "pumpkraft",
-     "mw": 582,
-     "tillganglig_mw": 582,
-     "status": "drift"
-    },
-    {
      "namn": "EC Siekierki",
      "kraftslag": "kol",
      "mw": 534,
@@ -4108,13 +4118,6 @@
      "kraftslag": "kol",
      "mw": 288,
      "tillganglig_mw": 288,
-     "status": "drift"
-    },
-    {
-     "namn": "Siersza",
-     "kraftslag": "kol",
-     "mw": 278,
-     "tillganglig_mw": 278,
      "status": "drift"
     },
     {
