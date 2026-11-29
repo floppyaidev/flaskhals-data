@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T04:29Z",
+ "uppdaterad": "2026-11-29T04:47Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3991,6 +3991,16 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Porąbka Żar",
+     "kraftslag": "pumpkraft",
+     "mw": 582,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2030-02-10T22:45Z",
+     "typ": "planerat",
+     "orsak": "Long-term planned overhaul"
+    },
+    {
      "namn": "EC Żerań 2",
      "kraftslag": "gas",
      "mw": 484,
@@ -4086,13 +4096,6 @@
      "kraftslag": "gas",
      "mw": 620,
      "tillganglig_mw": 620,
-     "status": "drift"
-    },
-    {
-     "namn": "Porąbka Żar",
-     "kraftslag": "pumpkraft",
-     "mw": 582,
-     "tillganglig_mw": 582,
      "status": "drift"
     },
     {
