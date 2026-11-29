@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T16:58Z",
+ "uppdaterad": "2026-11-29T17:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2985,16 +2985,6 @@
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Offshore-Windpark Veja Mate",
-     "kraftslag": "vind_hav",
-     "mw": 402,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T17:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3012,16 +3002,6 @@
      "status": "still",
      "slut": "2026-11-29T23:00Z",
      "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "Offshore Windpark",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T17:00Z",
-     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3332,6 +3312,13 @@
      "status": "drift"
     },
     {
+     "namn": "Offshore-Windpark Veja Mate",
+     "kraftslag": "vind_hav",
+     "mw": 402,
+     "tillganglig_mw": 402,
+     "status": "drift"
+    },
+    {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
      "mw": 400,
@@ -3480,6 +3467,13 @@
     },
     {
      "namn": "DanTysk",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
+     "status": "drift"
+    },
+    {
+     "namn": "Offshore Windpark",
      "kraftslag": "vind_hav",
      "mw": 288,
      "tillganglig_mw": 288,
@@ -3909,16 +3903,6 @@
      "orsak": "Short-term planned outage"
     },
     {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T17:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4027,6 +4011,13 @@
      "slut": "2026-12-07T11:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
+    },
+    {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 1674,
+     "status": "drift"
     },
     {
      "namn": "Baltic Power",
