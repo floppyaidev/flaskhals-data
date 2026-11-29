@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T19:28Z",
+ "uppdaterad": "2026-11-29T19:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -636,6 +636,18 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Trängslet",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T21:00Z",
+     "typ": "oplanerat",
+     "orsak": "Failure",
+     "alv": "Dalälven",
+     "produktion_mw": 291
+    },
+    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -671,15 +683,6 @@
      "mw": 384,
      "tillganglig_mw": 384,
      "status": "drift"
-    },
-    {
-     "namn": "Trängslet",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 330,
-     "status": "drift",
-     "alv": "Dalälven",
-     "produktion_mw": 291
     },
     {
      "namn": "Stenungsund B3",
@@ -2665,7 +2668,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-29T15:45Z",
+   "produktion_tid": "2026-11-29T18:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2673,7 +2676,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 167
+     "produktion_mw": 168
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2681,7 +2684,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 154
+     "produktion_mw": 127
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3906,6 +3909,16 @@
      "orsak": "Short-term planned outage"
     },
     {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T17:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
+    },
+    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4034,13 +4047,6 @@
      "slut": "2026-12-07T11:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 1674,
-     "status": "drift"
     },
     {
      "namn": "Baltic Power",
