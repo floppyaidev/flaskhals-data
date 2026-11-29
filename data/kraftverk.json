@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-11-29T18:49Z",
+ "uppdaterad": "2026-11-29T19:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 298
+     "produktion_mw": 297
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 374
+     "produktion_mw": 455
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 346
+     "produktion_mw": 374
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 293
+     "produktion_mw": 283
     },
     {
      "namn": "Djupdal",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 298
+     "produktion_mw": 273
     },
     {
      "namn": "Ligga",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 85
+     "produktion_mw": 84
     },
     {
      "namn": "Gråberget",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 159
+     "produktion_mw": 157
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 258
+     "produktion_mw": 370
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "verk": [
     {
      "namn": "Forsmark block 2",
@@ -623,7 +623,7 @@
      "slut": "2026-12-02T07:00Z",
      "typ": "planerat",
      "orsak": "Transition to cold shutdown for inspections of electric motors.",
-     "produktion_mw": 1121
+     "produktion_mw": 1122
     },
     {
      "namn": "Ringhals 3",
@@ -663,7 +663,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 557
+     "produktion_mw": 556
     },
     {
      "namn": "Värtaverket",
@@ -679,7 +679,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 298
+     "produktion_mw": 291
     },
     {
      "namn": "Stenungsund B3",
@@ -701,7 +701,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 35
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -828,7 +828,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -847,7 +847,7 @@
      "mw": 670,
      "tillganglig_mw": 670,
      "status": "drift",
-     "produktion_mw": 302
+     "produktion_mw": 311
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -929,7 +929,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -940,7 +940,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 114
+     "produktion_mw": 115
     },
     {
      "namn": "Nedre Vinstra",
@@ -1014,7 +1014,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 70
+     "produktion_mw": 64
     },
     {
      "namn": "Solberg2",
@@ -1076,7 +1076,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "verk": [
     {
      "namn": "Kvilldal",
@@ -1087,7 +1087,7 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Repair fine water leak",
-     "produktion_mw": 806
+     "produktion_mw": 610
     },
     {
      "namn": "Tonstad",
@@ -1098,7 +1098,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 739
+     "produktion_mw": 752
     },
     {
      "namn": "Tokke",
@@ -1109,7 +1109,7 @@
      "slut": "2026-12-01T14:00Z",
      "typ": "planerat",
      "orsak": "Alignment of generator shaft",
-     "produktion_mw": 0
+     "produktion_mw": 313
     },
     {
      "namn": "Holen",
@@ -1170,7 +1170,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 171
+     "produktion_mw": 252
     },
     {
      "namn": "Sønnå",
@@ -1201,7 +1201,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 205
+     "produktion_mw": 204
     },
     {
      "namn": "Solhom",
@@ -1209,7 +1209,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 185
+     "produktion_mw": 186
     },
     {
      "namn": "Skjerka",
@@ -1225,7 +1225,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 198
     },
     {
      "namn": "Duge",
@@ -1361,7 +1361,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 20
+     "produktion_mw": 105
     },
     {
      "namn": "Egersund Vindkrv",
@@ -1644,7 +1644,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1655,7 +1655,7 @@
      "slut": "2027-01-18T22:59Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 380
+     "produktion_mw": 379
     },
     {
      "namn": "Kobbelv",
@@ -1695,7 +1695,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 300
+     "produktion_mw": 296
     },
     {
      "namn": "Melkøya",
@@ -1710,7 +1710,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 99
+     "produktion_mw": 98
     },
     {
      "namn": "Øvre Røssåga",
@@ -1828,7 +1828,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1839,7 +1839,7 @@
      "slut": "2027-03-08T14:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 267
+     "produktion_mw": 261
     },
     {
      "namn": "Fortun",
@@ -1871,7 +1871,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 374
+     "produktion_mw": 373
     },
     {
      "namn": "Evanger",
@@ -1879,7 +1879,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 109
+     "produktion_mw": 214
     },
     {
      "namn": "Jostedal",
@@ -1887,7 +1887,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 275
+     "produktion_mw": 274
     },
     {
      "namn": "Aurland3",
@@ -1895,7 +1895,7 @@
      "mw": 270,
      "tillganglig_mw": 270,
      "status": "drift",
-     "produktion_mw": 238
+     "produktion_mw": 0
     },
     {
      "namn": "Nes OEK",
@@ -1932,7 +1932,7 @@
      "mw": 213,
      "tillganglig_mw": 213,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 205
     },
     {
      "namn": "Nore 1",
@@ -1976,7 +1976,7 @@
      "mw": 144,
      "tillganglig_mw": 144,
      "status": "drift",
-     "produktion_mw": 103
+     "produktion_mw": 114
     },
     {
      "namn": "Aurland2",
@@ -2046,7 +2046,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-11-28T15:30Z",
+   "produktion_tid": "2026-11-28T18:30Z",
    "verk": [
     {
      "namn": "Studstrupvaerket",
@@ -2124,7 +2124,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 194
+     "produktion_mw": 195
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2140,7 +2140,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 108
+     "produktion_mw": 164
     },
     {
      "namn": "Solar Park Holsted",
@@ -2156,7 +2156,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 138
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2172,7 +2172,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 154
+     "produktion_mw": 150
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2185,7 +2185,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-11-28T15:30Z",
+   "produktion_tid": "2026-11-28T18:30Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2204,7 +2204,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 497
+     "produktion_mw": 467
     },
     {
      "namn": "Asnaesvaerket",
@@ -2234,7 +2234,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 174
+     "produktion_mw": 198
     },
     {
      "namn": "Roedsand 1",
@@ -2242,7 +2242,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 110
+     "produktion_mw": 143
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2263,7 +2263,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T19:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2285,7 +2285,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "VuBKT4 maintenance limits VuB6 to the half power",
-     "produktion_mw": 66
+     "produktion_mw": 47
     },
     {
      "namn": "Olkiluoto 2",
@@ -2304,7 +2304,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 892
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2381,7 +2381,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 186
+     "produktion_mw": 195
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2469,7 +2469,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 153
+     "produktion_mw": 155
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2498,7 +2498,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2528,7 +2528,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 142
+     "produktion_mw": 143
     },
     {
      "namn": "Haapaniemi",
@@ -2587,7 +2587,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 89
+     "produktion_mw": 93
     },
     {
      "namn": "Olkiluoto kt",
@@ -2602,7 +2602,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 11
+     "produktion_mw": 32
     },
     {
      "namn": "Paskoonharju",
@@ -2625,7 +2625,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 93
+     "produktion_mw": 89
     },
     {
      "namn": "Metsälä",
@@ -3013,6 +3013,16 @@
      "slut": "2026-11-29T23:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "Küstenkraftwerk",
+     "kraftslag": "gas",
+     "mw": 190,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T05:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "KW Mittelsbueren",
@@ -3603,13 +3613,6 @@
      "kraftslag": "gas",
      "mw": 195,
      "tillganglig_mw": 195,
-     "status": "drift"
-    },
-    {
-     "namn": "Küstenkraftwerk",
-     "kraftslag": "gas",
-     "mw": 190,
-     "tillganglig_mw": 190,
      "status": "drift"
     },
     {

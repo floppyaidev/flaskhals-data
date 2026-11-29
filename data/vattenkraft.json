@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-11-29T18:49Z",
+ "uppdaterad": "2026-11-29T19:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 2176,
+     "produktion_mw": 2248,
      "med_produktion": 9
     },
     {
@@ -28,13 +28,13 @@
      "nominell_mw": 589,
      "tillganglig_mw": 589,
      "avbrott": [],
-     "produktion_mw": 257,
+     "produktion_mw": 255,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -42,7 +42,7 @@
      "nominell_mw": 1116,
      "tillganglig_mw": 1116,
      "avbrott": [],
-     "produktion_mw": 258,
+     "produktion_mw": 370,
      "med_produktion": 1
     },
     {
@@ -93,7 +93,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-24T15:00Z",
+   "produktion_tid": "2026-11-24T18:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -101,7 +101,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 298,
+     "produktion_mw": 291,
      "med_produktion": 1
     },
     {
@@ -125,7 +125,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -148,13 +148,13 @@
        "orsak": "Annual maintenance and annual inspection of the transformer T5 and Correction of fault on the generator 5. November 25, a generator brush replacement on unit 1 "
       }
      ],
-     "produktion_mw": 265,
+     "produktion_mw": 260,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -198,7 +198,7 @@
        "orsak": "Water leakage in oil system"
       }
      ],
-     "produktion_mw": 3559,
+     "produktion_mw": 3857,
      "med_produktion": 15
     }
    ]
@@ -218,7 +218,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -241,13 +241,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 927,
+     "produktion_mw": 921,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T18:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -270,13 +270,13 @@
        "orsak": "Annual controls for G4, G5 and G6"
       }
      ],
-     "produktion_mw": 1885,
+     "produktion_mw": 1754,
      "med_produktion": 10
     }
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-24T15:45Z",
+   "produktion_tid": "2026-11-24T19:00Z",
    "alvar": [
     {
      "alv": "Kemijoki",
