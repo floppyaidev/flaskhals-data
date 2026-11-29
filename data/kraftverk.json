@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T10:59Z",
+ "uppdaterad": "2026-11-29T11:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4025,16 +4025,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Zielona Góra",
-     "kraftslag": "gas",
-     "mw": 194,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T11:00Z",
-     "typ": "planerat",
-     "orsak": "Medium-term planned overhaul"
-    },
-    {
      "namn": "EC Żerań",
      "kraftslag": "kol",
      "mw": 0,
@@ -4210,6 +4200,13 @@
      "kraftslag": "pumpkraft",
      "mw": 198,
      "tillganglig_mw": 198,
+     "status": "drift"
+    },
+    {
+     "namn": "Zielona Góra",
+     "kraftslag": "gas",
+     "mw": 194,
+     "tillganglig_mw": 194,
      "status": "drift"
     },
     {
