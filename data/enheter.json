@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T01:58Z",
+ "uppdaterad": "2026-11-29T02:14Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -7,7 +7,7 @@
   "DK": 2,
   "FI": 5,
   "EE": 1,
-  "LV": 1,
+  "LV": 2,
   "LT": 1,
   "NL": 1
  },
@@ -17,8 +17,8 @@
   "DK": "2026-11-29T00:14Z",
   "FI": "2026-11-29T00:46Z",
   "EE": "2026-11-29T00:59Z",
-  "LV": "2026-11-28T22:59Z",
-  "LT": "2026-11-28T22:59Z",
+  "LV": "2026-11-29T02:14Z",
+  "LT": "2026-11-29T02:14Z",
   "PL": "2026-11-28T23:59Z",
   "NL": "2026-11-28T23:59Z"
  },
@@ -1098,7 +1098,7 @@
    ]
   },
   "LV": {
-   "lag_dagar": 1,
+   "lag_dagar": 2,
    "data_tid": "2026-11-27T21:00Z",
    "enheter": [
     {
@@ -1135,55 +1135,55 @@
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-11-27T22:30Z",
+   "data_tid": "2026-11-28T01:00Z",
    "enheter": [
-    {
-     "namn": "KHAE HA3",
-     "kraftslag": "pumpkraft",
-     "mw": 227,
-     "t": "2026-11-27T22:30Z"
-    },
     {
      "namn": "KHAE HA1",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-11-27T18:45Z"
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "KHAE HA2",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-11-27T19:30Z"
+     "t": "2026-11-28T01:00Z"
+    },
+    {
+     "namn": "KHAE HA3",
+     "kraftslag": "pumpkraft",
+     "mw": 0,
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "KHAE HA4",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-11-27T00:00Z"
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "KTE",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-11-27T00:00Z"
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "LE TG-7",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-11-27T00:00Z"
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "LE TG-8",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-11-27T00:00Z"
+     "t": "2026-11-28T00:00Z"
     },
     {
      "namn": "LE TG-9",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-11-27T00:00Z"
+     "t": "2026-11-28T00:00Z"
     }
    ]
   },
