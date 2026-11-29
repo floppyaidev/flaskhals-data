@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T06:29Z",
+ "uppdaterad": "2026-11-29T06:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2260,7 +2260,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-24T03:45Z",
+   "produktion_tid": "2026-11-24T06:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2271,7 +2271,7 @@
      "slut": "2026-12-07T01:00Z",
      "typ": "oplanerat",
      "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
-     "produktion_mw": 1546
+     "produktion_mw": 1547
     },
     {
      "namn": "Vuosaari",
@@ -2389,7 +2389,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 171
+     "produktion_mw": 186
     },
     {
      "namn": "Tahkoluoto",
@@ -2469,7 +2469,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 56
+     "produktion_mw": 101
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2498,7 +2498,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2528,7 +2528,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 49
+     "produktion_mw": 132
     },
     {
      "namn": "Haapaniemi",
@@ -2587,7 +2587,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 77
+     "produktion_mw": 87
     },
     {
      "namn": "Olkiluoto kt",
@@ -2602,7 +2602,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 30
+     "produktion_mw": 11
     },
     {
      "namn": "Paskoonharju",
@@ -2905,6 +2905,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2983,16 +2993,6 @@
      "slut": "2026-12-12T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T06:30Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Sued GuD1",
@@ -3173,13 +3173,6 @@
      "status": "drift"
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
-     "status": "drift"
-    },
-    {
      "namn": "Datteln",
      "kraftslag": "kol",
      "mw": 1052,
@@ -3303,6 +3296,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -3988,16 +3988,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Porąbka Żar",
-     "kraftslag": "pumpkraft",
-     "mw": 582,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2030-02-10T22:45Z",
-     "typ": "planerat",
-     "orsak": "Long-term planned overhaul"
-    },
-    {
      "namn": "EC Żerań 2",
      "kraftslag": "gas",
      "mw": 484,
@@ -4093,6 +4083,13 @@
      "kraftslag": "gas",
      "mw": 620,
      "tillganglig_mw": 620,
+     "status": "drift"
+    },
+    {
+     "namn": "Porąbka Żar",
+     "kraftslag": "pumpkraft",
+     "mw": 582,
+     "tillganglig_mw": 582,
      "status": "drift"
     },
     {

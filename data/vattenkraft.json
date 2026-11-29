@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T06:29Z",
+ "uppdaterad": "2026-11-29T06:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -269,7 +269,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-24T03:45Z",
+   "produktion_tid": "2026-11-24T06:45Z",
    "alvar": [
     {
      "alv": "Kemijoki",
@@ -334,13 +334,20 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4096.0,
+     "tillganglig_mw": 3282.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
        "tillganglig_mw": 0.0,
        "nominell_mw": 2142,
        "slut": "2026-12-04T15:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Vianden",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 1294,
+       "slut": "2026-12-31T23:00Z",
        "orsak": null
       },
       {
@@ -365,13 +372,6 @@
        "orsak": null
       },
       {
-       "namn": "Waldeck II",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 480,
-       "slut": "2026-11-29T06:30Z",
-       "orsak": null
-      },
-      {
        "namn": "Schluchseewerk AG",
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
@@ -391,16 +391,8 @@
      "alv": "Stora vattenkraftverk",
      "verk": 5,
      "nominell_mw": 1826,
-     "tillganglig_mw": 1244,
-     "avbrott": [
-      {
-       "namn": "Porąbka Żar",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 582,
-       "slut": "2030-02-10T22:45Z",
-       "orsak": "Long-term planned overhaul"
-      }
-     ],
+     "tillganglig_mw": 1826,
+     "avbrott": [],
      "produktion_mw": 0,
      "med_produktion": 0
     }
