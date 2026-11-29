@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T20:28Z",
+ "uppdaterad": "2026-11-29T20:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -99,16 +99,8 @@
      "alv": "Dalälven",
      "verk": 2,
      "nominell_mw": 450,
-     "tillganglig_mw": 120,
-     "avbrott": [
-      {
-       "namn": "Trängslet",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 330,
-       "slut": "2026-11-29T21:00Z",
-       "orsak": "Failure"
-      }
-     ],
+     "tillganglig_mw": 450,
+     "avbrott": [],
      "produktion_mw": 291,
      "med_produktion": 1
     },
@@ -349,7 +341,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 3133.6,
+     "tillganglig_mw": 3282.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -391,13 +383,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-11-29T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "Koepchenwerk",
-       "tillganglig_mw": 13.6,
-       "nominell_mw": 162,
-       "slut": "2026-11-29T21:00Z",
        "orsak": null
       }
      ],

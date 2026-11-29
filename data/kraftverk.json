@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T20:28Z",
+ "uppdaterad": "2026-11-29T20:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -222,6 +222,16 @@
    "produktion_tid": "2026-11-24T18:00Z",
    "verk": [
     {
+     "namn": "Åndberg",
+     "kraftslag": "vind_land",
+     "mw": 286,
+     "tillganglig_mw": 186.0,
+     "status": "begransad",
+     "slut": "2026-11-30T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Technical unavailability due to weather"
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -249,13 +259,6 @@
      "kraftslag": "vind_land",
      "mw": 288,
      "tillganglig_mw": 288,
-     "status": "drift"
-    },
-    {
-     "namn": "Åndberg",
-     "kraftslag": "vind_land",
-     "mw": 286,
-     "tillganglig_mw": 286,
      "status": "drift"
     },
     {
@@ -636,18 +639,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Trängslet",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T21:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure",
-     "alv": "Dalälven",
-     "produktion_mw": 291
-    },
-    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -683,6 +674,15 @@
      "mw": 384,
      "tillganglig_mw": 384,
      "status": "drift"
+    },
+    {
+     "namn": "Trängslet",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 330,
+     "status": "drift",
+     "alv": "Dalälven",
+     "produktion_mw": 291
     },
     {
      "namn": "Stenungsund B3",
@@ -2893,7 +2893,7 @@
      "mw": 1500,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-11-30T03:00Z",
+     "slut": "2026-11-30T07:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2936,16 +2936,6 @@
      "slut": "2026-11-30T23:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Franken I",
-     "kraftslag": "gas",
-     "mw": 823,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T20:45Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
     },
     {
      "namn": "Herne",
@@ -3011,6 +3001,16 @@
      "namn": "HAMBORN-KW",
      "kraftslag": "kolgas",
      "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-29T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-11-29T23:00Z",
@@ -3098,16 +3098,6 @@
      "orsak": null
     },
     {
-     "namn": "Koepchenwerk",
-     "kraftslag": "pumpkraft",
-     "mw": 162,
-     "tillganglig_mw": 13.6,
-     "status": "begransad",
-     "slut": "2026-11-29T21:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3182,6 +3172,13 @@
      "kraftslag": "kol",
      "mw": 842,
      "tillganglig_mw": 842,
+     "status": "drift"
+    },
+    {
+     "namn": "Franken I",
+     "kraftslag": "gas",
+     "mw": 823,
+     "tillganglig_mw": 823,
      "status": "drift"
     },
     {
@@ -3413,13 +3410,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3677,6 +3667,13 @@
     {
      "namn": "HKW Halle Dieselstraße",
      "kraftslag": "gas",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift"
+    },
+    {
+     "namn": "Koepchenwerk",
+     "kraftslag": "pumpkraft",
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
