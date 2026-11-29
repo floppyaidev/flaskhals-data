@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T10:29Z",
+ "uppdaterad": "2026-11-29T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2905,6 +2905,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2973,16 +2983,6 @@
      "slut": "2026-12-12T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T11:00Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Sued GuD1",
@@ -3065,6 +3065,16 @@
      "orsak": null
     },
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 493.0,
+     "status": "begransad",
+     "slut": "2026-11-29T11:45Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3132,13 +3142,6 @@
      "status": "drift"
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 2197,
-     "status": "drift"
-    },
-    {
      "namn": "KW Schwarze Pumpe",
      "kraftslag": "brunkol",
      "mw": 1510,
@@ -3150,13 +3153,6 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3290,6 +3286,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -4042,30 +4045,17 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-11-29T10:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-11-29T10:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4273,6 +4263,13 @@
     },
     {
      "namn": "Nowa",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
@@ -4560,16 +4557,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T11:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4599,6 +4586,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 496.0,
+     "status": "begransad",
+     "slut": "2026-11-29T18:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Eemshaven",
@@ -4670,13 +4667,6 @@
      "kraftslag": "biobransle",
      "mw": 631,
      "tillganglig_mw": 631,
-     "status": "drift"
-    },
-    {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
@@ -4799,6 +4789,13 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 206
+    },
+    {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
