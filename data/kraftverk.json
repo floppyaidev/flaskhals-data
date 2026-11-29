@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T15:59Z",
+ "uppdaterad": "2026-11-29T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3025,16 +3025,6 @@
      "orsak": null
     },
     {
-     "namn": "Deutsche Bucht",
-     "kraftslag": "vind_hav",
-     "mw": 252,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-29T16:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Mittelsbueren",
      "kraftslag": "gas",
      "mw": 176,
@@ -3550,6 +3540,13 @@
      "kraftslag": "vind_hav",
      "mw": 257,
      "tillganglig_mw": 257,
+     "status": "drift"
+    },
+    {
+     "namn": "Deutsche Bucht",
+     "kraftslag": "vind_hav",
+     "mw": 252,
+     "tillganglig_mw": 252,
      "status": "drift"
     },
     {
@@ -4572,16 +4569,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 496.0,
-     "status": "begransad",
-     "slut": "2026-11-29T16:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4658,6 +4645,13 @@
      "kraftslag": "biobransle",
      "mw": 631,
      "tillganglig_mw": 631,
+     "status": "drift"
+    },
+    {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
