@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T13:28Z",
+ "uppdaterad": "2026-11-29T13:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -160,7 +160,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9078,
-     "tillganglig_mw": 5991,
+     "tillganglig_mw": 5671,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -189,6 +189,13 @@
        "nominell_mw": 415,
        "slut": "2026-12-21T11:00Z",
        "orsak": "High storage temperature"
+      },
+      {
+       "namn": "Saurdal Magasin",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 320,
+       "slut": "2026-11-30T10:00Z",
+       "orsak": "Water leakage in oil system"
       }
      ],
      "produktion_mw": 3562,

@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T13:28Z",
+ "uppdaterad": "2026-11-29T13:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1123,6 +1123,16 @@
      "produktion_mw": 257
     },
     {
+     "namn": "Saurdal Magasin",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T10:00Z",
+     "typ": "oplanerat",
+     "orsak": "Water leakage in oil system"
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1145,13 +1155,6 @@
      "kraftslag": "vattenkraft",
      "mw": 372,
      "tillganglig_mw": 372,
-     "status": "drift"
-    },
-    {
-     "namn": "Saurdal Magasin",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -2662,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-29T09:45Z",
+   "produktion_tid": "2026-11-29T12:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2670,7 +2673,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 152
+     "produktion_mw": 167
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2678,7 +2681,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 126
+     "produktion_mw": 168
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
