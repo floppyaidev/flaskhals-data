@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-29T14:14Z",
+ "uppdaterad": "2026-11-29T14:28Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3025,16 +3025,6 @@
      "orsak": null
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 789.0,
-     "status": "begransad",
-     "slut": "2026-11-29T14:15Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3099,6 +3089,13 @@
      "kraftslag": "brunkol",
      "mw": 2470,
      "tillganglig_mw": 2470,
+     "status": "drift"
+    },
+    {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 2197,
      "status": "drift"
     },
     {
