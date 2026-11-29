@@ -1,24 +1,24 @@
 {
- "uppdaterad": "2026-11-29T08:47Z",
+ "uppdaterad": "2026-11-29T09:48Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-11-29T08:30Z",
-  "SE2": "2026-11-29T08:30Z",
-  "SE3": "2026-11-29T08:30Z",
-  "SE4": "2026-11-29T08:30Z",
-  "NO1": "2026-11-29T08:30Z",
-  "NO2": "2026-11-29T08:30Z",
-  "NO3": "2026-11-29T08:30Z",
-  "NO4": "2026-11-29T08:30Z",
-  "NO5": "2026-11-29T08:30Z",
-  "DK1": "2026-11-29T08:30Z",
-  "DK2": "2026-11-29T08:30Z",
-  "FI": "2026-11-29T08:30Z",
-  "EE": "2026-11-29T08:30Z",
-  "LV": "2026-11-29T08:30Z",
-  "LT": "2026-11-29T08:30Z",
-  "DE": "2026-11-29T08:30Z",
-  "PL": "2026-11-29T08:30Z",
+  "SE1": "2026-11-29T09:30Z",
+  "SE2": "2026-11-29T09:30Z",
+  "SE3": "2026-11-29T09:30Z",
+  "SE4": "2026-11-29T09:30Z",
+  "NO1": "2026-11-29T09:30Z",
+  "NO2": "2026-11-29T09:30Z",
+  "NO3": "2026-11-29T09:30Z",
+  "NO4": "2026-11-29T09:30Z",
+  "NO5": "2026-11-29T09:30Z",
+  "DK1": "2026-11-29T09:30Z",
+  "DK2": "2026-11-29T09:30Z",
+  "FI": "2026-11-29T09:30Z",
+  "EE": "2026-11-29T09:30Z",
+  "LV": "2026-11-29T09:30Z",
+  "LT": "2026-11-29T09:30Z",
+  "DE": "2026-11-29T09:30Z",
+  "PL": "2026-11-29T09:30Z",
   "NL": "2026-11-29T08:30Z"
  },
  "zoner": {
@@ -463,7 +463,7 @@
     "namn": "KW Hamm-Uentrop",
     "typ": "planerat",
     "start": "2026-11-28T00:00Z",
-    "slut": "2026-11-29T15:00Z",
+    "slut": "2026-11-29T09:45Z",
     "nominell_mw": 425.0,
     "tillganglig_mw": 0.0,
     "orsak": "Other",
@@ -526,16 +526,6 @@
     "slut": "2026-12-31T23:00Z",
     "nominell_mw": 444.0,
     "tillganglig_mw": 121.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Huntorf",
-    "typ": "planerat",
-    "start": "2026-11-28T22:45Z",
-    "slut": "2026-11-29T09:00Z",
-    "nominell_mw": 321.0,
-    "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "gas"
    },
@@ -622,8 +612,8 @@
    {
     "namn": "Waldeck II",
     "typ": "planerat",
-    "start": "2026-11-29T07:45Z",
-    "slut": "2026-11-29T13:00Z",
+    "start": "2026-11-29T09:45Z",
+    "slut": "2026-11-29T11:00Z",
     "nominell_mw": 240.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -678,6 +668,16 @@
     "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "brunkol"
+   },
+   {
+    "namn": "Waldeck II",
+    "typ": "oplanerat",
+    "start": "2026-11-29T09:30Z",
+    "slut": "2026-11-29T09:45Z",
+    "nominell_mw": 240.0,
+    "tillganglig_mw": 48.0,
+    "orsak": null,
+    "kraftslag": "pumpkraft"
    },
    {
     "namn": "Küstenkraftwerk",
@@ -1162,14 +1162,14 @@
     "kraftslag": "brunkol"
    },
    {
-    "namn": "Siersza",
+    "namn": "Turów",
     "typ": "planerat",
-    "start": "2026-10-02T22:00Z",
-    "slut": "2026-12-15T23:00Z",
-    "nominell_mw": 139.1,
-    "tillganglig_mw": 0.0,
-    "orsak": "Short-term planned outage",
-    "kraftslag": "kol"
+    "start": "2026-11-30T09:15Z",
+    "slut": "2026-11-30T09:30Z",
+    "nominell_mw": 444.0,
+    "tillganglig_mw": 267.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "brunkol"
    }
   ],
   "NL": [
