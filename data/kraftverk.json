@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T12:59Z",
+ "uppdaterad": "2026-11-30T13:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3024,16 +3024,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 563.0,
-     "status": "begransad",
-     "slut": "2026-11-30T13:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Irsching",
      "kraftslag": "gas",
      "mw": 1422,
@@ -3092,6 +3082,13 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "Niederaußem",
