@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T18:28Z",
+ "uppdaterad": "2026-11-30T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3013,7 +3013,7 @@
      "mw": 2470,
      "tillganglig_mw": 305.0,
      "status": "begransad",
-     "slut": "2026-11-30T19:00Z",
+     "slut": "2026-11-30T20:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4504,7 +4504,7 @@
      "mw": 869,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-01T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4562,6 +4562,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Maasvlakte",
+     "kraftslag": "kol",
+     "mw": 1070,
+     "tillganglig_mw": 750.0,
+     "status": "begransad",
+     "slut": "2026-12-01T18:30Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Hollandse Kust West VI",
      "kraftslag": "vind_hav",
      "mw": 760,
@@ -4590,13 +4600,6 @@
      "kraftslag": "gas",
      "mw": 1304,
      "tillganglig_mw": 1304,
-     "status": "drift"
-    },
-    {
-     "namn": "Maasvlakte",
-     "kraftslag": "kol",
-     "mw": 1070,
-     "tillganglig_mw": 1070,
      "status": "drift"
     },
     {
