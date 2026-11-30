@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T17:59Z",
+ "uppdaterad": "2026-11-30T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2928,16 +2928,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-30T18:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3024,6 +3014,16 @@
      "tillganglig_mw": 305.0,
      "status": "begransad",
      "slut": "2026-11-30T19:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 40.0,
+     "status": "begransad",
+     "slut": "2026-11-30T20:45Z",
      "typ": "planerat",
      "orsak": null
     },
