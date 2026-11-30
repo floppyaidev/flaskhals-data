@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T05:59Z",
+ "uppdaterad": "2026-11-30T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -224,7 +224,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2885,
+     "tillganglig_mw": 2576,
      "avbrott": [
       {
        "namn": "Rana",
@@ -232,6 +232,13 @@
        "nominell_mw": 527,
        "slut": "2027-01-18T22:59Z",
        "orsak": "Turbine rehabilitation"
+      },
+      {
+       "namn": "Skjomen",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 309,
+       "slut": "2026-11-30T14:00Z",
+       "orsak": "Yearly revision"
       },
       {
        "namn": "Kobbelv",
@@ -253,7 +260,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5538.0,
+     "tillganglig_mw": 4908.0,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -261,6 +268,13 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Sy Sima",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 630,
+       "slut": "2026-12-04T14:00Z",
+       "orsak": "Control of regulator"
       },
       {
        "namn": "Fortun",

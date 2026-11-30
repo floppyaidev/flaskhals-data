@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T05:59Z",
+ "uppdaterad": "2026-11-30T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1661,6 +1661,17 @@
      "produktion_mw": 384
     },
     {
+     "namn": "Skjomen",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T14:00Z",
+     "typ": "planerat",
+     "orsak": "Yearly revision",
+     "produktion_mw": 274
+    },
+    {
      "namn": "Kobbelv",
      "kraftslag": "vattenkraft",
      "mw": 300,
@@ -1691,14 +1702,6 @@
      "mw": 369,
      "tillganglig_mw": 369,
      "status": "drift"
-    },
-    {
-     "namn": "Skjomen",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 309,
-     "status": "drift",
-     "produktion_mw": 274
     },
     {
      "namn": "Melkøya",
@@ -1845,6 +1848,16 @@
      "produktion_mw": 242
     },
     {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T14:00Z",
+     "typ": "planerat",
+     "orsak": "Control of regulator"
+    },
+    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1853,13 +1866,6 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
-    },
-    {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 630,
-     "status": "drift"
     },
     {
      "namn": "Lang Sima",
@@ -4046,16 +4052,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 510.0,
-     "status": "begransad",
-     "slut": "2026-11-30T06:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4074,6 +4070,13 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
