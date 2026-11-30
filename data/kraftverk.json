@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T09:58Z",
+ "uppdaterad": "2026-11-30T10:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3027,11 +3027,11 @@
      "namn": "Irsching",
      "kraftslag": "gas",
      "mw": 1422,
-     "tillganglig_mw": 380.0,
+     "tillganglig_mw": 458.0,
      "status": "begransad",
-     "slut": "2026-11-30T10:00Z",
-     "typ": "oplanerat",
-     "orsak": null
+     "slut": "2026-11-30T17:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Schluchsee",
@@ -4052,9 +4052,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 495.0,
+     "tillganglig_mw": 490.0,
      "status": "begransad",
-     "slut": "2026-11-30T10:00Z",
+     "slut": "2026-11-30T15:00Z",
      "typ": "oplanerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
