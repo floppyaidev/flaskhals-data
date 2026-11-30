@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T01:15Z",
+ "uppdaterad": "2026-11-30T01:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2049,7 +2049,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-11-28T21:45Z",
+   "produktion_tid": "2026-11-29T01:00Z",
    "verk": [
     {
      "namn": "Studstrupvaerket",
@@ -2175,7 +2175,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 152
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2188,7 +2188,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-11-28T21:45Z",
+   "produktion_tid": "2026-11-29T01:00Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2199,7 +2199,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Boiler trip\n(Following completion of planned maintenance, the unit is operating at reduced capacity.)",
-     "produktion_mw": 148
+     "produktion_mw": 113
     },
     {
      "namn": "Avedoerevaerket",
@@ -2207,7 +2207,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 478
+     "produktion_mw": 473
     },
     {
      "namn": "Asnaesvaerket",
@@ -2245,7 +2245,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 158
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2266,7 +2266,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-24T22:15Z",
+   "produktion_tid": "2026-11-25T01:15Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2277,7 +2277,7 @@
      "slut": "2026-12-07T01:00Z",
      "typ": "oplanerat",
      "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
-     "produktion_mw": 1552
+     "produktion_mw": 891
     },
     {
      "namn": "Vuosaari",
@@ -2299,7 +2299,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 739
+     "produktion_mw": 740
     },
     {
      "namn": "Olkiluoto 1",
@@ -2605,7 +2605,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 30
+     "produktion_mw": 27
     },
     {
      "namn": "Paskoonharju",
