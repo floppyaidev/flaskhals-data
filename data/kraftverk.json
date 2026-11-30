@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T23:31Z",
+ "uppdaterad": "2026-11-30T23:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2859,7 +2859,7 @@
      "mw": 2470,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-01T03:00Z",
+     "slut": "2026-12-01T09:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3014,12 +3014,12 @@
      "orsak": null
     },
     {
-     "namn": "Knapsack 1",
-     "kraftslag": "gas",
-     "mw": 784,
-     "tillganglig_mw": 440.0,
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
      "status": "begransad",
-     "slut": "2026-12-01T00:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3175,6 +3175,13 @@
      "status": "drift"
     },
     {
+     "namn": "Knapsack 1",
+     "kraftslag": "gas",
+     "mw": 784,
+     "tillganglig_mw": 784,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Heilbronn",
      "kraftslag": "kol",
      "mw": 778,
@@ -3190,13 +3197,6 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
