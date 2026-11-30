@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T20:29Z",
+ "uppdaterad": "2026-11-30T20:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2668,15 +2668,25 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-30T16:45Z",
+   "produktion_tid": "2026-11-30T19:45Z",
    "verk": [
+    {
+     "namn": "Auvere kondensatsioonielektrijaam",
+     "kraftslag": "oljeskiffer",
+     "mw": 270,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-13T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Leakage in the boiler Auvere primary superheater"
+    },
     {
      "namn": "Eesti Elektrijaam",
      "kraftslag": "oljeskiffer",
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 118
+     "produktion_mw": 157
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2684,14 +2694,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 127
-    },
-    {
-     "namn": "Auvere kondensatsioonielektrijaam",
-     "kraftslag": "oljeskiffer",
-     "mw": 270,
-     "tillganglig_mw": 270,
-     "status": "drift"
+     "produktion_mw": 173
     },
     {
      "namn": "IRU Elektrijaam",
@@ -2998,16 +3001,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 40.0,
-     "status": "begransad",
-     "slut": "2026-11-30T20:45Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3036,6 +3029,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "GuD Dormagen",
@@ -3117,6 +3120,13 @@
      "status": "drift"
     },
     {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3191,13 +3201,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
