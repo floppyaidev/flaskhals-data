@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T13:44Z",
+ "uppdaterad": "2026-11-30T14:44Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -120,6 +120,18 @@
    "nominell_mw": 1121.0,
    "tillganglig_mw": 0.0,
    "orsak": "Transition to cold shutdown for inspections of electric motors.",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "SE3"
+  },
+  {
+   "namn": "Oskarshamn 3",
+   "typ": "planerat",
+   "start": "2027-01-09T07:00Z",
+   "slut": "2027-01-09T20:30Z",
+   "nominell_mw": 1400.0,
+   "tillganglig_mw": 650.0,
+   "orsak": "Mandatory periodic valve test",
    "status": null,
    "kraftslag": "karnkraft",
    "zon": "SE3"
