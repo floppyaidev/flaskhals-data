@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T23:48Z",
+ "uppdaterad": "2026-11-30T23:59Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -16,7 +16,7 @@
   "NO": "2026-11-30T23:29Z",
   "DK": "2026-11-30T23:29Z",
   "FI": "2026-11-30T23:31Z",
-  "EE": "2026-11-30T20:48Z",
+  "EE": "2026-11-30T23:59Z",
   "LV": "2026-11-30T21:48Z",
   "LT": "2026-11-30T22:14Z",
   "PL": "2026-11-30T23:30Z",
@@ -1051,19 +1051,25 @@
   },
   "EE": {
    "lag_dagar": 0,
-   "data_tid": "2026-11-30T19:45Z",
+   "data_tid": "2026-11-30T22:45Z",
    "enheter": [
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 173,
-     "t": "2026-11-30T19:45Z"
+     "mw": 148,
+     "t": "2026-11-30T22:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG8",
      "kraftslag": "oljeskiffer",
-     "mw": 157,
-     "t": "2026-11-30T19:45Z"
+     "mw": 140,
+     "t": "2026-11-30T22:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG4",
+     "kraftslag": "oljeskiffer",
+     "mw": 11,
+     "t": "2026-11-30T22:45Z"
     },
     {
      "namn": "Auvere EJ- G1",
@@ -1076,12 +1082,6 @@
      "kraftslag": "oljeskiffer",
      "mw": 0,
      "t": "2026-11-30T08:30Z"
-    },
-    {
-     "namn": "Eesti Elektrijaam- TG4",
-     "kraftslag": "oljeskiffer",
-     "mw": 0,
-     "t": "2026-11-30T08:15Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
