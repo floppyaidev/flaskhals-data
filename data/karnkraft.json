@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T07:44Z",
+ "uppdaterad": "2026-11-30T08:44Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -64,6 +64,18 @@
   }
  ],
  "avbrott": [
+  {
+   "namn": "Loviisa 2",
+   "typ": "oplanerat",
+   "start": "2026-12-16T05:30Z",
+   "slut": "2026-12-16T16:00Z",
+   "nominell_mw": 496.0,
+   "tillganglig_mw": 250.0,
+   "orsak": "Turbine test",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "FI"
+  },
   {
    "namn": "Olkiluoto 1",
    "typ": "planerat",
