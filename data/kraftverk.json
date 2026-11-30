@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T03:29Z",
+ "uppdaterad": "2026-11-30T03:47Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2958,16 +2958,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-30T03:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3018,6 +3008,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Küstenkraftwerk",
      "kraftslag": "gas",
      "mw": 190,
@@ -3064,6 +3064,16 @@
      "tillganglig_mw": 440.0,
      "status": "begransad",
      "slut": "2026-11-30T22:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 640.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3217,13 +3227,6 @@
      "status": "drift"
     },
     {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 717,
-     "status": "drift"
-    },
-    {
      "namn": "Weiher",
      "kraftslag": "kol",
      "mw": 656,
@@ -3277,6 +3280,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -3403,13 +3413,6 @@
      "kraftslag": "vind_hav",
      "mw": 332,
      "tillganglig_mw": 332,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
