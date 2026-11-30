@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T09:28Z",
+ "uppdaterad": "2026-11-30T09:50Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2770,7 +2770,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-29T05:15Z",
+   "produktion_tid": "2026-11-29T09:30Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2869,7 +2869,7 @@
      "mw": 2011,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-01T13:30Z",
+     "slut": "2026-12-01T16:30Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3014,11 +3014,11 @@
      "orsak": null
     },
     {
-     "namn": "KW Mittelsbueren",
-     "kraftslag": "gas",
-     "mw": 176,
-     "tillganglig_mw": 0,
-     "status": "still",
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 305.0,
+     "status": "begransad",
      "slut": "2026-11-30T11:00Z",
      "typ": "planerat",
      "orsak": null
@@ -3029,7 +3029,7 @@
      "mw": 1422,
      "tillganglig_mw": 380.0,
      "status": "begransad",
-     "slut": "2026-11-30T17:00Z",
+     "slut": "2026-11-30T10:00Z",
      "typ": "oplanerat",
      "orsak": null
     },
@@ -3092,13 +3092,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 2470,
-     "status": "drift"
     },
     {
      "namn": "Niederaußem",
@@ -3637,6 +3630,13 @@
      "kraftslag": "avfall",
      "mw": 179,
      "tillganglig_mw": 179,
+     "status": "drift"
+    },
+    {
+     "namn": "KW Mittelsbueren",
+     "kraftslag": "gas",
+     "mw": 176,
+     "tillganglig_mw": 176,
      "status": "drift"
     },
     {
