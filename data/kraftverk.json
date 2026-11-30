@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T10:53Z",
+ "uppdaterad": "2026-11-30T11:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2269,7 +2269,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-25T07:45Z",
+   "produktion_tid": "2026-11-25T11:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2291,7 +2291,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "VuBKT4 maintenance limits VuB6 to the half power",
-     "produktion_mw": 226
+     "produktion_mw": 231
     },
     {
      "namn": "Olkiluoto 1",
@@ -2302,7 +2302,7 @@
      "slut": "2026-12-02T04:00Z",
      "typ": "planerat",
      "orsak": "Repair",
-     "produktion_mw": 895
+     "produktion_mw": 893
     },
     {
      "namn": "Olkiluoto 2",
@@ -2337,7 +2337,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 511
+     "produktion_mw": 513
     },
     {
      "namn": "Kristiina",
@@ -2359,7 +2359,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 97
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2390,7 +2390,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 175
+     "produktion_mw": 184
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2537,7 +2537,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 145
+     "produktion_mw": 144
     },
     {
      "namn": "Haapaniemi",
@@ -2596,7 +2596,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 111
+     "produktion_mw": 102
     },
     {
      "namn": "Olkiluoto kt",
@@ -2611,7 +2611,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 13
+     "produktion_mw": 14
     },
     {
      "namn": "Paskoonharju",
@@ -2634,7 +2634,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 96
     },
     {
      "namn": "Metsälä",
@@ -3014,14 +3014,14 @@
      "orsak": null
     },
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 305.0,
-     "status": "begransad",
-     "slut": "2026-11-30T11:00Z",
+     "namn": "Küstenkraftwerk",
+     "kraftslag": "gas",
+     "mw": 190,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T20:00Z",
      "typ": "planerat",
-     "orsak": null
+     "orsak": "Other"
     },
     {
      "namn": "Irsching",
@@ -3092,6 +3092,13 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "Niederaußem",
@@ -3595,13 +3602,6 @@
      "kraftslag": "gas",
      "mw": 195,
      "tillganglig_mw": 195,
-     "status": "drift"
-    },
-    {
-     "namn": "Küstenkraftwerk",
-     "kraftslag": "gas",
-     "mw": 190,
-     "tillganglig_mw": 190,
      "status": "drift"
     },
     {
