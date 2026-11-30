@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T02:28Z",
+ "uppdaterad": "2026-11-30T02:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2964,7 +2964,7 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-11-30T03:30Z",
-     "typ": "oplanerat",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3008,13 +3008,13 @@
      "orsak": null
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
+     "namn": "Huntorf",
+     "kraftslag": "gas",
+     "mw": 321,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-11-30T23:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-11-30T09:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3064,16 +3064,6 @@
      "tillganglig_mw": 440.0,
      "status": "begransad",
      "slut": "2026-11-30T22:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 640.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3224,6 +3214,13 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 717,
      "status": "drift"
     },
     {
@@ -3409,10 +3406,10 @@
      "status": "drift"
     },
     {
-     "namn": "Huntorf",
-     "kraftslag": "gas",
-     "mw": 321,
-     "tillganglig_mw": 321,
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
