@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T14:28Z",
+ "uppdaterad": "2026-11-30T14:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1123,16 +1123,6 @@
      "produktion_mw": 257
     },
     {
-     "namn": "Saurdal Magasin",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-11-30T16:00Z",
-     "typ": "oplanerat",
-     "orsak": "Water leakage in oil system"
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1155,6 +1145,13 @@
      "kraftslag": "vattenkraft",
      "mw": 372,
      "tillganglig_mw": 372,
+     "status": "drift"
+    },
+    {
+     "namn": "Saurdal Magasin",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -2671,7 +2668,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-11-30T10:45Z",
+   "produktion_tid": "2026-11-30T13:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2679,7 +2676,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 115
+     "produktion_mw": 122
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2687,7 +2684,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 150
+     "produktion_mw": 165
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2941,6 +2938,16 @@
      "orsak": null
     },
     {
+     "namn": "Franken I",
+     "kraftslag": "gas",
+     "mw": 823,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T15:15Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3021,16 +3028,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Irsching",
-     "kraftslag": "gas",
-     "mw": 1422,
-     "tillganglig_mw": 458.0,
-     "status": "begransad",
-     "slut": "2026-11-30T17:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3047,6 +3044,16 @@
      "tillganglig_mw": 440.0,
      "status": "begransad",
      "slut": "2026-11-30T22:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 640.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3109,6 +3116,13 @@
      "status": "drift"
     },
     {
+     "namn": "Irsching",
+     "kraftslag": "gas",
+     "mw": 1422,
+     "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
      "namn": "Datteln",
      "kraftslag": "kol",
      "mw": 1052,
@@ -3158,13 +3172,6 @@
      "status": "drift"
     },
     {
-     "namn": "Franken I",
-     "kraftslag": "gas",
-     "mw": 823,
-     "tillganglig_mw": 823,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Heilbronn",
      "kraftslag": "kol",
      "mw": 778,
@@ -3197,13 +3204,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 717,
      "status": "drift"
     },
     {
