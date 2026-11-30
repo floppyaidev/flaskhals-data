@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T01:29Z",
+ "uppdaterad": "2026-11-30T01:46Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -341,7 +341,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 3282.0,
+     "tillganglig_mw": 2802.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -376,6 +376,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 870,
        "slut": "2026-12-06T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Waldeck II",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 480,
+       "slut": "2026-11-30T03:30Z",
        "orsak": null
       },
       {

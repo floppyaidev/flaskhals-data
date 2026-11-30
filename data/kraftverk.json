@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-11-30T01:29Z",
+ "uppdaterad": "2026-11-30T01:46Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2958,6 +2958,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T03:30Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -2991,6 +3001,16 @@
      "namn": "HAMBORN-KW",
      "kraftslag": "kolgas",
      "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-11-30T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-11-30T23:00Z",
@@ -3263,13 +3283,6 @@
      "status": "drift"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 480,
-     "status": "drift"
-    },
-    {
      "namn": "UW Bertikow Wind",
      "kraftslag": "vind_land",
      "mw": 475,
@@ -3400,13 +3413,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
