@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T08:48Z",
+ "uppdaterad": "2026-12-01T09:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2269,7 +2269,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-26T05:45Z",
+   "produktion_tid": "2026-11-26T08:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2291,7 +2291,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "VuBKT4 maintenance limits VuB6 to the half power",
-     "produktion_mw": 151
+     "produktion_mw": 221
     },
     {
      "namn": "Olkiluoto 1",
@@ -2302,7 +2302,7 @@
      "slut": "2026-12-02T04:00Z",
      "typ": "planerat",
      "orsak": "Repair",
-     "produktion_mw": 892
+     "produktion_mw": 893
     },
     {
      "namn": "Olkiluoto 2",
@@ -2313,7 +2313,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 742
     },
     {
      "namn": "Meri-Pori",
@@ -2359,7 +2359,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 24
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2374,7 +2374,7 @@
      "mw": 354,
      "tillganglig_mw": 354,
      "status": "drift",
-     "produktion_mw": 62
+     "produktion_mw": 69
     },
     {
      "namn": "Forssa",
@@ -2390,7 +2390,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 191
+     "produktion_mw": 185
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2478,7 +2478,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 127
+     "produktion_mw": 148
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2537,7 +2537,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 143
+     "produktion_mw": 144
     },
     {
      "namn": "Haapaniemi",
@@ -2596,7 +2596,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 103
     },
     {
      "namn": "Olkiluoto kt",
@@ -2611,7 +2611,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 16
+     "produktion_mw": 9
     },
     {
      "namn": "Paskoonharju",
@@ -2634,7 +2634,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 93
     },
     {
      "namn": "Metsälä",
@@ -2970,16 +2970,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T09:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3040,16 +3030,6 @@
      "orsak": "External Factors"
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 433.0,
-     "status": "begransad",
-     "slut": "2026-12-01T09:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3108,6 +3088,13 @@
      "slut": "2026-12-01T16:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 2197,
+     "status": "drift"
     },
     {
      "namn": "KW Lippendorf",
@@ -3289,6 +3276,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -4058,23 +4052,13 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 550.0,
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 500.0,
      "status": "begransad",
-     "slut": "2026-12-01T09:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-01T09:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-01T11:00Z",
+     "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
@@ -4085,17 +4069,17 @@
      "status": "drift"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
+    },
+    {
      "namn": "Żarnowiec",
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
-     "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
@@ -4282,6 +4266,13 @@
     },
     {
      "namn": "Nowa",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
