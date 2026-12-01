@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T01:29Z",
+ "uppdaterad": "2026-12-01T01:47Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2859,7 +2859,7 @@
      "mw": 2470,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-01T09:00Z",
+     "slut": "2026-12-01T11:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2974,6 +2974,16 @@
      "orsak": null
     },
     {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T07:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3014,22 +3024,22 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-06T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3213,6 +3223,13 @@
      "status": "drift"
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
@@ -3259,13 +3276,6 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
-     "status": "drift"
-    },
-    {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -3399,13 +3409,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
