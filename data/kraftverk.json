@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T03:29Z",
+ "uppdaterad": "2026-12-01T03:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3037,6 +3037,26 @@
      "orsak": null
     },
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 433.0,
+     "status": "begransad",
+     "slut": "2026-12-01T09:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Irsching",
+     "kraftslag": "gas",
+     "mw": 1422,
+     "tillganglig_mw": 395.0,
+     "status": "begransad",
+     "slut": "2026-12-01T08:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3055,16 +3075,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 600.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "GuD Dormagen",
@@ -3107,13 +3117,6 @@
      "orsak": null
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 2197,
-     "status": "drift"
-    },
-    {
      "namn": "KW Lippendorf",
      "kraftslag": "brunkol",
      "mw": 1782,
@@ -3125,13 +3128,6 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
-     "status": "drift"
-    },
-    {
-     "namn": "Irsching",
-     "kraftslag": "gas",
-     "mw": 1422,
-     "tillganglig_mw": 1422,
      "status": "drift"
     },
     {
@@ -3237,6 +3233,13 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
