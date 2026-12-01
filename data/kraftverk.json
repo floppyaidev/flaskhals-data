@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T04:59Z",
+ "uppdaterad": "2026-12-01T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -615,6 +615,16 @@
    "produktion_tid": "2026-11-26T04:00Z",
    "verk": [
     {
+     "namn": "Ringhals 4",
+     "kraftslag": "karnkraft",
+     "mw": 1134,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T22:59Z",
+     "typ": "oplanerat",
+     "orsak": "Power reduction due to seal leakage."
+    },
+    {
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
@@ -649,13 +659,6 @@
      "tillganglig_mw": 1172,
      "status": "drift",
      "produktion_mw": 1221
-    },
-    {
-     "namn": "Ringhals 4",
-     "kraftslag": "karnkraft",
-     "mw": 1134,
-     "tillganglig_mw": 1134,
-     "status": "drift"
     },
     {
      "namn": "Forsmark block 1",
@@ -2967,16 +2970,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Kraftwerk Rostock",
-     "kraftslag": "kol",
-     "mw": 514,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Waldeck II",
      "kraftslag": "pumpkraft",
      "mw": 480,
@@ -3278,6 +3271,13 @@
      "kraftslag": "kol",
      "mw": 595,
      "tillganglig_mw": 595,
+     "status": "drift"
+    },
+    {
+     "namn": "Kraftwerk Rostock",
+     "kraftslag": "kol",
+     "mw": 514,
+     "tillganglig_mw": 514,
      "status": "drift"
     },
     {
