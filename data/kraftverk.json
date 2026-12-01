@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T15:59Z",
+ "uppdaterad": "2026-12-01T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2297,17 +2297,6 @@
      "produktion_mw": 231
     },
     {
-     "namn": "Olkiluoto 1",
-     "kraftslag": "karnkraft",
-     "mw": 890,
-     "tillganglig_mw": 465.0,
-     "status": "begransad",
-     "slut": "2026-12-01T16:00Z",
-     "typ": "planerat",
-     "orsak": "Repair",
-     "produktion_mw": 893
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2317,6 +2306,14 @@
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
      "produktion_mw": 741
+    },
+    {
+     "namn": "Olkiluoto 1",
+     "kraftslag": "karnkraft",
+     "mw": 890,
+     "tillganglig_mw": 890,
+     "status": "drift",
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -3073,16 +3070,6 @@
      "orsak": null
     },
     {
-     "namn": "OWP Butendiek",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 158.0,
-     "status": "begransad",
-     "slut": "2026-12-01T16:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3465,6 +3452,13 @@
      "kraftslag": "pumpkraft",
      "mw": 289,
      "tillganglig_mw": 289,
+     "status": "drift"
+    },
+    {
+     "namn": "OWP Butendiek",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
      "status": "drift"
     },
     {
@@ -4052,16 +4046,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 495.0,
-     "status": "begransad",
-     "slut": "2026-12-01T16:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4080,6 +4064,13 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
