@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T03:59Z",
+ "uppdaterad": "2026-12-01T04:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3037,6 +3037,16 @@
      "orsak": null
     },
     {
+     "namn": "Küstenkraftwerk",
+     "kraftslag": "gas",
+     "mw": 190,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T12:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Niederaußem",
      "kraftslag": "brunkol",
      "mw": 2197,
@@ -3604,13 +3614,6 @@
      "kraftslag": "gas",
      "mw": 195,
      "tillganglig_mw": 195,
-     "status": "drift"
-    },
-    {
-     "namn": "Küstenkraftwerk",
-     "kraftslag": "gas",
-     "mw": 190,
-     "tillganglig_mw": 190,
      "status": "drift"
     },
     {
