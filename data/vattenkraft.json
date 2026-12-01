@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T16:29Z",
+ "uppdaterad": "2026-12-01T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,15 +9,8 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3926,
-     "tillganglig_mw": 3024,
+     "tillganglig_mw": 3498,
      "avbrott": [
-      {
-       "namn": "Letsi",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 474,
-       "slut": "2026-12-01T16:30Z",
-       "orsak": "unplanned failure"
-      },
       {
        "namn": "Messaure",
        "tillganglig_mw": 0.0,
@@ -320,7 +313,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-30T14:00Z",
+   "produktion_tid": "2026-11-30T14:15Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",

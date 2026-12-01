@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-01T16:29Z",
+ "uppdaterad": "2026-12-01T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-11-26T13:00Z",
    "verk": [
-    {
-     "namn": "Letsi",
-     "kraftslag": "vattenkraft",
-     "mw": 474,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T16:30Z",
-     "typ": "oplanerat",
-     "orsak": "unplanned failure",
-     "alv": "Luleälven",
-     "produktion_mw": 309
-    },
     {
      "namn": "Messaure",
      "kraftslag": "vattenkraft",
@@ -44,6 +32,15 @@
      "mw": 645,
      "tillganglig_mw": 645,
      "status": "drift"
+    },
+    {
+     "namn": "Letsi",
+     "kraftslag": "vattenkraft",
+     "mw": 474,
+     "tillganglig_mw": 474,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 309
     },
     {
      "namn": "Porjus",
@@ -2776,7 +2773,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-30T14:00Z",
+   "produktion_tid": "2026-11-30T14:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
