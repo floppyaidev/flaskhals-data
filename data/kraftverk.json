@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T07:59Z",
+ "uppdaterad": "2026-12-01T08:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3050,16 +3050,6 @@
      "orsak": null
     },
     {
-     "namn": "Irsching",
-     "kraftslag": "gas",
-     "mw": 1422,
-     "tillganglig_mw": 395.0,
-     "status": "begransad",
-     "slut": "2026-12-01T08:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3131,6 +3121,13 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
+     "status": "drift"
+    },
+    {
+     "namn": "Irsching",
+     "kraftslag": "gas",
+     "mw": 1422,
+     "tillganglig_mw": 1422,
      "status": "drift"
     },
     {
