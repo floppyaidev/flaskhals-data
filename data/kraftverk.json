@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T11:51Z",
+ "uppdaterad": "2026-12-01T11:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2269,7 +2269,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-26T08:45Z",
+   "produktion_tid": "2026-11-26T11:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2280,7 +2280,7 @@
      "slut": "2026-12-07T01:00Z",
      "typ": "oplanerat",
      "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
-     "produktion_mw": 0
+     "produktion_mw": 444
     },
     {
      "namn": "Vuosaari",
@@ -2291,7 +2291,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "VuBKT4 maintenance limits VuB6 to the half power",
-     "produktion_mw": 221
+     "produktion_mw": 193
     },
     {
      "namn": "Olkiluoto 1",
@@ -2302,7 +2302,7 @@
      "slut": "2026-12-02T04:00Z",
      "typ": "planerat",
      "orsak": "Repair",
-     "produktion_mw": 893
+     "produktion_mw": 892
     },
     {
      "namn": "Olkiluoto 2",
@@ -2313,7 +2313,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 742
+     "produktion_mw": 740
     },
     {
      "namn": "Meri-Pori",
@@ -2359,7 +2359,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 24
+     "produktion_mw": 42
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2374,7 +2374,7 @@
      "mw": 354,
      "tillganglig_mw": 354,
      "status": "drift",
-     "produktion_mw": 69
+     "produktion_mw": 110
     },
     {
      "namn": "Forssa",
@@ -2390,7 +2390,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 185
+     "produktion_mw": 173
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2478,7 +2478,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 149
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2537,7 +2537,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 144
+     "produktion_mw": 145
     },
     {
      "namn": "Haapaniemi",
@@ -2596,7 +2596,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 103
+     "produktion_mw": 100
     },
     {
      "namn": "Olkiluoto kt",
@@ -2611,7 +2611,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 9
+     "produktion_mw": 10
     },
     {
      "namn": "Paskoonharju",
