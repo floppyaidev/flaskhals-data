@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T07:29Z",
+ "uppdaterad": "2026-12-01T07:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2885,7 +2885,7 @@
      "mw": 2011,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-01T16:30Z",
+     "slut": "2026-12-01T18:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2968,6 +2968,16 @@
      "slut": "2026-12-12T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T09:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Sued GuD1",
@@ -3282,13 +3292,6 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
-     "status": "drift"
-    },
-    {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -3953,7 +3956,7 @@
      "mw": 1258,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-02-28T23:00Z",
+     "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul"
     },
@@ -3973,7 +3976,7 @@
      "mw": 835,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-01T23:00Z",
+     "slut": "2026-12-04T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
@@ -4058,13 +4061,23 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 550.0,
      "status": "begransad",
      "slut": "2026-12-01T09:00Z",
-     "typ": "planerat",
+     "typ": "oplanerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-01T09:00Z",
+     "typ": "oplanerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
@@ -4075,17 +4088,17 @@
      "status": "drift"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
-     "status": "drift"
-    },
-    {
      "namn": "Żarnowiec",
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
@@ -4272,13 +4285,6 @@
     },
     {
      "namn": "Nowa",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
