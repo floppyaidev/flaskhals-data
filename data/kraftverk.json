@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T06:59Z",
+ "uppdaterad": "2026-12-01T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2970,16 +2970,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T07:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3292,6 +3282,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
