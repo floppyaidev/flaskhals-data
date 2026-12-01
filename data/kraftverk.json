@@ -1,10 +1,22 @@
 {
- "uppdaterad": "2026-12-01T13:28Z",
+ "uppdaterad": "2026-12-01T13:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-11-26T10:00Z",
    "verk": [
+    {
+     "namn": "Letsi",
+     "kraftslag": "vattenkraft",
+     "mw": 474,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-01T16:30Z",
+     "typ": "oplanerat",
+     "orsak": "unplanned failure",
+     "alv": "Luleälven",
+     "produktion_mw": 310
+    },
     {
      "namn": "Messaure",
      "kraftslag": "vattenkraft",
@@ -32,15 +44,6 @@
      "mw": 645,
      "tillganglig_mw": 645,
      "status": "drift"
-    },
-    {
-     "namn": "Letsi",
-     "kraftslag": "vattenkraft",
-     "mw": 474,
-     "tillganglig_mw": 474,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 310
     },
     {
      "namn": "Porjus",
@@ -1847,7 +1850,7 @@
      "mw": 630,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-04T14:00Z",
+     "slut": "2026-12-02T17:00Z",
      "typ": "planerat",
      "orsak": "Control of regulator"
     },
@@ -2299,7 +2302,7 @@
      "mw": 890,
      "tillganglig_mw": 465.0,
      "status": "begransad",
-     "slut": "2026-12-02T04:00Z",
+     "slut": "2026-12-01T16:00Z",
      "typ": "planerat",
      "orsak": "Repair",
      "produktion_mw": 892
@@ -2776,7 +2779,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-30T10:30Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4505,16 +4508,6 @@
    "produktion_tid": "2026-11-29T22:45Z",
    "verk": [
     {
-     "namn": "Velsen",
-     "kraftslag": "gas",
-     "mw": 869,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T14:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Moerdijk",
      "kraftslag": "gas",
      "mw": 766,
@@ -4604,6 +4597,13 @@
      "tillganglig_mw": 928,
      "status": "drift",
      "produktion_mw": 897
+    },
+    {
+     "namn": "Velsen",
+     "kraftslag": "gas",
+     "mw": 869,
+     "tillganglig_mw": 869,
+     "status": "drift"
     },
     {
      "namn": "OWF Hollandse Kust Noord",

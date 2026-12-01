@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T13:28Z",
+ "uppdaterad": "2026-12-01T13:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,8 +9,15 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3926,
-     "tillganglig_mw": 3498,
+     "tillganglig_mw": 3024,
      "avbrott": [
+      {
+       "namn": "Letsi",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 474,
+       "slut": "2026-12-01T16:30Z",
+       "orsak": "unplanned failure"
+      },
       {
        "namn": "Messaure",
        "tillganglig_mw": 0.0,
@@ -259,7 +266,7 @@
        "namn": "Sy Sima",
        "tillganglig_mw": 0.0,
        "nominell_mw": 630,
-       "slut": "2026-12-04T14:00Z",
+       "slut": "2026-12-02T17:00Z",
        "orsak": "Control of regulator"
       },
       {
@@ -313,7 +320,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-30T10:30Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
