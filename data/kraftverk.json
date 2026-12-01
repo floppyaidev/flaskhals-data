@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-01T19:49Z",
+ "uppdaterad": "2026-12-01T19:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-26T16:00Z",
+   "produktion_tid": "2026-11-26T19:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 289
+     "produktion_mw": 290
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 502
+     "produktion_mw": 504
     },
     {
      "namn": "MarkbygdenETT",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 294
+     "produktion_mw": 297
     },
     {
      "namn": "Ligga",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 290
+     "produktion_mw": 289
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 102
+     "produktion_mw": 116
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-26T16:00Z",
+   "produktion_tid": "2026-11-26T19:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -464,7 +464,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 118
+     "produktion_mw": 122
     },
     {
      "namn": "Hocksjön",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-26T16:00Z",
+   "produktion_tid": "2026-11-26T19:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -633,7 +633,7 @@
      "slut": "2026-12-02T07:00Z",
      "typ": "planerat",
      "orsak": "Transition to cold shutdown for inspections of electric motors.",
-     "produktion_mw": 1121
+     "produktion_mw": 1120
     },
     {
      "namn": "Ringhals 3",
@@ -658,7 +658,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1222
+     "produktion_mw": 1223
     },
     {
      "namn": "Forsmark block 1",
@@ -666,7 +666,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 680
+     "produktion_mw": 678
     },
     {
      "namn": "Värtaverket",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 293
+     "produktion_mw": 201
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +704,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 75
+     "produktion_mw": 76
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-26T16:00Z",
+   "produktion_tid": "2026-11-26T19:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
