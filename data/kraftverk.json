@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T16:59Z",
+ "uppdaterad": "2026-12-01T17:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3903,16 +3903,6 @@
      "orsak": "Short-term planned outage"
     },
     {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T17:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4041,6 +4031,13 @@
      "slut": "2026-12-07T12:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
+    },
+    {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 1674,
+     "status": "drift"
     },
     {
      "namn": "Baltic Power",
@@ -4496,6 +4493,16 @@
    "produktion_tid": "2026-11-29T22:45Z",
    "verk": [
     {
+     "namn": "Velsen",
+     "kraftslag": "gas",
+     "mw": 869,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T20:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Moerdijk",
      "kraftslag": "gas",
      "mw": 766,
@@ -4585,13 +4592,6 @@
      "tillganglig_mw": 928,
      "status": "drift",
      "produktion_mw": 897
-    },
-    {
-     "namn": "Velsen",
-     "kraftslag": "gas",
-     "mw": 869,
-     "tillganglig_mw": 869,
-     "status": "drift"
     },
     {
      "namn": "OWF Hollandse Kust Noord",
