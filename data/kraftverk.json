@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-01T22:48Z",
+ "uppdaterad": "2026-12-01T23:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-26T19:00Z",
+   "produktion_tid": "2026-11-26T23:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 290
+     "produktion_mw": 301
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 504
+     "produktion_mw": 525
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 291
+     "produktion_mw": 163
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 289
+     "produktion_mw": 287
     },
     {
      "namn": "Djupdal",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 297
+     "produktion_mw": 293
     },
     {
      "namn": "Ligga",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 115
+     "produktion_mw": 118
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 289
+     "produktion_mw": 263
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 69
+     "produktion_mw": 70
     },
     {
      "namn": "Gråberget",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 116
+     "produktion_mw": 73
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-26T19:00Z",
+   "produktion_tid": "2026-11-26T23:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 333
+     "produktion_mw": 290
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-26T19:00Z",
+   "produktion_tid": "2026-11-26T23:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -666,7 +666,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 678
+     "produktion_mw": 676
     },
     {
      "namn": "Värtaverket",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 201
+     "produktion_mw": 0
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +704,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 76
+     "produktion_mw": 56
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-26T19:00Z",
+   "produktion_tid": "2026-11-26T23:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -2773,7 +2773,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-11-30T14:15Z",
+   "produktion_tid": "2026-11-30T23:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2984,26 +2984,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3343,6 +3323,13 @@
      "status": "drift"
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
+     "status": "drift"
+    },
+    {
      "namn": "Arkona",
      "kraftslag": "vind_hav",
      "mw": 378,
@@ -3396,6 +3383,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3906,6 +3900,16 @@
      "orsak": "Short-term planned outage"
     },
     {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-03T21:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
+    },
+    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4034,13 +4038,6 @@
      "slut": "2026-12-07T12:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 1674,
-     "status": "drift"
     },
     {
      "namn": "Baltic Power",
