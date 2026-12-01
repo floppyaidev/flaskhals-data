@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T11:59Z",
+ "uppdaterad": "2026-12-01T12:31Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2674,7 +2674,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-01T08:45Z",
+   "produktion_tid": "2026-12-01T11:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2685,7 +2685,7 @@
      "slut": "2026-12-03T23:00Z",
      "typ": "planerat",
      "orsak": "Repair of the turbine armature",
-     "produktion_mw": 301
+     "produktion_mw": 319
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2703,7 +2703,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 171
+     "produktion_mw": 176
     },
     {
      "namn": "IRU Elektrijaam",
@@ -3008,16 +3008,6 @@
      "slut": "2026-12-01T23:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Küstenkraftwerk",
-     "kraftslag": "gas",
-     "mw": 190,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T12:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
     },
     {
      "namn": "Niederaußem",
@@ -3602,6 +3592,13 @@
      "kraftslag": "gas",
      "mw": 195,
      "tillganglig_mw": 195,
+     "status": "drift"
+    },
+    {
+     "namn": "Küstenkraftwerk",
+     "kraftslag": "gas",
+     "mw": 190,
+     "tillganglig_mw": 190,
      "status": "drift"
     },
     {
