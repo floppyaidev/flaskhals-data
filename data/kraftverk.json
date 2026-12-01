@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T10:59Z",
+ "uppdaterad": "2026-12-01T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2860,16 +2860,6 @@
    "produktion_tid": null,
    "verk": [
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3088,6 +3078,13 @@
      "slut": "2026-12-01T16:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "KW Lippendorf",
@@ -4052,6 +4049,16 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 495.0,
+     "status": "begransad",
+     "slut": "2026-12-01T16:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4070,13 +4077,6 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
-     "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
