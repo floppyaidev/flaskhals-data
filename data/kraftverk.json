@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T17:29Z",
+ "uppdaterad": "2026-12-01T17:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2867,16 +2867,6 @@
      "orsak": null
     },
     {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-01T18:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3037,6 +3027,16 @@
      "orsak": null
     },
     {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
+    },
+    {
      "namn": "GuD Dormagen",
      "kraftslag": "gas",
      "mw": 562,
@@ -3071,6 +3071,13 @@
      "kraftslag": "brunkol",
      "mw": 2470,
      "tillganglig_mw": 2470,
+     "status": "drift"
+    },
+    {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 2011,
      "status": "drift"
     },
     {
@@ -3197,13 +3204,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
