@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-01T20:59Z",
+ "uppdaterad": "2026-12-01T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2857,6 +2857,16 @@
    "produktion_tid": null,
    "verk": [
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -2997,13 +3007,13 @@
      "orsak": null
     },
     {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 523.0,
+     "namn": "KMW_GENERATION",
+     "kraftslag": "gas",
+     "mw": 870,
+     "tillganglig_mw": 11.0,
      "status": "begransad",
-     "slut": "2026-12-07T09:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-02T05:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3120,13 +3130,6 @@
      "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "KMW_GENERATION",
-     "kraftslag": "gas",
-     "mw": 870,
-     "tillganglig_mw": 870,
      "status": "drift"
     },
     {
