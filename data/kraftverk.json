@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-02T13:59Z",
+ "uppdaterad": "2026-12-02T14:17Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-27T11:00Z",
+   "produktion_tid": "2026-11-27T14:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 300
+     "produktion_mw": 301
     },
     {
      "namn": "Harsprånget",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 288
+     "produktion_mw": 273
     },
     {
      "namn": "Ligga",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 115
+     "produktion_mw": 116
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 263
+     "produktion_mw": 264
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 170
+     "produktion_mw": 157
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-27T11:00Z",
+   "produktion_tid": "2026-11-27T14:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 288
+     "produktion_mw": 310
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -464,7 +464,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 120
+     "produktion_mw": 114
     },
     {
      "namn": "Hocksjön",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-27T11:00Z",
+   "produktion_tid": "2026-11-27T14:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -647,7 +647,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1221
+     "produktion_mw": 1216
     },
     {
      "namn": "Forsmark block 2",
@@ -655,7 +655,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 713
+     "produktion_mw": 232
     },
     {
      "namn": "Forsmark block 1",
@@ -663,7 +663,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 887
+     "produktion_mw": 890
     },
     {
      "namn": "Värtaverket",
@@ -679,7 +679,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 70
+     "produktion_mw": 233
     },
     {
      "namn": "Stenungsund B3",
@@ -701,7 +701,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 78
+     "produktion_mw": 79
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -828,7 +828,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-27T11:00Z",
+   "produktion_tid": "2026-11-27T14:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -847,7 +847,7 @@
      "mw": 670,
      "tillganglig_mw": 670,
      "status": "drift",
-     "produktion_mw": 302
+     "produktion_mw": 322
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -2764,7 +2764,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-01T10:30Z",
+   "produktion_tid": "2026-12-01T14:30Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4034,16 +4034,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 490.0,
-     "status": "begransad",
-     "slut": "2026-12-02T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4062,6 +4052,13 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
