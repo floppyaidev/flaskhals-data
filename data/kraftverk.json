@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T02:59Z",
+ "uppdaterad": "2026-12-02T03:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4560,6 +4560,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 434.0,
+     "status": "begransad",
+     "slut": "2026-12-02T07:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Hollandse Kust West VI",
      "kraftslag": "vind_hav",
      "mw": 760,
@@ -4581,13 +4591,6 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
-     "status": "drift"
-    },
-    {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
