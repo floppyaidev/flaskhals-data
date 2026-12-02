@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T23:29Z",
+ "uppdaterad": "2026-12-02T23:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2998,6 +2998,16 @@
      "orsak": null
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3024,6 +3034,16 @@
      "tillganglig_mw": 90.0,
      "status": "begransad",
      "slut": "2026-12-06T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Kraftwerk Rostock",
+     "kraftslag": "kol",
+     "mw": 514,
+     "tillganglig_mw": 260.0,
+     "status": "begransad",
+     "slut": "2026-12-03T01:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3177,13 +3197,6 @@
      "status": "drift"
     },
     {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
@@ -3216,13 +3229,6 @@
      "kraftslag": "kol",
      "mw": 595,
      "tillganglig_mw": 595,
-     "status": "drift"
-    },
-    {
-     "namn": "Kraftwerk Rostock",
-     "kraftslag": "kol",
-     "mw": 514,
-     "tillganglig_mw": 514,
      "status": "drift"
     },
     {
