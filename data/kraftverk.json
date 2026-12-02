@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-02T17:14Z",
+ "uppdaterad": "2026-12-02T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-27T14:00Z",
+   "produktion_tid": "2026-11-27T17:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 301
+     "produktion_mw": 226
     },
     {
      "namn": "Harsprånget",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 100
+     "produktion_mw": 99
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 287
+     "produktion_mw": 236
     },
     {
      "namn": "Djupdal",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 273
+     "produktion_mw": 237
     },
     {
      "namn": "Ligga",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 116
+     "produktion_mw": 106
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 264
+     "produktion_mw": 235
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 69
+     "produktion_mw": 64
     },
     {
      "namn": "Gråberget",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-27T14:00Z",
+   "produktion_tid": "2026-11-27T17:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 310
+     "produktion_mw": 314
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-27T14:00Z",
+   "produktion_tid": "2026-11-27T17:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -633,7 +633,7 @@
      "slut": "2026-12-03T17:00Z",
      "typ": "oplanerat",
      "orsak": "Fault in electric motor",
-     "produktion_mw": 232
+     "produktion_mw": 0
     },
     {
      "namn": "Ringhals 3",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 233
+     "produktion_mw": 289
     },
     {
      "namn": "Stenungsund B3",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-27T14:00Z",
+   "produktion_tid": "2026-11-27T17:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -2764,7 +2764,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-01T14:30Z",
+   "produktion_tid": "2026-12-01T17:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4481,7 +4481,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-11-30T22:30Z",
+   "produktion_tid": "2026-12-01T22:00Z",
    "verk": [
     {
      "namn": "Velsen",
@@ -4579,7 +4579,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 444
+     "produktion_mw": 445
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4608,7 +4608,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 719
+     "produktion_mw": 715
     },
     {
      "namn": "Diemen",
@@ -4645,7 +4645,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 282
+     "produktion_mw": 454
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4660,7 +4660,7 @@
      "mw": 443,
      "tillganglig_mw": 443,
      "status": "drift",
-     "produktion_mw": 13
+     "produktion_mw": 0
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4750,7 +4750,7 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift",
-     "produktion_mw": 199
+     "produktion_mw": 200
     },
     {
      "namn": "Merwedekanaal 12",
@@ -4809,7 +4809,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 73
+     "produktion_mw": 104
     },
     {
      "namn": "PERGEN 2",
@@ -4817,7 +4817,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 70
+     "produktion_mw": 113
     },
     {
      "namn": "Prinses Alexia Windpark",
