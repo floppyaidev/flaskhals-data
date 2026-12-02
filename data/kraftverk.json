@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T05:29Z",
+ "uppdaterad": "2026-12-02T05:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3027,6 +3027,16 @@
      "orsak": null
     },
     {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
+    },
+    {
      "namn": "GuD Dormagen",
      "kraftslag": "gas",
      "mw": 562,
@@ -3194,13 +3204,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
@@ -4040,6 +4043,16 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 505.0,
+     "status": "begransad",
+     "slut": "2026-12-02T08:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4058,13 +4071,6 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
-     "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
