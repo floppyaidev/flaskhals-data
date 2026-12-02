@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T10:29Z",
+ "uppdaterad": "2026-12-02T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -167,7 +167,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9078,
-     "tillganglig_mw": 5682,
+     "tillganglig_mw": 5991,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -187,7 +187,7 @@
        "namn": "Tokke",
        "tillganglig_mw": 0.0,
        "nominell_mw": 440,
-       "slut": "2026-12-03T14:00Z",
+       "slut": "2026-12-05T15:00Z",
        "orsak": "Alignment of generator shaft"
       },
       {
@@ -196,13 +196,6 @@
        "nominell_mw": 415,
        "slut": "2026-12-21T11:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Vinje",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 309,
-       "slut": "2026-12-02T14:00Z",
-       "orsak": "Maintenance and brushgear replacement"
       }
      ],
      "produktion_mw": 3038,
