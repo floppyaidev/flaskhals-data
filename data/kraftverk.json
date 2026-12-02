@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T18:59Z",
+ "uppdaterad": "2026-12-02T19:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1842,16 +1842,6 @@
      "produktion_mw": 189
     },
     {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-02T19:00Z",
-     "typ": "planerat",
-     "orsak": "Control of regulator"
-    },
-    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1860,6 +1850,13 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
+    },
+    {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 630,
+     "status": "drift"
     },
     {
      "namn": "Lang Sima",
