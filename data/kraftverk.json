@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T16:59Z",
+ "uppdaterad": "2026-12-02T17:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1120,9 +1120,9 @@
      "mw": 415,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-02T17:00Z",
-     "typ": "planerat",
-     "orsak": "Efficiency measurement Holen G3",
+     "slut": "2026-12-21T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "High storage temperature",
      "produktion_mw": 272
     },
     {
@@ -1842,16 +1842,6 @@
      "produktion_mw": 263
     },
     {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-02T17:00Z",
-     "typ": "planerat",
-     "orsak": "Control of regulator"
-    },
-    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1860,6 +1850,13 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
+    },
+    {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 630,
+     "status": "drift"
     },
     {
      "namn": "Lang Sima",
@@ -4027,16 +4024,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 510.0,
-     "status": "begransad",
-     "slut": "2026-12-02T17:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4055,6 +4042,13 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
