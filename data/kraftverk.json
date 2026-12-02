@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T05:59Z",
+ "uppdaterad": "2026-12-02T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1129,6 +1129,17 @@
      "produktion_mw": 272
     },
     {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T10:00Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 0
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1174,14 +1185,6 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 176
-    },
-    {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 275,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Blåfal.V",
