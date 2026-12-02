@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T01:29Z",
+ "uppdaterad": "2026-12-02T01:46Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -30,6 +30,36 @@
      "produktion_mw": 301
     },
     {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 250.0,
+     "status": "begransad",
+     "slut": "2026-12-02T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Weather conditions are causing icing on the windfarm, leading to reduced availability. The duration of the event remains highly uncertain, and both available ca"
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 267.0,
+     "status": "begransad",
+     "slut": "2026-12-02T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Weather conditions are causing icing on the windfarm, leading to reduced availability. The duration of the event remains highly uncertain, and both available ca"
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 164.0,
+     "status": "begransad",
+     "slut": "2026-12-02T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Weather conditions are causing icing on the windfarm, leading to reduced availability. The duration of the event remains highly uncertain, and both available ca"
+    },
+    {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
      "mw": 811,
@@ -53,20 +83,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 287
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 374,
-     "status": "drift"
     },
     {
      "namn": "Ritsem",
@@ -103,13 +119,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 70
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 270,
-     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -2997,6 +3006,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3017,16 +3036,6 @@
      "orsak": null
     },
     {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3035,16 +3044,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 600.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "GuD Dormagen",
@@ -3196,10 +3195,24 @@
      "status": "drift"
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
@@ -3389,13 +3402,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
