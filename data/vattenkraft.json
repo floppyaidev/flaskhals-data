@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T06:59Z",
+ "uppdaterad": "2026-12-02T07:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -167,7 +167,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9078,
-     "tillganglig_mw": 5716,
+     "tillganglig_mw": 5407,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -194,8 +194,15 @@
        "namn": "Holen",
        "tillganglig_mw": 0.0,
        "nominell_mw": 415,
-       "slut": "2026-12-02T07:00Z",
-       "orsak": "Preparation for efficiency measurement"
+       "slut": "2026-12-21T11:00Z",
+       "orsak": "High storage temperature"
+      },
+      {
+       "namn": "Vinje",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 309,
+       "slut": "2026-12-02T14:00Z",
+       "orsak": "Maintenance and brushgear replacement"
       },
       {
        "namn": "Sønnå",
@@ -355,7 +362,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 3282.0,
+     "tillganglig_mw": 3162.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -397,6 +404,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-06T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Hohenwarte II",
+       "tillganglig_mw": 200.0,
+       "nominell_mw": 320,
+       "slut": "2026-12-03T12:00Z",
        "orsak": null
       }
      ],

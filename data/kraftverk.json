@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T06:59Z",
+ "uppdaterad": "2026-12-02T07:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1123,10 +1123,21 @@
      "mw": 415,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-02T07:00Z",
-     "typ": "planerat",
-     "orsak": "Preparation for efficiency measurement",
+     "slut": "2026-12-21T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "High storage temperature",
      "produktion_mw": 272
+    },
+    {
+     "namn": "Vinje",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T14:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance and brushgear replacement",
+     "produktion_mw": 176
     },
     {
      "namn": "Sønnå",
@@ -1177,14 +1188,6 @@
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
-    },
-    {
-     "namn": "Vinje",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 309,
-     "status": "drift",
-     "produktion_mw": 176
     },
     {
      "namn": "Blåfal.V",
@@ -3070,6 +3073,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Hohenwarte II",
+     "kraftslag": "pumpkraft",
+     "mw": 320,
+     "tillganglig_mw": 200.0,
+     "status": "begransad",
+     "slut": "2026-12-03T12:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3396,13 +3409,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Hohenwarte II",
-     "kraftslag": "pumpkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -4554,16 +4560,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 434.0,
-     "status": "begransad",
-     "slut": "2026-12-02T07:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Hollandse Kust West VI",
      "kraftslag": "vind_hav",
      "mw": 760,
@@ -4585,6 +4581,13 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
+     "status": "drift"
+    },
+    {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
