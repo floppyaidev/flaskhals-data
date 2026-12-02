@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T08:59Z",
+ "uppdaterad": "2026-12-02T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1143,17 +1143,6 @@
      "produktion_mw": 157
     },
     {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-02T09:00Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1191,6 +1180,14 @@
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Blåfal.V",
@@ -4552,16 +4549,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-02T09:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4796,6 +4783,13 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
