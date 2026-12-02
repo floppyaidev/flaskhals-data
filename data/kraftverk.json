@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T07:29Z",
+ "uppdaterad": "2026-12-02T07:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2732,7 +2732,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-11-30T21:00Z",
+   "produktion_tid": "2026-12-01T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -4052,16 +4052,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
-     "status": "begransad",
-     "slut": "2026-12-02T08:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4080,6 +4070,13 @@
      "kraftslag": "pumpkraft",
      "mw": 714,
      "tillganglig_mw": 714,
+     "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
      "status": "drift"
     },
     {
@@ -4549,6 +4546,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T09:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4783,13 +4790,6 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 220,
-     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
