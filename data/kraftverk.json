@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T18:29Z",
+ "uppdaterad": "2026-12-02T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1120,9 +1120,9 @@
      "mw": 415,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "High storage temperature",
+     "slut": "2026-12-03T18:00Z",
+     "typ": "planerat",
+     "orsak": "Dismantle measuring equipment",
      "produktion_mw": 270
     },
     {
@@ -1842,6 +1842,16 @@
      "produktion_mw": 189
     },
     {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T19:00Z",
+     "typ": "planerat",
+     "orsak": "Control of regulator"
+    },
+    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1850,13 +1860,6 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
-    },
-    {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 630,
-     "status": "drift"
     },
     {
      "namn": "Lang Sima",
@@ -2998,12 +3001,32 @@
      "orsak": null
     },
     {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 235.0,
+     "status": "begransad",
+     "slut": "2026-12-02T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-06T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3016,6 +3039,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "GuD Dormagen",
@@ -3107,13 +3140,6 @@
      "status": "drift"
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3184,24 +3210,10 @@
      "status": "drift"
     },
     {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
