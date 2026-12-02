@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T09:59Z",
+ "uppdaterad": "2026-12-02T10:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4052,10 +4052,10 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 500.0,
+     "tillganglig_mw": 495.0,
      "status": "begransad",
-     "slut": "2026-12-02T10:00Z",
-     "typ": "planerat",
+     "slut": "2026-12-02T11:00Z",
+     "typ": "oplanerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
@@ -4557,6 +4557,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Den Haag",
+     "kraftslag": "gas",
+     "mw": 112,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-02T15:30Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Hollandse Kust West VI",
      "kraftslag": "vind_hav",
      "mw": 760,
@@ -4873,13 +4883,6 @@
      "kraftslag": "vind_land",
      "mw": 117,
      "tillganglig_mw": 117,
-     "status": "drift"
-    },
-    {
-     "namn": "Den Haag",
-     "kraftslag": "gas",
-     "mw": 112,
-     "tillganglig_mw": 112,
      "status": "drift"
     },
     {
