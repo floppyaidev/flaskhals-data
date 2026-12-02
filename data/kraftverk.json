@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-02T15:59Z",
+ "uppdaterad": "2026-12-02T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -625,6 +625,17 @@
      "orsak": "Power reduction due to seal leakage."
     },
     {
+     "namn": "Forsmark block 2",
+     "kraftslag": "karnkraft",
+     "mw": 1121,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-03T17:00Z",
+     "typ": "oplanerat",
+     "orsak": "Fault in electric motor",
+     "produktion_mw": 232
+    },
+    {
      "namn": "Ringhals 3",
      "kraftslag": "karnkraft",
      "mw": 1063,
@@ -648,14 +659,6 @@
      "tillganglig_mw": 1172,
      "status": "drift",
      "produktion_mw": 1216
-    },
-    {
-     "namn": "Forsmark block 2",
-     "kraftslag": "karnkraft",
-     "mw": 1121,
-     "tillganglig_mw": 1121,
-     "status": "drift",
-     "produktion_mw": 232
     },
     {
      "namn": "Forsmark block 1",
