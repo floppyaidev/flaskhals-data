@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T00:03Z",
+ "uppdaterad": "2026-12-03T00:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2046,7 +2046,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-01T18:45Z",
+   "produktion_tid": "2026-12-01T23:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2057,7 +2057,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 179
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2083,7 +2083,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 153
+     "produktion_mw": 0
     },
     {
      "namn": "Fynsvaerket",
@@ -2182,7 +2182,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-01T18:45Z",
+   "produktion_tid": "2026-12-01T23:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2193,7 +2193,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Boiler trip\n(Following completion of planned maintenance, the unit is operating at reduced capacity.)",
-     "produktion_mw": 146
+     "produktion_mw": 147
     },
     {
      "namn": "Avedoerevaerket",
@@ -2201,7 +2201,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 288
+     "produktion_mw": 280
     },
     {
      "namn": "Asnaesvaerket",
@@ -2231,7 +2231,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 197
+     "produktion_mw": 191
     },
     {
      "namn": "Roedsand 1",
@@ -2239,7 +2239,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 132
+     "produktion_mw": 130
     },
     {
      "namn": "Solar Park Lidsø",
