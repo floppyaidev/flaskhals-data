@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T18:45Z",
+ "uppdaterad": "2026-12-03T19:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2068,19 +2068,22 @@
      "produktion_mw": 4
     },
     {
+     "namn": "Studstrupvaerket",
+     "kraftslag": "kol",
+     "mw": 730,
+     "tillganglig_mw": 50.0,
+     "status": "begransad",
+     "slut": "2026-12-03T20:00Z",
+     "typ": "oplanerat",
+     "orsak": "Limited due to elevated outlet steam temperature",
+     "produktion_mw": 340
+    },
+    {
      "namn": "Thor Havvindmøllepark",
      "kraftslag": "vind_hav",
      "mw": 1000,
      "tillganglig_mw": 1000,
      "status": "drift"
-    },
-    {
-     "namn": "Studstrupvaerket",
-     "kraftslag": "kol",
-     "mw": 730,
-     "tillganglig_mw": 730,
-     "status": "drift",
-     "produktion_mw": 340
     },
     {
      "namn": "Fynsvaerket",
