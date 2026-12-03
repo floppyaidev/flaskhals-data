@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T14:29Z",
+ "uppdaterad": "2026-12-03T14:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -131,7 +131,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 2433,
-     "tillganglig_mw": 1918.0,
+     "tillganglig_mw": 2091,
      "avbrott": [
       {
        "namn": "Vamma",
@@ -139,13 +139,6 @@
        "nominell_mw": 342,
        "slut": "2027-03-20T14:00Z",
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
-      },
-      {
-       "namn": "Nedre Vinstra",
-       "tillganglig_mw": 165.0,
-       "nominell_mw": 338,
-       "slut": "2026-12-04T14:00Z",
-       "orsak": "Annual maintenance and annual inspection of the transformer T5 and Correction of fault on the generator 5. November 25, a generator brush replacement on unit 1 "
       }
      ],
      "produktion_mw": 239,
