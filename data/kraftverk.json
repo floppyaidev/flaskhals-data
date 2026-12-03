@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T01:29Z",
+ "uppdaterad": "2026-12-03T01:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2067,7 +2067,7 @@
      "status": "still",
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
-     "orsak": "Period 1: Limitation on the turbine.\nPeriod 2: Turbine repair.\nPeriod 3: Limitation on the turbine",
+     "orsak": "Period 1: Limitation on the turbine.\nPeriod 2: Turbine repair.\nPeriod 3: Limitation on the turbine\nPeriod 4: Delayed opstart\nPeriod 5: Limitation on the turbine",
      "produktion_mw": 4
     },
     {
@@ -2988,6 +2988,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-03T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Schkopau",
      "kraftslag": "brunkol",
      "mw": 900,
@@ -3390,13 +3400,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
