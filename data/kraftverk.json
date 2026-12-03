@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T06:58Z",
+ "uppdaterad": "2026-12-03T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1126,6 +1126,17 @@
      "produktion_mw": 114
     },
     {
+     "namn": "Vinje",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-03T14:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance on circuit breaker 300T2E.",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1163,14 +1174,6 @@
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
-    },
-    {
-     "namn": "Vinje",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 309,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Sønnå",
@@ -2662,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-03T02:45Z",
+   "produktion_tid": "2026-12-03T06:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2673,7 +2676,7 @@
      "slut": "2026-12-03T23:00Z",
      "typ": "planerat",
      "orsak": "Repair of the turbine armature",
-     "produktion_mw": 137
+     "produktion_mw": 169
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2691,7 +2694,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 121
+     "produktion_mw": 178
     },
     {
      "namn": "IRU Elektrijaam",
@@ -4539,6 +4542,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1408.0,
+     "status": "begransad",
+     "slut": "2026-12-03T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Hollandse Kust West VI",
      "kraftslag": "vind_hav",
      "mw": 760,
@@ -4553,13 +4566,6 @@
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
