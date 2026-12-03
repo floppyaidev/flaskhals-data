@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T07:59Z",
+ "uppdaterad": "2026-12-03T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1672,6 +1672,17 @@
      "produktion_mw": 151
     },
     {
+     "namn": "Siso",
+     "kraftslag": "vattenkraft",
+     "mw": 180,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-03T10:00Z",
+     "typ": "planerat",
+     "orsak": "Børsteskift",
+     "produktion_mw": 99
+    },
+    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1706,14 +1717,6 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift"
-    },
-    {
-     "namn": "Siso",
-     "kraftslag": "vattenkraft",
-     "mw": 180,
-     "tillganglig_mw": 180,
-     "status": "drift",
-     "produktion_mw": 99
     },
     {
      "namn": "Øvre Røssåga",
