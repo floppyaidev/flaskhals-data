@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T20:44Z",
+ "uppdaterad": "2026-12-03T21:05Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2068,22 +2068,19 @@
      "produktion_mw": 4
     },
     {
-     "namn": "Studstrupvaerket",
-     "kraftslag": "kol",
-     "mw": 730,
-     "tillganglig_mw": 50.0,
-     "status": "begransad",
-     "slut": "2026-12-03T21:00Z",
-     "typ": "oplanerat",
-     "orsak": "Limited due to elevated outlet steam temperature",
-     "produktion_mw": 341
-    },
-    {
      "namn": "Thor Havvindmøllepark",
      "kraftslag": "vind_hav",
      "mw": 1000,
      "tillganglig_mw": 1000,
      "status": "drift"
+    },
+    {
+     "namn": "Studstrupvaerket",
+     "kraftslag": "kol",
+     "mw": 730,
+     "tillganglig_mw": 730,
+     "status": "drift",
+     "produktion_mw": 341
     },
     {
      "namn": "Fynsvaerket",
@@ -2185,6 +2182,17 @@
    "produktion_tid": "2026-12-02T18:45Z",
    "verk": [
     {
+     "namn": "Kyndbyvaerket",
+     "kraftslag": "olja",
+     "mw": 664,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Signal failure due to vibrations",
+     "produktion_mw": 1
+    },
+    {
      "namn": "Amagervaerket",
      "kraftslag": "kol",
      "mw": 479,
@@ -2209,14 +2217,6 @@
      "mw": 787,
      "tillganglig_mw": 787,
      "status": "drift"
-    },
-    {
-     "namn": "Kyndbyvaerket",
-     "kraftslag": "olja",
-     "mw": 664,
-     "tillganglig_mw": 664,
-     "status": "drift",
-     "produktion_mw": 1
     },
     {
      "namn": "DK_KF_AB_PU",
