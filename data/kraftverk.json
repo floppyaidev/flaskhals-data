@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T11:29Z",
+ "uppdaterad": "2026-12-03T11:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3071,16 +3071,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Hohenwarte II",
-     "kraftslag": "pumpkraft",
-     "mw": 320,
-     "tillganglig_mw": 200.0,
-     "status": "begransad",
-     "slut": "2026-12-03T12:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3400,6 +3390,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Hohenwarte II",
+     "kraftslag": "pumpkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
