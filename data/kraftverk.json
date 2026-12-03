@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T22:44Z",
+ "uppdaterad": "2026-12-03T23:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2182,17 +2182,6 @@
    "produktion_tid": "2026-12-02T21:45Z",
    "verk": [
     {
-     "namn": "Kyndbyvaerket",
-     "kraftslag": "olja",
-     "mw": 664,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-04T21:51Z",
-     "typ": "oplanerat",
-     "orsak": "Signal failure due to vibrations",
-     "produktion_mw": 1
-    },
-    {
      "namn": "Amagervaerket",
      "kraftslag": "kol",
      "mw": 479,
@@ -2217,6 +2206,14 @@
      "mw": 787,
      "tillganglig_mw": 787,
      "status": "drift"
+    },
+    {
+     "namn": "Kyndbyvaerket",
+     "kraftslag": "olja",
+     "mw": 664,
+     "tillganglig_mw": 664,
+     "status": "drift",
+     "produktion_mw": 1
     },
     {
      "namn": "DK_KF_AB_PU",
@@ -2665,17 +2662,6 @@
    "produktion_tid": "2026-12-03T21:45Z",
    "verk": [
     {
-     "namn": "Eesti Elektrijaam",
-     "kraftslag": "oljeskiffer",
-     "mw": 1369,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-03T23:00Z",
-     "typ": "planerat",
-     "orsak": "Repair of the turbine armature",
-     "produktion_mw": 167
-    },
-    {
      "namn": "Auvere kondensatsioonielektrijaam",
      "kraftslag": "oljeskiffer",
      "mw": 270,
@@ -2684,6 +2670,14 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "oplanerat",
      "orsak": "Leakage in the boiler Auvere primary superheater"
+    },
+    {
+     "namn": "Eesti Elektrijaam",
+     "kraftslag": "oljeskiffer",
+     "mw": 1369,
+     "tillganglig_mw": 1369,
+     "status": "drift",
+     "produktion_mw": 167
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2965,26 +2959,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-03T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-03T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3344,6 +3318,13 @@
      "status": "drift"
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
+     "status": "drift"
+    },
+    {
      "namn": "Arkona",
      "kraftslag": "vind_hav",
      "mw": 378,
@@ -3397,6 +3378,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -4018,6 +4006,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 510.0,
+     "status": "begransad",
+     "slut": "2026-12-04T10:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 497
+    },
+    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4053,14 +4052,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 497
     },
     {
      "namn": "EC Siekierki",
