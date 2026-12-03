@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T21:44Z",
+ "uppdaterad": "2026-12-03T22:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2187,7 +2187,7 @@
      "mw": 664,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-04T15:00Z",
+     "slut": "2026-12-04T21:51Z",
      "typ": "oplanerat",
      "orsak": "Signal failure due to vibrations",
      "produktion_mw": 1
@@ -2988,6 +2988,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW Wedel",
+     "kraftslag": "kol",
+     "mw": 250,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-06T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3541,13 +3551,6 @@
      "kraftslag": "vind_hav",
      "mw": 252,
      "tillganglig_mw": 252,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Wedel",
-     "kraftslag": "kol",
-     "mw": 250,
-     "tillganglig_mw": 250,
      "status": "drift"
     },
     {
