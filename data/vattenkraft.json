@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T09:59Z",
+ "uppdaterad": "2026-12-03T10:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -224,7 +224,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2705,
+     "tillganglig_mw": 2885,
      "avbrott": [
       {
        "namn": "Rana",
@@ -239,13 +239,6 @@
        "nominell_mw": 300,
        "slut": "2027-03-31T13:00Z",
        "orsak": "Fix issues with generator and turbine rehabilitation"
-      },
-      {
-       "namn": "Siso",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 180,
-       "slut": "2026-12-03T10:00Z",
-       "orsak": "Børsteskift"
       }
      ],
      "produktion_mw": 411,
