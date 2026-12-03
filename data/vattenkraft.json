@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-03T06:14Z",
+ "uppdaterad": "2026-12-03T06:31Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-28T03:00Z",
+   "produktion_tid": "2026-11-28T06:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 1930,
+     "produktion_mw": 1888,
      "med_produktion": 9
     },
     {
@@ -34,7 +34,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-28T03:00Z",
+   "produktion_tid": "2026-11-28T06:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -42,7 +42,7 @@
      "nominell_mw": 1116,
      "tillganglig_mw": 1116,
      "avbrott": [],
-     "produktion_mw": 267,
+     "produktion_mw": 276,
      "med_produktion": 1
     },
     {
@@ -60,7 +60,7 @@
      "nominell_mw": 791,
      "tillganglig_mw": 791,
      "avbrott": [],
-     "produktion_mw": 118,
+     "produktion_mw": 112,
      "med_produktion": 1
     },
     {
@@ -93,7 +93,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-28T03:00Z",
+   "produktion_tid": "2026-11-28T06:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -125,7 +125,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-11-28T03:15Z",
+   "produktion_tid": "2026-11-28T06:30Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -148,13 +148,13 @@
        "orsak": "Annual maintenance and annual inspection of the transformer T5 and Correction of fault on the generator 5. November 25, a generator brush replacement on unit 1 "
       }
      ],
-     "produktion_mw": 248,
+     "produktion_mw": 245,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-11-28T03:15Z",
+   "produktion_tid": "2026-11-28T06:30Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -191,7 +191,7 @@
        "orsak": "Dismantle measuring equipment"
       }
      ],
-     "produktion_mw": 2226,
+     "produktion_mw": 2263,
      "med_produktion": 15
     }
    ]
@@ -211,7 +211,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-11-28T03:15Z",
+   "produktion_tid": "2026-11-28T06:30Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -234,13 +234,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 898,
+     "produktion_mw": 924,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-11-28T03:15Z",
+   "produktion_tid": "2026-11-28T06:30Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -263,7 +263,7 @@
        "orsak": "Annual controls for G4, G5 and G6"
       }
      ],
-     "produktion_mw": 1620,
+     "produktion_mw": 1689,
      "med_produktion": 10
     }
    ]
