@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T17:29Z",
+ "uppdaterad": "2026-12-03T18:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1123,17 +1123,6 @@
      "produktion_mw": 272
     },
     {
-     "namn": "Vinje",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-03T18:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance on circuit breaker 300T2E.",
-     "produktion_mw": 270
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1171,6 +1160,14 @@
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
+    },
+    {
+     "namn": "Vinje",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 309,
+     "status": "drift",
+     "produktion_mw": 270
     },
     {
      "namn": "Sønnå",
@@ -3944,6 +3941,17 @@
      "produktion_mw": 464
     },
     {
+     "namn": "Ostrołęka B",
+     "kraftslag": "kol",
+     "mw": 651,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-06T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
+     "produktion_mw": 350
+    },
+    {
      "namn": "Porąbka Żar",
      "kraftslag": "pumpkraft",
      "mw": 582,
@@ -4040,14 +4048,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Ostrołęka B",
-     "kraftslag": "kol",
-     "mw": 651,
-     "tillganglig_mw": 651,
-     "status": "drift",
-     "produktion_mw": 350
     },
     {
      "namn": "Płock",

@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-03T17:29Z",
+ "uppdaterad": "2026-12-03T18:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -153,7 +153,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 5685,
+     "tillganglig_mw": 5994,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -182,13 +182,6 @@
        "nominell_mw": 415,
        "slut": "2026-12-21T11:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Vinje",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 309,
-       "slut": "2026-12-03T18:00Z",
-       "orsak": "Maintenance on circuit breaker 300T2E."
       }
      ],
      "produktion_mw": 3360,
