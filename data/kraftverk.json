@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T23:14Z",
+ "uppdaterad": "2026-12-04T23:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2662,7 +2662,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-04T19:45Z",
+   "produktion_tid": "2026-12-04T22:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2680,7 +2680,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 321
+     "produktion_mw": 311
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2688,7 +2688,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 162
+     "produktion_mw": 158
     },
     {
      "namn": "IRU Elektrijaam",
@@ -4009,6 +4009,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Pątnów 2",
+     "kraftslag": "brunkol",
+     "mw": 441,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 191
+    },
+    {
      "namn": "Łagisza",
      "kraftslag": "kol",
      "mw": 430,
@@ -4047,17 +4058,6 @@
      "slut": "2026-12-07T12:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "Pątnów 2",
-     "kraftslag": "brunkol",
-     "mw": 441,
-     "tillganglig_mw": 218.0,
-     "status": "begransad",
-     "slut": "2026-12-04T23:15Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 191
     },
     {
      "namn": "Baltic Power",
