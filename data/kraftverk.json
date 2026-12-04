@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T21:44Z",
+ "uppdaterad": "2026-12-04T22:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3102,6 +3102,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW Tiefstack",
+     "kraftslag": "kol",
+     "mw": 316,
+     "tillganglig_mw": 53.0,
+     "status": "begransad",
+     "slut": "2026-12-07T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3435,13 +3445,6 @@
      "kraftslag": "vind_hav",
      "mw": 319,
      "tillganglig_mw": 319,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Tiefstack",
-     "kraftslag": "kol",
-     "mw": 316,
-     "tillganglig_mw": 316,
      "status": "drift"
     },
     {
