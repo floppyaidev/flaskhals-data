@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T22:14Z",
+ "uppdaterad": "2026-12-04T22:28Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4046,6 +4046,17 @@
      "produktion_mw": 482
     },
     {
+     "namn": "Pątnów 2",
+     "kraftslag": "brunkol",
+     "mw": 441,
+     "tillganglig_mw": 218.0,
+     "status": "begransad",
+     "slut": "2026-12-04T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 307
+    },
+    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4102,14 +4113,6 @@
      "tillganglig_mw": 444,
      "status": "drift",
      "produktion_mw": 365
-    },
-    {
-     "namn": "Pątnów 2",
-     "kraftslag": "brunkol",
-     "mw": 441,
-     "tillganglig_mw": 441,
-     "status": "drift",
-     "produktion_mw": 307
     },
     {
      "namn": "Kraków Łęg",
@@ -4515,16 +4518,6 @@
    "produktion_tid": "2026-12-03T22:45Z",
    "verk": [
     {
-     "namn": "Velsen",
-     "kraftslag": "gas",
-     "mw": 869,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-04T22:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Moerdijk",
      "kraftslag": "gas",
      "mw": 766,
@@ -4611,6 +4604,13 @@
      "tillganglig_mw": 928,
      "status": "drift",
      "produktion_mw": 914
+    },
+    {
+     "namn": "Velsen",
+     "kraftslag": "gas",
+     "mw": 869,
+     "tillganglig_mw": 869,
+     "status": "drift"
     },
     {
      "namn": "OWF Hollandse Kust Noord",
