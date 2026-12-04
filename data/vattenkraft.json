@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-04T12:44Z",
+ "uppdaterad": "2026-12-04T13:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-29T10:00Z",
+   "produktion_tid": "2026-11-29T13:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 1648,
+     "produktion_mw": 1590,
      "med_produktion": 9
     },
     {
@@ -28,13 +28,13 @@
      "nominell_mw": 589,
      "tillganglig_mw": 589,
      "avbrott": [],
-     "produktion_mw": 280,
+     "produktion_mw": 297,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-29T10:00Z",
+   "produktion_tid": "2026-11-29T13:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -60,7 +60,7 @@
      "nominell_mw": 791,
      "tillganglig_mw": 791,
      "avbrott": [],
-     "produktion_mw": 122,
+     "produktion_mw": 121,
      "med_produktion": 1
     },
     {
@@ -93,7 +93,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-29T10:00Z",
+   "produktion_tid": "2026-11-29T13:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -101,7 +101,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 140,
+     "produktion_mw": 206,
      "med_produktion": 1
     },
     {
@@ -327,7 +327,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 5008.0,
+     "tillganglig_mw": 5128.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -369,13 +369,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-06T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Geesthacht",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 120,
-       "slut": "2026-12-04T13:00Z",
        "orsak": null
       }
      ],
