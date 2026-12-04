@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T01:29Z",
+ "uppdaterad": "2026-12-04T01:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2659,7 +2659,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-03T21:45Z",
+   "produktion_tid": "2026-12-04T00:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2677,7 +2677,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 167
+     "produktion_mw": 176
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2685,7 +2685,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 138
+     "produktion_mw": 172
     },
     {
      "namn": "IRU Elektrijaam",
@@ -2965,6 +2965,16 @@
      "namn": "HAMBORN-KW",
      "kraftslag": "kolgas",
      "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-04T23:00Z",
@@ -3375,13 +3385,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {

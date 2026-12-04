@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T01:29Z",
+ "uppdaterad": "2026-12-04T01:44Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -9,7 +9,7 @@
   "EE": 0,
   "LV": 1,
   "LT": 1,
-  "NL": 1,
+  "NL": 2,
   "PL": 0
  },
  "land_tid": {
@@ -17,11 +17,11 @@
   "NO": "2026-12-04T01:14Z",
   "DK": "2026-12-04T01:14Z",
   "FI": "2026-12-04T01:29Z",
-  "EE": "2026-12-03T22:44Z",
+  "EE": "2026-12-04T01:44Z",
   "LV": "2026-12-03T23:44Z",
   "LT": "2026-12-04T00:29Z",
   "PL": "2026-12-04T01:14Z",
-  "NL": "2026-12-03T22:44Z"
+  "NL": "2026-12-04T01:44Z"
  },
  "zoner": {
   "SE3": {
@@ -1052,49 +1052,49 @@
   },
   "EE": {
    "lag_dagar": 0,
-   "data_tid": "2026-12-03T21:45Z",
+   "data_tid": "2026-12-04T00:45Z",
    "enheter": [
-    {
-     "namn": "Eesti Elektrijaam- TG8",
-     "kraftslag": "oljeskiffer",
-     "mw": 152,
-     "t": "2026-12-03T21:45Z"
-    },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 138,
-     "t": "2026-12-03T21:45Z"
+     "mw": 172,
+     "t": "2026-12-04T00:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG8",
+     "kraftslag": "oljeskiffer",
+     "mw": 163,
+     "t": "2026-12-04T00:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG6",
      "kraftslag": "oljeskiffer",
-     "mw": 10,
-     "t": "2026-12-03T21:45Z"
+     "mw": 7,
+     "t": "2026-12-04T00:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
      "kraftslag": "oljeskiffer",
-     "mw": 4,
-     "t": "2026-12-03T21:45Z"
+     "mw": 5,
+     "t": "2026-12-04T00:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG3",
      "kraftslag": "oljeskiffer",
      "mw": 1,
-     "t": "2026-12-03T21:45Z"
+     "t": "2026-12-04T00:45Z"
     },
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-03T00:00Z"
+     "t": "2026-12-04T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG4",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-03T16:30Z"
+     "t": "2026-12-04T00:00Z"
     }
    ]
   },
@@ -1189,7 +1189,7 @@
    ]
   },
   "NL": {
-   "lag_dagar": 1,
+   "lag_dagar": 2,
    "data_tid": "2026-12-02T22:45Z",
    "enheter": [
     {
@@ -1286,6 +1286,12 @@
      "namn": "Merwedekanaal 12",
      "kraftslag": "gas",
      "mw": 210,
+     "t": "2026-12-02T22:00Z"
+    },
+    {
+     "namn": "Elsta 1",
+     "kraftslag": "gas",
+     "mw": 139,
      "t": "2026-12-02T22:00Z"
     },
     {
