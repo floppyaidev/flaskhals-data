@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-04T09:43Z",
+ "uppdaterad": "2026-12-04T10:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-29T06:00Z",
+   "produktion_tid": "2026-11-29T10:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 282
+     "produktion_mw": 288
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 325
+     "produktion_mw": 326
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 2
+     "produktion_mw": 0
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 156
+     "produktion_mw": 158
     },
     {
      "namn": "Djupdal",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 301
+     "produktion_mw": 290
     },
     {
      "namn": "Ligga",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 128
+     "produktion_mw": 127
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 267
+     "produktion_mw": 231
     },
     {
      "namn": "Porsi",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-29T06:00Z",
+   "produktion_tid": "2026-11-29T10:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 265
+     "produktion_mw": 289
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -464,7 +464,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 118
+     "produktion_mw": 122
     },
     {
      "namn": "Hocksjön",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-29T06:00Z",
+   "produktion_tid": "2026-11-29T10:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -635,6 +635,16 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T12:30Z",
+     "typ": "oplanerat",
+     "orsak": "Boiler trip. Restart directly but electric output will be delayed."
+    },
+    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -647,7 +657,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1219
+     "produktion_mw": 1218
     },
     {
      "namn": "Forsmark block 2",
@@ -663,14 +673,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1102
-    },
-    {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 384,
-     "status": "drift"
+     "produktion_mw": 1106
     },
     {
      "namn": "Trängslet",
@@ -679,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 10
+     "produktion_mw": 140
     },
     {
      "namn": "Stenungsund B3",
@@ -828,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-29T06:00Z",
+   "produktion_tid": "2026-11-29T10:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -2758,7 +2761,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-03T06:45Z",
+   "produktion_tid": "2026-12-03T10:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2972,16 +2975,6 @@
      "orsak": null
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-04T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Wedel",
      "kraftslag": "kol",
      "mw": 250,
@@ -3022,13 +3015,13 @@
      "orsak": null
     },
     {
-     "namn": "Bergkamen",
+     "namn": "KW Lünen",
      "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 640.0,
+     "mw": 746,
+     "tillganglig_mw": 600.0,
      "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
+     "slut": "2026-12-04T11:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3059,6 +3052,16 @@
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Amrumbank West",
+     "kraftslag": "vind_hav",
+     "mw": 301,
+     "tillganglig_mw": 147.42,
+     "status": "begransad",
+     "slut": "2026-12-05T17:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3174,13 +3177,6 @@
      "status": "drift"
     },
     {
-     "namn": "KW Lünen",
-     "kraftslag": "kol",
-     "mw": 746,
-     "tillganglig_mw": 746,
-     "status": "drift"
-    },
-    {
      "namn": "Kraftwerk Wilhelmshaven",
      "kraftslag": "kol",
      "mw": 726,
@@ -3199,6 +3195,13 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 717,
      "status": "drift"
     },
     {
@@ -3398,6 +3401,13 @@
      "status": "drift"
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift"
+    },
+    {
      "namn": "PSW Hohenwarte II",
      "kraftslag": "pumpkraft",
      "mw": 320,
@@ -3430,13 +3440,6 @@
      "kraftslag": "vind_hav",
      "mw": 312,
      "tillganglig_mw": 312,
-     "status": "drift"
-    },
-    {
-     "namn": "Amrumbank West",
-     "kraftslag": "vind_hav",
-     "mw": 301,
-     "tillganglig_mw": 301,
      "status": "drift"
     },
     {
@@ -4558,17 +4561,20 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1419.0,
+     "status": "begransad",
+     "slut": "2026-12-04T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
