@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T08:28Z",
+ "uppdaterad": "2026-12-04T08:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1836,6 +1836,17 @@
      "produktion_mw": 244
     },
     {
+     "namn": "Evanger",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 150.0,
+     "status": "begransad",
+     "slut": "2026-12-04T10:30Z",
+     "typ": "planerat",
+     "orsak": "Testing. Will be produced 150 MW.",
+     "produktion_mw": 263
+    },
+    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1866,14 +1877,6 @@
      "tillganglig_mw": 390,
      "status": "drift",
      "produktion_mw": 374
-    },
-    {
-     "namn": "Evanger",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 330,
-     "status": "drift",
-     "produktion_mw": 263
     },
     {
      "namn": "Jostedal",
