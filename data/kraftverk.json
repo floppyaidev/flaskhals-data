@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T10:29Z",
+ "uppdaterad": "2026-12-04T10:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1839,17 +1839,6 @@
      "produktion_mw": 262
     },
     {
-     "namn": "Evanger",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 150.0,
-     "status": "begransad",
-     "slut": "2026-12-04T10:30Z",
-     "typ": "planerat",
-     "orsak": "Testing. Will be produced 150 MW.",
-     "produktion_mw": 321
-    },
-    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1880,6 +1869,14 @@
      "tillganglig_mw": 390,
      "status": "drift",
      "produktion_mw": 375
+    },
+    {
+     "namn": "Evanger",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 330,
+     "status": "drift",
+     "produktion_mw": 321
     },
     {
      "namn": "Jostedal",
@@ -2260,7 +2257,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-29T07:30Z",
+   "produktion_tid": "2026-11-29T10:30Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2293,7 +2290,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 739
+     "produktion_mw": 741
     },
     {
      "namn": "Olkiluoto 1",
@@ -2325,7 +2322,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 513
+     "produktion_mw": 512
     },
     {
      "namn": "Kristiina",
@@ -2347,7 +2344,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 34
+     "produktion_mw": 43
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2378,7 +2375,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 162
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2386,7 +2383,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 56
     },
     {
      "namn": "Tahkoluoto",
@@ -2584,7 +2581,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 89
+     "produktion_mw": 78
     },
     {
      "namn": "Olkiluoto kt",
@@ -2599,7 +2596,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 29
+     "produktion_mw": 42
     },
     {
      "namn": "Paskoonharju",
@@ -2622,7 +2619,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 43
+     "produktion_mw": 51
     },
     {
      "namn": "Metsälä",
