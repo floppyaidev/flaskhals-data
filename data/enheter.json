@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T08:44Z",
+ "uppdaterad": "2026-12-04T09:03Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -7,7 +7,7 @@
   "DK": 1,
   "FI": 5,
   "EE": 0,
-  "LV": 2,
+  "LV": 1,
   "LT": 1,
   "NL": 2,
   "PL": 0
@@ -18,7 +18,7 @@
   "DK": "2026-12-04T07:29Z",
   "FI": "2026-12-04T07:44Z",
   "EE": "2026-12-04T08:14Z",
-  "LV": "2026-12-04T06:03Z",
+  "LV": "2026-12-04T09:03Z",
   "LT": "2026-12-04T06:44Z",
   "PL": "2026-12-04T07:29Z",
   "NL": "2026-12-04T08:14Z"
@@ -1099,38 +1099,38 @@
    ]
   },
   "LV": {
-   "lag_dagar": 2,
-   "data_tid": "2026-12-02T21:00Z",
+   "lag_dagar": 1,
+   "data_tid": "2026-12-03T21:00Z",
    "enheter": [
     {
      "namn": "Block-1, Gas Turbine, RTEC2",
      "kraftslag": "gas",
-     "mw": 137,
-     "t": "2026-12-02T21:00Z"
+     "mw": 133,
+     "t": "2026-12-03T20:00Z"
     },
     {
      "namn": "Block-2, Gas Turbine, RTEC2",
      "kraftslag": "gas",
-     "mw": 94,
-     "t": "2026-12-02T21:00Z"
-    },
-    {
-     "namn": "Block-2, Steam Turbine, RTEC2",
-     "kraftslag": "gas",
-     "mw": 73,
-     "t": "2026-12-02T21:00Z"
+     "mw": 111,
+     "t": "2026-12-03T21:00Z"
     },
     {
      "namn": "Block-1, Steam Turbine, RTEC2",
      "kraftslag": "gas",
-     "mw": 71,
-     "t": "2026-12-02T21:00Z"
+     "mw": 79,
+     "t": "2026-12-03T21:00Z"
+    },
+    {
+     "namn": "Block-2, Steam Turbine, RTEC2",
+     "kraftslag": "gas",
+     "mw": 77,
+     "t": "2026-12-03T21:00Z"
     },
     {
      "namn": "Generator Nr.4, Plavinas HPP",
      "kraftslag": "stromkraft",
      "mw": 0,
-     "t": "2026-12-02T10:00Z"
+     "t": "2026-12-03T00:00Z"
     }
    ]
   },
