@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-04T00:44Z",
+ "uppdaterad": "2026-12-04T01:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2962,6 +2962,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-04T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "HKW Wedel",
      "kraftslag": "kol",
      "mw": 250,
@@ -3309,13 +3319,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -4000,6 +4003,27 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-04T02:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-04T02:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 741
+    },
+    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4021,13 +4045,6 @@
      "tillganglig_mw": 835,
      "status": "drift",
      "produktion_mw": 375
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
-     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4247,14 +4264,6 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 120
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 741
     },
     {
      "namn": "Blachownia",
