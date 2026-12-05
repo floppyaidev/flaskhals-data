@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T02:04Z",
+ "uppdaterad": "2026-12-05T02:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3863,7 +3863,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-04T22:15Z",
+   "produktion_tid": "2026-12-05T01:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3874,7 +3874,7 @@
      "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3333
+     "produktion_mw": 3187
     },
     {
      "namn": "Opole",
@@ -3885,7 +3885,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1885
+     "produktion_mw": 1903
     },
     {
      "namn": "Kozienice 2",
@@ -3896,7 +3896,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 1227
+     "produktion_mw": 1500
     },
     {
      "namn": "Turów",
@@ -3907,7 +3907,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 871
+     "produktion_mw": 596
     },
     {
      "namn": "Kozienice 1",
@@ -3918,7 +3918,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1263
+     "produktion_mw": 1002
     },
     {
      "namn": "Połaniec",
@@ -3929,7 +3929,7 @@
      "slut": "2026-12-07T22:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 863
+     "produktion_mw": 758
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -3950,7 +3950,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 511
+     "produktion_mw": 605
     },
     {
      "namn": "Łaziska 3",
@@ -3961,7 +3961,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 438
+     "produktion_mw": 343
     },
     {
      "namn": "Rybnik",
@@ -3972,7 +3972,7 @@
      "slut": "2026-12-07T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 247
+     "produktion_mw": 124
     },
     {
      "namn": "Ostrołęka B",
@@ -4013,8 +4013,7 @@
      "status": "still",
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 191
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Łagisza",
@@ -4075,7 +4074,7 @@
      "slut": "2026-12-05T03:45Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 743
+     "produktion_mw": 802
     },
     {
      "namn": "Baltic Power",
@@ -4097,7 +4096,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 480
+     "produktion_mw": 482
     },
     {
      "namn": "EC Siekierki",
@@ -4126,7 +4125,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 393
+     "produktion_mw": 429
     },
     {
      "namn": "Kraków Łęg",
@@ -4134,7 +4133,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 80
     },
     {
      "namn": "PKN Orlen",
@@ -4149,7 +4148,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 67
+     "produktion_mw": 80
     },
     {
      "namn": "Karolin 2",
@@ -4192,7 +4191,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 213
+     "produktion_mw": 220
     },
     {
      "namn": "Wrocław",
@@ -4207,7 +4206,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 127
+     "produktion_mw": 142
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4236,7 +4235,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 186
     },
     {
      "namn": "Mondi Świecie",
@@ -4358,7 +4357,7 @@
      "mw": 117,
      "tillganglig_mw": 117,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 100
     },
     {
      "namn": "Azoty Tarnów",
