@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T16:14Z",
+ "uppdaterad": "2026-12-05T16:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4051,31 +4051,17 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 682.0,
-     "status": "begransad",
-     "slut": "2026-12-05T16:15Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-05T16:15Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 796
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4289,6 +4275,14 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 125
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 796
     },
     {
      "namn": "Blachownia",
