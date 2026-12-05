@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T14:29Z",
+ "uppdaterad": "2026-12-05T14:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2992,16 +2992,6 @@
      "orsak": null
     },
     {
-     "namn": "OWP Butendiek",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T14:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "DanTysk",
      "kraftslag": "vind_hav",
      "mw": 288,
@@ -3477,6 +3467,13 @@
      "kraftslag": "pumpkraft",
      "mw": 289,
      "tillganglig_mw": 289,
+     "status": "drift"
+    },
+    {
+     "namn": "OWP Butendiek",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
      "status": "drift"
     },
     {
