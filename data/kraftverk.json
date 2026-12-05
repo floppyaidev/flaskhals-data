@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-05T22:44Z",
+ "uppdaterad": "2026-12-05T23:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-11-30T20:00Z",
+   "produktion_tid": "2026-11-30T23:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 221
+     "produktion_mw": 254
     },
     {
      "namn": "Harsprånget",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 140
+     "produktion_mw": 0
     },
     {
      "namn": "Porjus",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 101
+     "produktion_mw": 102
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 231
+     "produktion_mw": 180
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 193
+     "produktion_mw": 122
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-11-30T20:00Z",
+   "produktion_tid": "2026-11-30T23:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 338
+     "produktion_mw": 340
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -464,7 +464,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 100
+     "produktion_mw": 8
     },
     {
      "namn": "Hocksjön",
@@ -612,7 +612,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-11-30T20:00Z",
+   "produktion_tid": "2026-11-30T23:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -658,7 +658,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1217
+     "produktion_mw": 1219
     },
     {
      "namn": "Forsmark block 1",
@@ -666,7 +666,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1106
+     "produktion_mw": 1105
     },
     {
      "namn": "Värtaverket",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 78
+     "produktion_mw": 45
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +704,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 26
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-11-30T20:00Z",
+   "produktion_tid": "2026-11-30T23:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -850,7 +850,7 @@
      "mw": 670,
      "tillganglig_mw": 670,
      "status": "drift",
-     "produktion_mw": 204
+     "produktion_mw": 4
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -2982,26 +2982,6 @@
      "orsak": null
     },
     {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Wedel",
      "kraftslag": "kol",
      "mw": 250,
@@ -3060,6 +3040,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
+    },
+    {
+     "namn": "HKW Reuter West",
+     "kraftslag": "kol",
+     "mw": 564,
+     "tillganglig_mw": 145.0,
+     "status": "begransad",
+     "slut": "2026-12-19T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "GuD Dormagen",
@@ -3242,13 +3232,6 @@
      "status": "drift"
     },
     {
-     "namn": "HKW Reuter West",
-     "kraftslag": "kol",
-     "mw": 564,
-     "tillganglig_mw": 564,
-     "status": "drift"
-    },
-    {
      "namn": "Kraftwerk Rostock",
      "kraftslag": "kol",
      "mw": 514,
@@ -3354,6 +3337,13 @@
      "status": "drift"
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
+     "status": "drift"
+    },
+    {
      "namn": "Arkona",
      "kraftslag": "vind_hav",
      "mw": 378,
@@ -3407,6 +3397,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
