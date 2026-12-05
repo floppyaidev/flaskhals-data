@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T12:43Z",
+ "uppdaterad": "2026-12-05T13:07Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,18 +16,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 297
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T13:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure",
-     "alv": "Luleälven",
-     "produktion_mw": 231
     },
     {
      "namn": "Harsprånget",
@@ -94,6 +82,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 107
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 307,
+     "tillganglig_mw": 307,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 231
     },
     {
      "namn": "Porsi",
@@ -1101,17 +1098,6 @@
      "produktion_mw": 681
     },
     {
-     "namn": "Tokke",
-     "kraftslag": "vattenkraft",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T13:00Z",
-     "typ": "planerat",
-     "orsak": "Alignment of generator shaft",
-     "produktion_mw": 294
-    },
-    {
      "namn": "Holen",
      "kraftslag": "vattenkraft",
      "mw": 415,
@@ -1131,6 +1117,14 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+    },
+    {
+     "namn": "Tokke",
+     "kraftslag": "vattenkraft",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift",
+     "produktion_mw": 294
     },
     {
      "namn": "Brokke",

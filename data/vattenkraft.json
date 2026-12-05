@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T12:43Z",
+ "uppdaterad": "2026-12-05T13:07Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,7 +9,7 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3926,
-     "tillganglig_mw": 3191,
+     "tillganglig_mw": 3498,
      "avbrott": [
       {
        "namn": "Messaure",
@@ -17,13 +17,6 @@
        "nominell_mw": 428,
        "slut": "2026-12-18T13:00Z",
        "orsak": "Maintenance"
-      },
-      {
-       "namn": "Vietas",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 307,
-       "slut": "2026-12-05T13:00Z",
-       "orsak": "Failure"
       }
      ],
      "produktion_mw": 1989,
@@ -160,7 +153,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 5994,
+     "tillganglig_mw": 6434,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -175,13 +168,6 @@
        "nominell_mw": 992,
        "slut": "2027-09-01T13:00Z",
        "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
-      },
-      {
-       "namn": "Tokke",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 440,
-       "slut": "2026-12-05T13:00Z",
-       "orsak": "Alignment of generator shaft"
       },
       {
        "namn": "Holen",
