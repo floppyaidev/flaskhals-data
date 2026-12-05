@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T00:44Z",
+ "uppdaterad": "2026-12-05T01:02Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2982,6 +2982,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-05T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "OWP Butendiek",
      "kraftslag": "vind_hav",
      "mw": 288,
@@ -3355,13 +3365,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3909,7 +3912,7 @@
      "mw": 1674,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-06T17:00Z",
+     "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
      "produktion_mw": 1263
