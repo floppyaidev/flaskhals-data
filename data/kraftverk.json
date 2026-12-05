@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T06:44Z",
+ "uppdaterad": "2026-12-05T07:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -635,6 +635,18 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Trängslet",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-05T08:30Z",
+     "typ": "oplanerat",
+     "orsak": "Tripped.",
+     "alv": "Dalälven",
+     "produktion_mw": 2
+    },
+    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -671,15 +683,6 @@
      "mw": 384,
      "tillganglig_mw": 384,
      "status": "drift"
-    },
-    {
-     "namn": "Trängslet",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 330,
-     "status": "drift",
-     "alv": "Dalälven",
-     "produktion_mw": 2
     },
     {
      "namn": "Stenungsund B3",
@@ -4066,6 +4069,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 510.0,
+     "status": "begransad",
+     "slut": "2026-12-05T10:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 483
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4078,14 +4092,6 @@
      "mw": 834,
      "tillganglig_mw": 834,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 483
     },
     {
      "namn": "EC Siekierki",
@@ -4585,17 +4591,20 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1419.0,
+     "status": "begransad",
+     "slut": "2026-12-05T15:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
