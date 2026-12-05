@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T04:43Z",
+ "uppdaterad": "2026-12-05T05:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -125,7 +125,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-11-30T01:30Z",
+   "produktion_tid": "2026-11-30T05:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -147,7 +147,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-11-30T01:30Z",
+   "produktion_tid": "2026-11-30T05:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -184,7 +184,7 @@
        "orsak": "High storage temperature"
       }
      ],
-     "produktion_mw": 1947,
+     "produktion_mw": 2414,
      "med_produktion": 15
     }
    ]
@@ -204,7 +204,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-11-30T01:30Z",
+   "produktion_tid": "2026-11-30T05:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -227,13 +227,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 879,
+     "produktion_mw": 890,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-11-30T01:30Z",
+   "produktion_tid": "2026-11-30T05:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -256,7 +256,7 @@
        "orsak": "Annual controls for G4, G5 and G6"
       }
      ],
-     "produktion_mw": 1609,
+     "produktion_mw": 1864,
      "med_produktion": 10
     }
    ]
@@ -299,7 +299,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-04T01:45Z",
+   "produktion_tid": "2026-12-04T05:15Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -384,8 +384,15 @@
      "alv": "Stora vattenkraftverk",
      "verk": 5,
      "nominell_mw": 1826,
-     "tillganglig_mw": 1244,
+     "tillganglig_mw": 530,
      "avbrott": [
+      {
+       "namn": "Żarnowiec",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 714,
+       "slut": "2026-12-05T17:00Z",
+       "orsak": "Short-term planned outage"
+      },
       {
        "namn": "Porąbka Żar",
        "tillganglig_mw": 0.0,
