@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T13:43Z",
+ "uppdaterad": "2026-12-05T14:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 299
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 307,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-05T16:00Z",
+     "typ": "oplanerat",
+     "orsak": "Failure",
+     "alv": "Luleälven",
+     "produktion_mw": 231
     },
     {
      "namn": "Harsprånget",
@@ -82,15 +94,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 108
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 307,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 231
     },
     {
      "namn": "Porsi",
@@ -929,7 +932,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-11-30T11:00Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -1011,7 +1014,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 80
     },
     {
      "namn": "Solberg2",
@@ -1073,7 +1076,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-11-30T11:00Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "verk": [
     {
      "namn": "Kvilldal",
@@ -1084,7 +1087,7 @@
      "slut": "2026-12-18T14:00Z",
      "typ": "planerat",
      "orsak": "Repair fine water leak",
-     "produktion_mw": 880
+     "produktion_mw": 838
     },
     {
      "namn": "Tonstad",
@@ -1095,7 +1098,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 681
+     "produktion_mw": 771
     },
     {
      "namn": "Holen",
@@ -1106,7 +1109,7 @@
      "slut": "2026-12-21T11:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 114
+     "produktion_mw": 113
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1124,7 +1127,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 294
+     "produktion_mw": 301
     },
     {
      "namn": "Brokke",
@@ -1161,7 +1164,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 207
+     "produktion_mw": 233
     },
     {
      "namn": "Sønnå",
@@ -1169,7 +1172,7 @@
      "mw": 275,
      "tillganglig_mw": 275,
      "status": "drift",
-     "produktion_mw": 198
+     "produktion_mw": 195
     },
     {
      "namn": "Blåfal.V",
@@ -1192,7 +1195,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 205
+     "produktion_mw": 204
     },
     {
      "namn": "Solhom",
@@ -1200,7 +1203,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 131
+     "produktion_mw": 179
     },
     {
      "namn": "Skjerka",
@@ -1208,7 +1211,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 93
+     "produktion_mw": 148
     },
     {
      "namn": "Vemork",
@@ -1216,7 +1219,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 195
     },
     {
      "namn": "Duge",
@@ -1352,7 +1355,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 106
+     "produktion_mw": 98
     },
     {
      "namn": "Egersund Vindkrv",
@@ -1635,7 +1638,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-11-30T11:00Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1646,7 +1649,7 @@
      "slut": "2027-01-18T22:59Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 265
+     "produktion_mw": 262
     },
     {
      "namn": "Kobbelv",
@@ -1686,7 +1689,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 31
+     "produktion_mw": 25
     },
     {
      "namn": "Melkøya",
@@ -1819,7 +1822,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-11-30T11:00Z",
+   "produktion_tid": "2026-11-30T14:00Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1830,7 +1833,7 @@
      "slut": "2027-03-08T14:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 191
+     "produktion_mw": 269
     },
     {
      "namn": "Fortun",
@@ -1862,7 +1865,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 374
+     "produktion_mw": 372
     },
     {
      "namn": "Evanger",
@@ -1870,7 +1873,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 293
+     "produktion_mw": 295
     },
     {
      "namn": "Jostedal",
@@ -1878,7 +1881,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 270
+     "produktion_mw": 272
     },
     {
      "namn": "Aurland3",
@@ -1886,7 +1889,7 @@
      "mw": 270,
      "tillganglig_mw": 270,
      "status": "drift",
-     "produktion_mw": 246
+     "produktion_mw": 119
     },
     {
      "namn": "Nes OEK",
@@ -1915,7 +1918,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 205
+     "produktion_mw": 194
     },
     {
      "namn": "Borgund",
@@ -1967,7 +1970,7 @@
      "mw": 144,
      "tillganglig_mw": 144,
      "status": "drift",
-     "produktion_mw": 104
+     "produktion_mw": 89
     },
     {
      "namn": "Aurland2",
@@ -1989,7 +1992,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 90
+     "produktion_mw": 108
     },
     {
      "namn": "Myster",
@@ -3014,7 +3017,7 @@
      "mw": 288,
      "tillganglig_mw": 1.0,
      "status": "still",
-     "slut": "2026-12-05T18:30Z",
+     "slut": "2026-12-05T20:30Z",
      "typ": "oplanerat",
      "orsak": null
     },
