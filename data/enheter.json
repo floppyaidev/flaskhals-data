@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T02:14Z",
+ "uppdaterad": "2026-12-05T02:29Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -9,7 +9,7 @@
   "EE": 0,
   "LV": 2,
   "LT": 1,
-  "NL": 1,
+  "NL": 2,
   "PL": 0
  },
  "land_tid": {
@@ -17,11 +17,11 @@
   "NO": "2026-12-05T01:44Z",
   "DK": "2026-12-05T02:03Z",
   "FI": "2026-12-05T02:04Z",
-  "EE": "2026-12-04T23:29Z",
+  "EE": "2026-12-05T02:29Z",
   "LV": "2026-12-05T00:14Z",
   "LT": "2026-12-05T01:44Z",
   "PL": "2026-12-05T02:14Z",
-  "NL": "2026-12-04T23:29Z"
+  "NL": "2026-12-05T02:29Z"
  },
  "zoner": {
   "SE3": {
@@ -1052,49 +1052,49 @@
   },
   "EE": {
    "lag_dagar": 0,
-   "data_tid": "2026-12-04T22:45Z",
+   "data_tid": "2026-12-05T01:45Z",
    "enheter": [
-    {
-     "namn": "Eesti Elektrijaam- TG8",
-     "kraftslag": "oljeskiffer",
-     "mw": 169,
-     "t": "2026-12-04T22:45Z"
-    },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 158,
-     "t": "2026-12-04T22:45Z"
+     "mw": 165,
+     "t": "2026-12-05T01:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG8",
+     "kraftslag": "oljeskiffer",
+     "mw": 152,
+     "t": "2026-12-05T01:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG6",
      "kraftslag": "oljeskiffer",
-     "mw": 140,
-     "t": "2026-12-04T22:45Z"
+     "mw": 127,
+     "t": "2026-12-05T01:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG3",
      "kraftslag": "oljeskiffer",
-     "mw": 1,
-     "t": "2026-12-04T22:30Z"
+     "mw": 2,
+     "t": "2026-12-05T01:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
      "kraftslag": "oljeskiffer",
-     "mw": 1,
-     "t": "2026-12-04T22:45Z"
+     "mw": 2,
+     "t": "2026-12-05T01:45Z"
     },
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-04T00:00Z"
+     "t": "2026-12-05T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG4",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-04T00:00Z"
+     "t": "2026-12-05T00:00Z"
     }
    ]
   },
@@ -1189,7 +1189,7 @@
    ]
   },
   "NL": {
-   "lag_dagar": 1,
+   "lag_dagar": 2,
    "data_tid": "2026-12-03T22:45Z",
    "enheter": [
     {
