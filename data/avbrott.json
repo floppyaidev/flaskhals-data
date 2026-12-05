@@ -1,79 +1,107 @@
 {
- "uppdaterad": "2026-12-05T08:03Z",
+ "uppdaterad": "2026-12-05T09:03Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-12-05T07:45Z",
-  "SE2": "2026-12-05T07:45Z",
-  "SE3": "2026-12-05T07:45Z",
-  "SE4": "2026-12-05T07:45Z",
-  "NO1": "2026-12-05T07:45Z",
-  "NO2": "2026-12-05T07:45Z",
-  "NO3": "2026-12-05T07:45Z",
-  "NO4": "2026-12-05T07:45Z",
-  "NO5": "2026-12-05T07:45Z",
-  "DK1": "2026-12-05T07:45Z",
-  "DK2": "2026-12-05T07:45Z",
-  "FI": "2026-12-05T07:45Z",
+  "SE1": "2026-12-05T08:45Z",
+  "SE2": "2026-12-05T08:45Z",
+  "SE3": "2026-12-05T08:45Z",
+  "SE4": "2026-12-05T08:45Z",
+  "NO1": "2026-12-05T08:45Z",
+  "NO2": "2026-12-05T08:45Z",
+  "NO3": "2026-12-05T08:45Z",
+  "NO4": "2026-12-05T08:45Z",
+  "NO5": "2026-12-05T08:45Z",
+  "DK1": "2026-12-05T08:45Z",
+  "DK2": "2026-12-05T08:45Z",
+  "FI": "2026-12-05T08:45Z",
   "EE": "2026-12-05T07:45Z",
   "LV": "2026-12-05T07:45Z",
   "LT": "2026-12-05T07:45Z",
   "DE": "2026-12-05T07:45Z",
   "PL": "2026-12-05T07:45Z",
-  "NL": "2026-12-05T06:45Z"
+  "NL": "2026-12-05T08:45Z"
  },
  "zoner": {
-  "FI": [
+  "NL": [
    {
-    "namn": "Olkiluoto 3",
-    "typ": "oplanerat",
-    "start": "2026-11-26T14:00Z",
-    "slut": "2026-12-07T01:00Z",
-    "nominell_mw": 1600.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
-    "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Metsä Fibre Kemi",
-    "typ": "oplanerat",
-    "start": "2026-12-04T11:30Z",
-    "slut": "2026-12-07T06:00Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 80.0,
-    "orsak": "Technical failure.",
-    "kraftslag": "biobransle"
-   },
-   {
-    "namn": "Vuosaari",
+    "namn": "Hollandse Kust West VI",
     "typ": "planerat",
-    "start": "2026-11-17T23:00Z",
-    "slut": "2026-12-11T23:00Z",
-    "nominell_mw": 160.0,
+    "start": "2026-11-20T07:30Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 760.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Maintenance postponed. Three weeks of oil firing updates, followed by one week of tuning runs.",
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "Eemshaven",
+    "typ": "planerat",
+    "start": "2026-12-06T02:00Z",
+    "slut": "2026-12-06T03:00Z",
+    "nominell_mw": 790.0,
+    "tillganglig_mw": 300.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Eemshaven",
+    "typ": "planerat",
+    "start": "2026-12-06T03:00Z",
+    "slut": "2026-12-06T04:00Z",
+    "nominell_mw": 790.0,
+    "tillganglig_mw": 300.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Hemweg",
+    "typ": "planerat",
+    "start": "2026-08-28T08:00Z",
+    "slut": "2026-12-18T23:00Z",
+    "nominell_mw": 440.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
     "kraftslag": "gas"
    },
    {
-    "namn": "Olkiluoto 2",
+    "namn": "Eems 6",
     "typ": "planerat",
-    "start": "2026-10-15T11:15Z",
-    "slut": "2027-04-18T15:00Z",
-    "nominell_mw": 890.0,
-    "tillganglig_mw": 735.0,
-    "orsak": "Generator rotor limitation",
-    "kraftslag": "karnkraft"
-   }
-  ],
-  "EE": [
-   {
-    "namn": "Auvere kondensatsioonielektrijaam",
-    "typ": "oplanerat",
-    "start": "2026-11-30T18:52Z",
+    "start": "2026-10-08T05:00Z",
     "slut": "2026-12-13T23:00Z",
-    "nominell_mw": 270.0,
+    "nominell_mw": 360.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Leakage in the boiler Auvere primary superheater",
-    "kraftslag": "oljeskiffer"
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-12-05T00:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2025-12-31T23:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2027-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
    }
   ],
   "SE1": [
@@ -109,16 +137,6 @@
     "tillganglig_mw": 0.0,
     "orsak": "Delayed startup after yearly maintenance.",
     "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Trängslet",
-    "typ": "oplanerat",
-    "start": "2026-12-05T06:34Z",
-    "slut": "2026-12-05T08:30Z",
-    "nominell_mw": 330.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Tripped.",
-    "kraftslag": "vattenkraft"
    }
   ],
   "SE4": [
@@ -284,6 +302,60 @@
     "tillganglig_mw": 0.0,
     "orsak": "Boiler trip\n(Following completion of planned maintenance, the unit is operating at reduced capacity.)",
     "kraftslag": "kol"
+   }
+  ],
+  "FI": [
+   {
+    "namn": "Olkiluoto 3",
+    "typ": "oplanerat",
+    "start": "2026-11-26T14:00Z",
+    "slut": "2026-12-07T01:00Z",
+    "nominell_mw": 1600.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "OL3 will be disconnected from the grid from 28 November 2026 at 16:30 until 7 December 2026 at 03:00 due to the repair of a valve fault in the secondary circuit",
+    "kraftslag": "karnkraft"
+   },
+   {
+    "namn": "Metsä Fibre Kemi",
+    "typ": "oplanerat",
+    "start": "2026-12-04T11:30Z",
+    "slut": "2026-12-07T06:00Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 80.0,
+    "orsak": "Technical failure.",
+    "kraftslag": "biobransle"
+   },
+   {
+    "namn": "Vuosaari",
+    "typ": "planerat",
+    "start": "2026-11-17T23:00Z",
+    "slut": "2026-12-11T23:00Z",
+    "nominell_mw": 160.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Maintenance postponed. Three weeks of oil firing updates, followed by one week of tuning runs.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Olkiluoto 2",
+    "typ": "planerat",
+    "start": "2026-10-15T11:15Z",
+    "slut": "2027-04-18T15:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 735.0,
+    "orsak": "Generator rotor limitation",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "EE": [
+   {
+    "namn": "Auvere kondensatsioonielektrijaam",
+    "typ": "oplanerat",
+    "start": "2026-11-30T18:52Z",
+    "slut": "2026-12-13T23:00Z",
+    "nominell_mw": 270.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Leakage in the boiler Auvere primary superheater",
+    "kraftslag": "oljeskiffer"
    }
   ],
   "LV": [],
@@ -1131,78 +1203,6 @@
     "tillganglig_mw": 123.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "brunkol"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-11-20T07:30Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "Hemweg",
-    "typ": "planerat",
-    "start": "2026-08-28T08:00Z",
-    "slut": "2026-12-18T23:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-10-08T05:00Z",
-    "slut": "2026-12-13T23:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-12-05T00:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2027-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust Zuid",
-    "typ": "planerat",
-    "start": "2026-12-05T07:00Z",
-    "slut": "2026-12-05T15:00Z",
-    "nominell_mw": 1420.0,
-    "tillganglig_mw": 1419.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
    }
   ]
  }
