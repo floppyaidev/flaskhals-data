@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T21:44Z",
+ "uppdaterad": "2026-12-05T22:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3002,16 +3002,6 @@
      "orsak": null
     },
     {
-     "namn": "DanTysk",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T22:45Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Wedel",
      "kraftslag": "kol",
      "mw": 250,
@@ -3038,6 +3028,16 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-06T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3201,13 +3201,6 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
@@ -3467,6 +3460,13 @@
     },
     {
      "namn": "OWP Butendiek",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
+     "status": "drift"
+    },
+    {
+     "namn": "DanTysk",
      "kraftslag": "vind_hav",
      "mw": 288,
      "tillganglig_mw": 288,
