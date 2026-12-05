@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T17:29Z",
+ "uppdaterad": "2026-12-05T17:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2251,7 +2251,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-11-30T14:15Z",
+   "produktion_tid": "2026-11-30T17:30Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2284,7 +2284,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 741
+     "produktion_mw": 740
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2295,7 +2295,7 @@
      "slut": "2026-12-07T06:00Z",
      "typ": "oplanerat",
      "orsak": "Technical failure.",
-     "produktion_mw": 185
+     "produktion_mw": 193
     },
     {
      "namn": "Olkiluoto 1",
@@ -2303,7 +2303,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 431
+     "produktion_mw": 436
     },
     {
      "namn": "Meri-Pori",
@@ -2349,7 +2349,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 53
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2380,7 +2380,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 166
+     "produktion_mw": 182
     },
     {
      "namn": "Tahkoluoto",
@@ -2519,7 +2519,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 142
+     "produktion_mw": 138
     },
     {
      "namn": "Haapaniemi",
@@ -2578,7 +2578,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 91
     },
     {
      "namn": "Olkiluoto kt",
@@ -2593,7 +2593,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 76
+     "produktion_mw": 53
     },
     {
      "namn": "Paskoonharju",
@@ -2608,7 +2608,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 38
     },
     {
      "namn": "Toppila",
@@ -2616,7 +2616,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 56
+     "produktion_mw": 51
     },
     {
      "namn": "Metsälä",
@@ -4051,31 +4051,17 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 682.0,
-     "status": "begransad",
-     "slut": "2026-12-05T17:30Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-05T17:30Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 796
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4289,6 +4275,14 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 125
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 796
     },
     {
      "namn": "Blachownia",
