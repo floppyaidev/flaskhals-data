@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T08:29Z",
+ "uppdaterad": "2026-12-05T08:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -99,16 +99,8 @@
      "alv": "Dalälven",
      "verk": 2,
      "nominell_mw": 450,
-     "tillganglig_mw": 120,
-     "avbrott": [
-      {
-       "namn": "Trängslet",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 330,
-       "slut": "2026-12-05T08:30Z",
-       "orsak": "Tripped."
-      }
-     ],
+     "tillganglig_mw": 450,
+     "avbrott": [],
      "produktion_mw": 286,
      "med_produktion": 1
     },
@@ -386,7 +378,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-05T04:30Z",
+   "produktion_tid": "2026-12-05T07:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
