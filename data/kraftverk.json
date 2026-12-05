@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T17:13Z",
+ "uppdaterad": "2026-12-05T17:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2037,7 +2037,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-04T13:45Z",
+   "produktion_tid": "2026-12-04T17:00Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2059,7 +2059,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 198
+     "produktion_mw": 152
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2074,7 +2074,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 318
+     "produktion_mw": 308
     },
     {
      "namn": "Fynsvaerket",
@@ -2104,7 +2104,7 @@
      "mw": 303,
      "tillganglig_mw": 303,
      "status": "drift",
-     "produktion_mw": 10
+     "produktion_mw": 0
     },
     {
      "namn": "Horns Rev B",
@@ -2112,7 +2112,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 8
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2120,7 +2120,7 @@
      "mw": 200,
      "tillganglig_mw": 200,
      "status": "drift",
-     "produktion_mw": 10
+     "produktion_mw": 0
     },
     {
      "namn": "Vesterhav Nord",
@@ -2128,7 +2128,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 19
+     "produktion_mw": 8
     },
     {
      "namn": "Solar Park Holsted",
@@ -2136,7 +2136,7 @@
      "mw": 175,
      "tillganglig_mw": 175,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 0
     },
     {
      "namn": "Vesterhav Syd",
@@ -2144,7 +2144,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 1
+     "produktion_mw": 4
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2152,7 +2152,7 @@
      "mw": 165,
      "tillganglig_mw": 165,
      "status": "drift",
-     "produktion_mw": 12
+     "produktion_mw": 0
     },
     {
      "namn": "Horns Rev A",
@@ -2173,7 +2173,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-04T13:45Z",
+   "produktion_tid": "2026-12-04T17:00Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2192,7 +2192,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 607
+     "produktion_mw": 606
     },
     {
      "namn": "Asnaesvaerket",
@@ -2207,7 +2207,7 @@
      "mw": 664,
      "tillganglig_mw": 664,
      "status": "drift",
-     "produktion_mw": 48
+     "produktion_mw": 1
     },
     {
      "namn": "DK_KF_AB_PU",
@@ -2222,7 +2222,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 1
     },
     {
      "namn": "Roedsand 1",
@@ -2238,7 +2238,7 @@
      "mw": 149,
      "tillganglig_mw": 149,
      "status": "drift",
-     "produktion_mw": 6
+     "produktion_mw": 0
     },
     {
      "namn": "Solar Park Vedde",
@@ -2246,7 +2246,7 @@
      "mw": 90,
      "tillganglig_mw": 90,
      "status": "drift",
-     "produktion_mw": 2
+     "produktion_mw": 0
     }
    ]
   },
@@ -2755,7 +2755,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-04T14:15Z",
+   "produktion_tid": "2026-12-04T17:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4051,17 +4051,31 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 682.0,
+     "status": "begransad",
+     "slut": "2026-12-05T17:30Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-05T17:30Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 796
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4275,14 +4289,6 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 125
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 796
     },
     {
      "namn": "Blachownia",

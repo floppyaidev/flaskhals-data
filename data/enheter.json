@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T17:13Z",
+ "uppdaterad": "2026-12-05T17:29Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -15,11 +15,11 @@
  "land_tid": {
   "SE": "2026-12-05T16:44Z",
   "NO": "2026-12-05T17:03Z",
-  "DK": "2026-12-05T14:14Z",
+  "DK": "2026-12-05T17:29Z",
   "FI": "2026-12-05T14:29Z",
   "EE": "2026-12-05T15:03Z",
   "LV": "2026-12-05T16:14Z",
-  "LT": "2026-12-05T14:14Z",
+  "LT": "2026-12-05T17:29Z",
   "PL": "2026-12-05T15:03Z",
   "NL": "2026-12-05T15:14Z"
  },
@@ -728,145 +728,145 @@
   },
   "DK2": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-04T13:45Z",
+   "data_tid": "2026-12-04T17:00Z",
    "enheter": [
     {
      "namn": "Avedoerevaerket 2",
      "kraftslag": "gas",
-     "mw": 389,
-     "t": "2026-12-04T13:45Z"
+     "mw": 388,
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Avedoerevaerket 1",
      "kraftslag": "gas",
      "mw": 218,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Amagervaerket 4",
      "kraftslag": "biobransle",
      "mw": 146,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Kyndbyvaerket 22",
-     "kraftslag": "olja",
-     "mw": 47,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Solar Park Lidsø",
-     "kraftslag": "sol",
-     "mw": 6,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Roedsand 2",
-     "kraftslag": "vind_hav",
-     "mw": 5,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Solar Park Vedde",
-     "kraftslag": "sol",
-     "mw": 2,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Kyndbyvaerket 21",
      "kraftslag": "olja",
      "mw": 1,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T16:00Z"
+    },
+    {
+     "namn": "Roedsand 2",
+     "kraftslag": "vind_hav",
+     "mw": 1,
+     "t": "2026-12-04T17:00Z"
+    },
+    {
+     "namn": "Kyndbyvaerket 22",
+     "kraftslag": "olja",
+     "mw": 0,
+     "t": "2026-12-04T15:15Z"
     },
     {
      "namn": "Roedsand 1",
      "kraftslag": "vind_hav",
      "mw": 0,
      "t": "2026-12-04T13:30Z"
+    },
+    {
+     "namn": "Solar Park Vedde",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T14:30Z"
+    },
+    {
+     "namn": "Solar Park Lidsø",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T14:45Z"
     }
    ]
   },
   "DK1": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-04T13:45Z",
+   "data_tid": "2026-12-04T17:00Z",
    "enheter": [
     {
      "namn": "Studstrupvaerket 3",
      "kraftslag": "kol",
-     "mw": 318,
-     "t": "2026-12-04T13:45Z"
+     "mw": 308,
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Nordjyllandsvaerket 3",
      "kraftslag": "kol",
      "mw": 211,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Skaerbaekvaerket 3",
      "kraftslag": "gas",
-     "mw": 198,
-     "t": "2026-12-04T13:45Z"
+     "mw": 152,
+     "t": "2026-12-04T17:00Z"
+    },
+    {
+     "namn": "Horns Rev B",
+     "kraftslag": "vind_hav",
+     "mw": 8,
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Vesterhav Nord",
      "kraftslag": "vind_hav",
-     "mw": 19,
-     "t": "2026-12-04T13:45Z"
+     "mw": 8,
+     "t": "2026-12-04T17:00Z"
     },
     {
-     "namn": "Solar Park Gedmosen",
-     "kraftslag": "sol",
-     "mw": 12,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Solar Park Kassoe",
-     "kraftslag": "sol",
-     "mw": 10,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Solar Park Viuf and Håstrup",
-     "kraftslag": "sol",
-     "mw": 10,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Solar Park Holsted",
-     "kraftslag": "sol",
-     "mw": 5,
-     "t": "2026-12-04T13:45Z"
+     "namn": "Vesterhav Syd",
+     "kraftslag": "vind_hav",
+     "mw": 4,
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Horns Rev A",
      "kraftslag": "vind_hav",
      "mw": 1,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Vesterhav Syd",
-     "kraftslag": "vind_hav",
-     "mw": 1,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Fynsvaerket 7",
      "kraftslag": "kol",
      "mw": 0,
-     "t": "2026-12-04T13:45Z"
-    },
-    {
-     "namn": "Horns Rev B",
-     "kraftslag": "vind_hav",
-     "mw": 0,
-     "t": "2026-12-04T13:45Z"
+     "t": "2026-12-04T17:00Z"
     },
     {
      "namn": "Silkeborgvaerket",
      "kraftslag": "gas",
      "mw": 0,
      "t": "2026-12-04T00:00Z"
+    },
+    {
+     "namn": "Solar Park Kassoe",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T15:15Z"
+    },
+    {
+     "namn": "Solar Park Gedmosen",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T15:00Z"
+    },
+    {
+     "namn": "Solar Park Holsted",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T15:00Z"
+    },
+    {
+     "namn": "Solar Park Viuf and Håstrup",
+     "kraftslag": "sol",
+     "mw": 0,
+     "t": "2026-12-04T15:15Z"
     }
    ]
   },
@@ -1136,7 +1136,7 @@
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-04T14:15Z",
+   "data_tid": "2026-12-04T17:15Z",
    "enheter": [
     {
      "namn": "LE TG-8",
@@ -1147,8 +1147,8 @@
     {
      "namn": "KHAE HA1",
      "kraftslag": "pumpkraft",
-     "mw": 209,
-     "t": "2026-12-04T14:15Z"
+     "mw": 203,
+     "t": "2026-12-04T17:15Z"
     },
     {
      "namn": "KHAE HA2",
