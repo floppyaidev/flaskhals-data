@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-05T14:44Z",
+ "uppdaterad": "2026-12-05T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,18 +16,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 299
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-05T16:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure",
-     "alv": "Luleälven",
-     "produktion_mw": 231
     },
     {
      "namn": "Harsprånget",
@@ -94,6 +82,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 108
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 307,
+     "tillganglig_mw": 307,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 231
     },
     {
      "namn": "Porsi",
@@ -2659,7 +2656,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-05T10:45Z",
+   "produktion_tid": "2026-12-05T13:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2677,7 +2674,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 337
+     "produktion_mw": 340
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2685,7 +2682,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 174
+     "produktion_mw": 175
     },
     {
      "namn": "IRU Elektrijaam",
@@ -3857,7 +3854,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-05T11:00Z",
+   "produktion_tid": "2026-12-05T14:15Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3868,7 +3865,7 @@
      "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3157
+     "produktion_mw": 3160
     },
     {
      "namn": "Opole",
@@ -3879,7 +3876,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1641
+     "produktion_mw": 1956
     },
     {
      "namn": "Kozienice 2",
@@ -3890,7 +3887,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 1425
+     "produktion_mw": 1430
     },
     {
      "namn": "Turów",
@@ -3901,7 +3898,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 876
+     "produktion_mw": 1219
     },
     {
      "namn": "Kozienice 1",
@@ -3912,7 +3909,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1053
+     "produktion_mw": 1054
     },
     {
      "namn": "Połaniec",
@@ -3923,7 +3920,7 @@
      "slut": "2026-12-07T22:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 693
+     "produktion_mw": 702
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -3944,7 +3941,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 485
+     "produktion_mw": 543
     },
     {
      "namn": "Łaziska 3",
@@ -3955,7 +3952,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 273
+     "produktion_mw": 322
     },
     {
      "namn": "Rybnik",
@@ -3987,7 +3984,7 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 211
+     "produktion_mw": 214
     },
     {
      "namn": "Porąbka Żar",
@@ -3998,7 +3995,7 @@
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 120
+     "produktion_mw": 178
     },
     {
      "namn": "EC Żerań 2",
@@ -4109,7 +4106,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 435
+     "produktion_mw": 438
     },
     {
      "namn": "Kraków Łęg",
@@ -4117,7 +4114,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 84
+     "produktion_mw": 83
     },
     {
      "namn": "PKN Orlen",
@@ -4132,7 +4129,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 86
+     "produktion_mw": 80
     },
     {
      "namn": "Karolin 2",
@@ -4175,7 +4172,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 214
+     "produktion_mw": 219
     },
     {
      "namn": "Wrocław",
@@ -4190,7 +4187,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 147
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4219,7 +4216,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 189
+     "produktion_mw": 187
     },
     {
      "namn": "Mondi Świecie",
@@ -4277,7 +4274,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 124
+     "produktion_mw": 125
     },
     {
      "namn": "Jaworzno 2",
@@ -4285,7 +4282,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 787
+     "produktion_mw": 796
     },
     {
      "namn": "Blachownia",
