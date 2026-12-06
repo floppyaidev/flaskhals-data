@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T14:44Z",
+ "uppdaterad": "2026-12-06T15:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -125,7 +125,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-01T12:00Z",
+   "produktion_tid": "2026-12-01T15:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -141,13 +141,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 283,
+     "produktion_mw": 286,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-01T12:00Z",
+   "produktion_tid": "2026-12-01T15:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -177,7 +177,7 @@
        "orsak": "High storage temperature"
       }
      ],
-     "produktion_mw": 2609,
+     "produktion_mw": 3187,
      "med_produktion": 15
     }
    ]
@@ -197,13 +197,13 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-01T12:00Z",
+   "produktion_tid": "2026-12-01T15:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2885,
+     "tillganglig_mw": 2576,
      "avbrott": [
       {
        "namn": "Rana",
@@ -213,6 +213,13 @@
        "orsak": "Turbine rehabilitation"
       },
       {
+       "namn": "Skjomen",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 309,
+       "slut": "2026-12-07T11:00Z",
+       "orsak": "Stopped due to vibrations."
+      },
+      {
        "namn": "Kobbelv",
        "tillganglig_mw": 0.0,
        "nominell_mw": 300,
@@ -220,13 +227,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 754,
+     "produktion_mw": 656,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-01T12:00Z",
+   "produktion_tid": "2026-12-01T15:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -249,7 +256,7 @@
        "orsak": "Annual controls for G4, G5 and G6"
       }
      ],
-     "produktion_mw": 1897,
+     "produktion_mw": 1853,
      "med_produktion": 10
     }
    ]
