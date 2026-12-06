@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T10:43Z",
+ "uppdaterad": "2026-12-06T11:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2257,17 +2257,6 @@
    "produktion_tid": "2026-12-01T09:15Z",
    "verk": [
     {
-     "namn": "Olkiluoto 3",
-     "kraftslag": "karnkraft",
-     "mw": 1600,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-06T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "OL3 will be synchronized to the grid on 6 December 2026 at 13.00 after the valve fault in the secondary circuit has been repaired. The power increase is estimat",
-     "produktion_mw": 0
-    },
-    {
      "namn": "Vuosaari",
      "kraftslag": "gas",
      "mw": 480,
@@ -2299,6 +2288,14 @@
      "typ": "oplanerat",
      "orsak": "Technical failure.",
      "produktion_mw": 206
+    },
+    {
+     "namn": "Olkiluoto 3",
+     "kraftslag": "karnkraft",
+     "mw": 1600,
+     "tillganglig_mw": 1600,
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Olkiluoto 1",
@@ -2992,6 +2989,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-06T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3075,9 +3082,9 @@
      "namn": "DanTysk",
      "kraftslag": "vind_hav",
      "mw": 288,
-     "tillganglig_mw": 188.0,
+     "tillganglig_mw": 158.0,
      "status": "begransad",
-     "slut": "2026-12-06T15:00Z",
+     "slut": "2026-12-08T15:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3394,13 +3401,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3873,7 +3873,7 @@
      "mw": 3090,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-06T23:00Z",
+     "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 1820
