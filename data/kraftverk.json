@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T06:43Z",
+ "uppdaterad": "2026-12-06T07:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4573,17 +4573,20 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1394.0,
+     "status": "begransad",
+     "slut": "2026-12-06T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
