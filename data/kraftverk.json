@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T06:14Z",
+ "uppdaterad": "2026-12-06T06:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2254,7 +2254,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-01T03:00Z",
+   "produktion_tid": "2026-12-01T06:15Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2287,7 +2287,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 741
+     "produktion_mw": 742
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2298,7 +2298,7 @@
      "slut": "2026-12-07T06:00Z",
      "typ": "oplanerat",
      "orsak": "Technical failure.",
-     "produktion_mw": 191
+     "produktion_mw": 207
     },
     {
      "namn": "Olkiluoto 1",
@@ -2306,7 +2306,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 432
+     "produktion_mw": 443
     },
     {
      "namn": "Meri-Pori",
@@ -2330,7 +2330,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 512
+     "produktion_mw": 513
     },
     {
      "namn": "Kristiina",
@@ -2352,7 +2352,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 62
+     "produktion_mw": 33
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2383,7 +2383,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 177
+     "produktion_mw": 191
     },
     {
      "namn": "Tahkoluoto",
@@ -2463,7 +2463,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 1
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2492,7 +2492,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2522,7 +2522,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 71
+     "produktion_mw": 116
     },
     {
      "namn": "Haapaniemi",
@@ -2581,7 +2581,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 43
     },
     {
      "namn": "Olkiluoto kt",
@@ -2619,7 +2619,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 42
     },
     {
      "namn": "Metsälä",
@@ -2659,7 +2659,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-06T02:45Z",
+   "produktion_tid": "2026-12-06T05:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2677,7 +2677,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 140
+     "produktion_mw": 149
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2685,7 +2685,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 108
+     "produktion_mw": 133
     },
     {
      "namn": "IRU Elektrijaam",
@@ -3854,7 +3854,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-06T02:15Z",
+   "produktion_tid": "2026-12-06T05:30Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3865,7 +3865,7 @@
      "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 2810
+     "produktion_mw": 2824
     },
     {
      "namn": "Opole",
@@ -3876,7 +3876,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1735
+     "produktion_mw": 1780
     },
     {
      "namn": "Kozienice 2",
@@ -3887,7 +3887,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 1451
+     "produktion_mw": 1449
     },
     {
      "namn": "Turów",
@@ -3898,7 +3898,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 598
+     "produktion_mw": 596
     },
     {
      "namn": "Kozienice 1",
@@ -3909,7 +3909,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 979
+     "produktion_mw": 1006
     },
     {
      "namn": "Połaniec",
@@ -3920,7 +3920,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 745
+     "produktion_mw": 825
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -3941,7 +3941,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 446
+     "produktion_mw": 422
     },
     {
      "namn": "Łaziska 3",
@@ -3952,7 +3952,7 @@
      "slut": "2026-12-06T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 336
+     "produktion_mw": 290
     },
     {
      "namn": "Rybnik",
@@ -4073,7 +4073,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 495
+     "produktion_mw": 465
     },
     {
      "namn": "EC Siekierki",
@@ -4102,7 +4102,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 319
+     "produktion_mw": 375
     },
     {
      "namn": "Kraków Łęg",
@@ -4110,7 +4110,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 82
     },
     {
      "namn": "PKN Orlen",
@@ -4168,7 +4168,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 213
+     "produktion_mw": 214
     },
     {
      "namn": "Wrocław",
@@ -4183,7 +4183,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 142
+     "produktion_mw": 126
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4212,7 +4212,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 188
+     "produktion_mw": 186
     },
     {
      "namn": "Mondi Świecie",
@@ -4278,7 +4278,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 376
+     "produktion_mw": 786
     },
     {
      "namn": "Blachownia",
@@ -4342,7 +4342,7 @@
      "mw": 117,
      "tillganglig_mw": 117,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 68
     },
     {
      "namn": "Azoty Tarnów",
