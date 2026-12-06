@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T20:43Z",
+ "uppdaterad": "2026-12-06T21:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2271,6 +2271,17 @@
      "produktion_mw": 1
     },
     {
+     "namn": "Olkiluoto 3",
+     "kraftslag": "karnkraft",
+     "mw": 1600,
+     "tillganglig_mw": 445.0,
+     "status": "begransad",
+     "slut": "2026-12-07T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Problem on turbine side.",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2280,14 +2291,6 @@
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
      "produktion_mw": 740
-    },
-    {
-     "namn": "Olkiluoto 3",
-     "kraftslag": "karnkraft",
-     "mw": 1600,
-     "tillganglig_mw": 1600,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Olkiluoto 1",
@@ -2929,16 +2932,6 @@
      "orsak": null
     },
     {
-     "namn": "Franken I",
-     "kraftslag": "gas",
-     "mw": 823,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-06T20:45Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -2989,6 +2982,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-06T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3027,6 +3030,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "HKW Reuter West",
@@ -3166,6 +3179,13 @@
      "status": "drift"
     },
     {
+     "namn": "Franken I",
+     "kraftslag": "gas",
+     "mw": 823,
+     "tillganglig_mw": 823,
+     "status": "drift"
+    },
+    {
      "namn": "Knapsack 1",
      "kraftslag": "gas",
      "mw": 784,
@@ -3198,13 +3218,6 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
@@ -3394,13 +3407,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
