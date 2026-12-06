@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T03:44Z",
+ "uppdaterad": "2026-12-06T04:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3926,6 +3926,16 @@
      "produktion_mw": 745
     },
     {
+     "namn": "Elektrownia Gryfino",
+     "kraftslag": "gas",
+     "mw": 1340,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-06T19:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
+    },
+    {
      "namn": "Jaworzno 3",
      "kraftslag": "kol",
      "mw": 1258,
@@ -4040,38 +4050,17 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-06T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-06T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 376
-    },
-    {
-     "namn": "Elektrownia Gryfino",
-     "kraftslag": "gas",
-     "mw": 1340,
-     "tillganglig_mw": 1340,
-     "status": "drift"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4285,6 +4274,14 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 120
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 376
     },
     {
      "namn": "Blachownia",
@@ -4582,11 +4579,8 @@
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
-     "tillganglig_mw": 300.0,
-     "status": "begransad",
-     "slut": "2026-12-06T04:00Z",
-     "typ": "planerat",
-     "orsak": null
+     "tillganglig_mw": 1580,
+     "status": "drift"
     },
     {
      "namn": "Hollandse Kust Zuid",
