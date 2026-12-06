@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T12:44Z",
+ "uppdaterad": "2026-12-06T13:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3923,16 +3923,6 @@
      "produktion_mw": 808
     },
     {
-     "namn": "Elektrownia Gryfino",
-     "kraftslag": "gas",
-     "mw": 1340,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-06T19:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
      "namn": "Jaworzno 3",
      "kraftslag": "kol",
      "mw": 1258,
@@ -4047,6 +4037,24 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 505.0,
+     "status": "begransad",
+     "slut": "2026-12-06T15:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 487
+    },
+    {
+     "namn": "Elektrownia Gryfino",
+     "kraftslag": "gas",
+     "mw": 1340,
+     "tillganglig_mw": 1340,
+     "status": "drift"
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4066,14 +4074,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 487
     },
     {
      "namn": "EC Siekierki",
