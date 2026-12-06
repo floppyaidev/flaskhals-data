@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T01:44Z",
+ "uppdaterad": "2026-12-06T02:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4040,6 +4040,27 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-06T03:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-06T03:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 827
+    },
+    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4051,13 +4072,6 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4271,14 +4285,6 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 119
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 827
     },
     {
      "namn": "Blachownia",
@@ -4576,8 +4582,11 @@
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
-     "tillganglig_mw": 1580,
-     "status": "drift"
+     "tillganglig_mw": 300.0,
+     "status": "begransad",
+     "slut": "2026-12-06T03:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Hollandse Kust Zuid",
