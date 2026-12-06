@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T19:44Z",
+ "uppdaterad": "2026-12-06T20:44Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -96,6 +96,18 @@
    "nominell_mw": 1600.0,
    "tillganglig_mw": 0.0,
    "orsak": "OL3 will be synchronized to the grid on 6 December 2026 at 13.00 after the valve fault in the secondary circuit has been repaired. The power increase is estimated to take approximately 20 hours.",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "FI"
+  },
+  {
+   "namn": "Olkiluoto 3",
+   "typ": "oplanerat",
+   "start": "2026-12-06T19:45Z",
+   "slut": "2026-12-07T07:00Z",
+   "nominell_mw": 1600.0,
+   "tillganglig_mw": 445.0,
+   "orsak": "Problem on turbine side.",
    "status": null,
    "kraftslag": "karnkraft",
    "zon": "FI"
