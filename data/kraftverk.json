@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T21:43Z",
+ "uppdaterad": "2026-12-06T22:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1112,6 +1112,27 @@
      "produktion_mw": 112
     },
     {
+     "namn": "Lysebotn 2",
+     "kraftslag": "vattenkraft",
+     "mw": 372,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T02:00Z",
+     "typ": "planerat",
+     "orsak": "Change of reservoir"
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T22:00Z",
+     "typ": "planerat",
+     "orsak": "Stans pga DIRIS inspeksjon.",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1120,6 +1141,16 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+    },
+    {
+     "namn": "Lysebotn",
+     "kraftslag": "vattenkraft",
+     "mw": 124,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T02:00Z",
+     "typ": "planerat",
+     "orsak": "Change of reservoir"
     },
     {
      "namn": "Tokke",
@@ -1136,13 +1167,6 @@
      "tillganglig_mw": 379,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Lysebotn 2",
-     "kraftslag": "vattenkraft",
-     "mw": 372,
-     "tillganglig_mw": 372,
-     "status": "drift"
     },
     {
      "namn": "Saurdal Magasin",
@@ -1165,14 +1189,6 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 63
-    },
-    {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 275,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Blåfal.V",
@@ -1313,13 +1329,6 @@
      "tillganglig_mw": 136,
      "status": "drift",
      "produktion_mw": 122
-    },
-    {
-     "namn": "Lysebotn",
-     "kraftslag": "vattenkraft",
-     "mw": 124,
-     "tillganglig_mw": 124,
-     "status": "drift"
     },
     {
      "namn": "Tjørhom",
@@ -2257,7 +2266,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-01T19:00Z",
+   "produktion_tid": "2026-12-01T22:00Z",
    "verk": [
     {
      "namn": "Vuosaari",
@@ -2290,7 +2299,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 742
     },
     {
      "namn": "Olkiluoto 1",
@@ -2298,7 +2307,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 746
+     "produktion_mw": 772
     },
     {
      "namn": "Meri-Pori",
@@ -2314,7 +2323,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 503
+     "produktion_mw": 502
     },
     {
      "namn": "Loviisa 2",
@@ -2344,7 +2353,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 48
+     "produktion_mw": 35
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2375,7 +2384,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 181
+     "produktion_mw": 180
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2383,7 +2392,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 195
+     "produktion_mw": 191
     },
     {
      "namn": "Tahkoluoto",
@@ -2463,7 +2472,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 46
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2522,7 +2531,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 131
+     "produktion_mw": 87
     },
     {
      "namn": "Haapaniemi",
@@ -2581,7 +2590,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 83
+     "produktion_mw": 76
     },
     {
      "namn": "Olkiluoto kt",
@@ -2596,7 +2605,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 25
+     "produktion_mw": 21
     },
     {
      "namn": "Paskoonharju",
@@ -2611,7 +2620,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 51
+     "produktion_mw": 43
     },
     {
      "namn": "Toppila",
@@ -2619,7 +2628,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 44
+     "produktion_mw": 36
     },
     {
      "namn": "Metsälä",
@@ -2659,7 +2668,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-06T17:45Z",
+   "produktion_tid": "2026-12-06T20:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2677,7 +2686,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 168
+     "produktion_mw": 155
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2685,7 +2694,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 171
+     "produktion_mw": 158
     },
     {
      "namn": "IRU Elektrijaam",
