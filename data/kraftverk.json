@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T10:18Z",
+ "uppdaterad": "2026-12-07T10:30Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2668,7 +2668,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-07T06:45Z",
+   "produktion_tid": "2026-12-07T09:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2686,7 +2686,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 199
+     "produktion_mw": 167
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2694,7 +2694,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 163
+     "produktion_mw": 140
     },
     {
      "namn": "IRU Elektrijaam",
@@ -3860,7 +3860,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-07T06:30Z",
+   "produktion_tid": "2026-12-07T09:30Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3871,7 +3871,7 @@
      "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3533
+     "produktion_mw": 3547
     },
     {
      "namn": "Opole",
@@ -3882,7 +3882,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1862
+     "produktion_mw": 1722
     },
     {
      "namn": "Kozienice 2",
@@ -3904,7 +3904,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1210
+     "produktion_mw": 1216
     },
     {
      "namn": "Kozienice 1",
@@ -3915,7 +3915,7 @@
      "slut": "2026-12-07T19:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1318
+     "produktion_mw": 1310
     },
     {
      "namn": "Połaniec",
@@ -3926,7 +3926,7 @@
      "slut": "2026-12-09T18:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1002
+     "produktion_mw": 988
     },
     {
      "namn": "Jaworzno 3",
@@ -3937,7 +3937,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 646
+     "produktion_mw": 526
     },
     {
      "namn": "Rybnik",
@@ -3948,7 +3948,7 @@
      "slut": "2026-12-09T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 247
+     "produktion_mw": 248
     },
     {
      "namn": "Ostrołęka B",
@@ -3959,7 +3959,7 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 212
+     "produktion_mw": 210
     },
     {
      "namn": "Porąbka Żar",
@@ -3969,8 +3969,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 240
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "EC Żerań 2",
@@ -4052,7 +4051,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 531
+     "produktion_mw": 534
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4074,7 +4073,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 488
+     "produktion_mw": 322
     },
     {
      "namn": "EC Siekierki",
@@ -4103,7 +4102,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 389
+     "produktion_mw": 408
     },
     {
      "namn": "Kraków Łęg",
@@ -4111,7 +4110,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 102
+     "produktion_mw": 110
     },
     {
      "namn": "PKN Orlen",
@@ -4125,7 +4124,8 @@
      "kraftslag": "kol",
      "mw": 300,
      "tillganglig_mw": 300,
-     "status": "drift"
+     "status": "drift",
+     "produktion_mw": 82
     },
     {
      "namn": "Karolin 2",
@@ -4168,7 +4168,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 217
+     "produktion_mw": 215
     },
     {
      "namn": "Wrocław",
@@ -4269,7 +4269,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 124
+     "produktion_mw": 126
     },
     {
      "namn": "Jaworzno 2",
@@ -4277,7 +4277,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 746
+     "produktion_mw": 755
     },
     {
      "namn": "Blachownia",
@@ -4341,7 +4341,7 @@
      "mw": 117,
      "tillganglig_mw": 117,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 99
     },
     {
      "namn": "Azoty Tarnów",
