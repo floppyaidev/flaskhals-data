@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T22:59Z",
+ "uppdaterad": "2026-12-07T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2958,6 +2958,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "HKW Reuter West",
+     "kraftslag": "kol",
+     "mw": 564,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -2985,16 +2995,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3215,13 +3215,6 @@
      "status": "drift"
     },
     {
-     "namn": "HKW Reuter West",
-     "kraftslag": "kol",
-     "mw": 564,
-     "tillganglig_mw": 564,
-     "status": "drift"
-    },
-    {
      "namn": "Kraftwerk Rostock",
      "kraftslag": "kol",
      "mw": 514,
@@ -3324,6 +3317,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3906,9 +3906,9 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T18:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
+     "slut": "2026-12-11T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 514
     },
     {
@@ -3990,9 +3990,9 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T18:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
+     "slut": "2026-12-11T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Kozienice 1",
