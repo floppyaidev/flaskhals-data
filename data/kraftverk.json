@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T06:58Z",
+ "uppdaterad": "2026-12-07T07:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2263,7 +2263,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-02T04:15Z",
+   "produktion_tid": "2026-12-02T07:15Z",
    "verk": [
     {
      "namn": "Vuosaari",
@@ -2280,11 +2280,11 @@
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
-     "tillganglig_mw": 445.0,
+     "tillganglig_mw": 440.0,
      "status": "begransad",
-     "slut": "2026-12-07T07:00Z",
+     "slut": "2026-12-08T07:00Z",
      "typ": "oplanerat",
-     "orsak": "Problem on turbine side.",
+     "orsak": "OL3 power increase is delayed due to an ongoing investigation into a turbine-side fault. Production output is limited to approximately 440 MW until 09:00 8 Dece",
      "produktion_mw": 0
     },
     {
@@ -2304,7 +2304,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 795
+     "produktion_mw": 797
     },
     {
      "namn": "Meri-Pori",
@@ -2328,7 +2328,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 512
+     "produktion_mw": 511
     },
     {
      "namn": "Kristiina",
@@ -2381,7 +2381,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 177
+     "produktion_mw": 181
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2389,7 +2389,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 208
+     "produktion_mw": 211
     },
     {
      "namn": "Tahkoluoto",
@@ -2469,7 +2469,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 46
+     "produktion_mw": 45
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2587,7 +2587,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 84
+     "produktion_mw": 93
     },
     {
      "namn": "Olkiluoto kt",
@@ -2602,7 +2602,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 22
+     "produktion_mw": 11
     },
     {
      "namn": "Paskoonharju",
@@ -3028,16 +3028,6 @@
      "orsak": null
     },
     {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
@@ -3056,16 +3046,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 600.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "GuD Dormagen",
@@ -3210,6 +3190,20 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
@@ -4582,17 +4576,30 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1393.0,
+     "status": "begransad",
+     "slut": "2026-12-07T15:30Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 589.0,
+     "status": "begransad",
+     "slut": "2026-12-07T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
@@ -4629,13 +4636,6 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
-     "status": "drift"
-    },
-    {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
