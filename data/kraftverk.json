@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T17:14Z",
+ "uppdaterad": "2026-12-07T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2304,7 +2304,7 @@
      "mw": 250,
      "tillganglig_mw": 90.0,
      "status": "begransad",
-     "slut": "2026-12-08T15:00Z",
+     "slut": "2026-12-08T23:00Z",
      "typ": "oplanerat",
      "orsak": "Technical problems",
      "produktion_mw": 212
@@ -2866,7 +2866,7 @@
      "mw": 2011,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-08T09:30Z",
+     "slut": "2026-12-08T14:30Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3021,6 +3021,16 @@
      "orsak": null
     },
     {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 35.0,
+     "status": "begransad",
+     "slut": "2026-12-08T17:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3057,16 +3067,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "DanTysk",
-     "kraftslag": "vind_hav",
-     "mw": 288,
-     "tillganglig_mw": 158.0,
-     "status": "begransad",
-     "slut": "2026-12-08T15:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3180,13 +3180,6 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 725,
      "status": "drift"
     },
     {
@@ -3457,6 +3450,13 @@
     },
     {
      "namn": "OWP Butendiek",
+     "kraftslag": "vind_hav",
+     "mw": 288,
+     "tillganglig_mw": 288,
+     "status": "drift"
+    },
+    {
+     "namn": "DanTysk",
      "kraftslag": "vind_hav",
      "mw": 288,
      "tillganglig_mw": 288,
