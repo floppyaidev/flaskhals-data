@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T18:13Z",
+ "uppdaterad": "2026-12-07T18:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,18 +16,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 287
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T19:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance",
-     "alv": "Luleälven",
-     "produktion_mw": 91
     },
     {
      "namn": "Harsprånget",
@@ -94,6 +82,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 133
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 307,
+     "tillganglig_mw": 307,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 91
     },
     {
      "namn": "Porsi",
