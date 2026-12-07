@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T16:14Z",
+ "uppdaterad": "2026-12-07T16:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -644,9 +644,9 @@
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
-     "tillganglig_mw": 750.0,
+     "tillganglig_mw": 500.0,
      "status": "begransad",
-     "slut": "2026-12-07T22:59Z",
+     "slut": "2026-12-09T02:00Z",
      "typ": "oplanerat",
      "orsak": "Turbine valve failure.",
      "produktion_mw": 135
@@ -955,8 +955,11 @@
      "namn": "Nedre Vinstra",
      "kraftslag": "vattenkraft",
      "mw": 338,
-     "tillganglig_mw": 338,
-     "status": "drift"
+     "tillganglig_mw": 230.0,
+     "status": "begransad",
+     "slut": "2026-12-07T17:00Z",
+     "typ": "planerat",
+     "orsak": "Installation and commissioning of test equipment in preparation for the FCR test unit 5."
     },
     {
      "namn": "F.K.F",
@@ -3021,16 +3024,6 @@
      "orsak": null
     },
     {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 35.0,
-     "status": "begransad",
-     "slut": "2026-12-07T16:30Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3190,6 +3183,13 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 725,
      "status": "drift"
     },
     {
