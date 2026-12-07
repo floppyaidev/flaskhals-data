@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T16:59Z",
+ "uppdaterad": "2026-12-07T17:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -955,11 +955,8 @@
      "namn": "Nedre Vinstra",
      "kraftslag": "vattenkraft",
      "mw": 338,
-     "tillganglig_mw": 230.0,
-     "status": "begransad",
-     "slut": "2026-12-07T17:00Z",
-     "typ": "planerat",
-     "orsak": "Installation and commissioning of test equipment in preparation for the FCR test unit 5."
+     "tillganglig_mw": 338,
+     "status": "drift"
     },
     {
      "namn": "F.K.F",
@@ -4567,16 +4564,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 589.0,
-     "status": "begransad",
-     "slut": "2026-12-07T17:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4624,6 +4611,13 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
+     "status": "drift"
+    },
+    {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
