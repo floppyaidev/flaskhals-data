@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T04:20Z",
+ "uppdaterad": "2026-12-07T04:28Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -225,16 +225,6 @@
    "produktion_tid": "2026-12-02T02:00Z",
    "verk": [
     {
-     "namn": "Skaftåsen",
-     "kraftslag": "vind_land",
-     "mw": 231,
-     "tillganglig_mw": 92.0,
-     "status": "begransad",
-     "slut": "2026-12-07T04:27Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -320,6 +310,13 @@
      "kraftslag": "vind_land",
      "mw": 237,
      "tillganglig_mw": 237,
+     "status": "drift"
+    },
+    {
+     "namn": "Skaftåsen",
+     "kraftslag": "vind_land",
+     "mw": 231,
+     "tillganglig_mw": 231,
      "status": "drift"
     },
     {
