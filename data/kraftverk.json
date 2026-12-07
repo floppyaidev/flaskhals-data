@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T14:58Z",
+ "uppdaterad": "2026-12-07T15:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -955,11 +955,8 @@
      "namn": "Nedre Vinstra",
      "kraftslag": "vattenkraft",
      "mw": 338,
-     "tillganglig_mw": 230.0,
-     "status": "begransad",
-     "slut": "2026-12-07T15:00Z",
-     "typ": "planerat",
-     "orsak": "Installation and commissioning of test equipment in preparation for the FCR test unit 5."
+     "tillganglig_mw": 338,
+     "status": "drift"
     },
     {
      "namn": "F.K.F",
@@ -4012,17 +4009,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
-     "status": "begransad",
-     "slut": "2026-12-07T15:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 489
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4057,6 +4043,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 489
     },
     {
      "namn": "EC Siekierki",
