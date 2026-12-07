@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-07T17:33Z",
+ "uppdaterad": "2026-12-07T17:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-02T14:00Z",
+   "produktion_tid": "2026-12-02T17:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 271
+     "produktion_mw": 287
     },
     {
      "namn": "Vietas",
@@ -27,7 +27,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 123
+     "produktion_mw": 91
     },
     {
      "namn": "Harsprånget",
@@ -36,7 +36,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 354
+     "produktion_mw": 333
     },
     {
      "namn": "MarkbygdenETT",
@@ -52,7 +52,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 247
+     "produktion_mw": 250
     },
     {
      "namn": "Porjus",
@@ -61,7 +61,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 195
+     "produktion_mw": 183
     },
     {
      "namn": "Djupdal",
@@ -93,7 +93,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 134
+     "produktion_mw": 133
     },
     {
      "namn": "Porsi",
@@ -125,7 +125,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 143
+     "produktion_mw": 148
     },
     {
      "namn": "Seitevare",
@@ -222,7 +222,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-02T14:00Z",
+   "produktion_tid": "2026-12-02T17:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -234,7 +234,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 365
+     "produktion_mw": 296
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -618,7 +618,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-02T14:00Z",
+   "produktion_tid": "2026-12-02T17:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -649,7 +649,7 @@
      "slut": "2026-12-09T02:00Z",
      "typ": "oplanerat",
      "orsak": "Turbine valve failure.",
-     "produktion_mw": 135
+     "produktion_mw": 0
     },
     {
      "namn": "Oskarshamn 3",
@@ -664,7 +664,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1219
+     "produktion_mw": 1218
     },
     {
      "namn": "Forsmark block 1",
@@ -688,7 +688,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 179
+     "produktion_mw": 253
     },
     {
      "namn": "Stenungsund B3",
@@ -837,7 +837,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-02T14:00Z",
+   "produktion_tid": "2026-12-02T17:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
