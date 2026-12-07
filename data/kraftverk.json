@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T05:59Z",
+ "uppdaterad": "2026-12-07T06:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -225,8 +225,11 @@
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
-     "tillganglig_mw": 602,
-     "status": "drift",
+     "tillganglig_mw": 500.0,
+     "status": "begransad",
+     "slut": "2026-12-17T14:30Z",
+     "typ": "planerat",
+     "orsak": "Grid maintenance",
      "alv": "Umeälven",
      "produktion_mw": 284
     },
@@ -635,16 +638,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T06:00Z",
-     "typ": "oplanerat",
-     "orsak": "Steam temperature failure."
-    },
-    {
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
@@ -677,6 +670,13 @@
      "tillganglig_mw": 1100,
      "status": "drift",
      "produktion_mw": 1107
+    },
+    {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 384,
+     "status": "drift"
     },
     {
      "namn": "Trängslet",

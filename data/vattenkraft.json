@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T05:59Z",
+ "uppdaterad": "2026-12-07T06:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -40,8 +40,16 @@
      "alv": "Umeälven",
      "verk": 5,
      "nominell_mw": 1116,
-     "tillganglig_mw": 1116,
-     "avbrott": [],
+     "tillganglig_mw": 1014.0,
+     "avbrott": [
+      {
+       "namn": "Stornorrfors",
+       "tillganglig_mw": 500.0,
+       "nominell_mw": 602,
+       "slut": "2026-12-17T14:30Z",
+       "orsak": "Grid maintenance"
+      }
+     ],
      "produktion_mw": 284,
      "med_produktion": 1
     },
