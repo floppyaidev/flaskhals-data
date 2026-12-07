@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-06T23:44Z",
+ "uppdaterad": "2026-12-07T00:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -635,6 +635,16 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T03:00Z",
+     "typ": "oplanerat",
+     "orsak": "Temperature failure."
+    },
+    {
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
@@ -667,13 +677,6 @@
      "tillganglig_mw": 1100,
      "status": "drift",
      "produktion_mw": 1106
-    },
-    {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 384,
-     "status": "drift"
     },
     {
      "namn": "Trängslet",
@@ -3926,9 +3929,9 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-07T00:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "slut": "2026-12-09T18:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
      "produktion_mw": 746
     },
     {
@@ -4020,9 +4023,9 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-07T00:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
+     "slut": "2026-12-09T18:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
     },
     {
      "namn": "EC Żerań",
@@ -4033,27 +4036,6 @@
      "slut": "2026-12-07T12:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 570.0,
-     "status": "begransad",
-     "slut": "2026-12-07T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-07T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 833
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4076,6 +4058,13 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 317
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4288,6 +4277,14 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 120
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 833
     },
     {
      "namn": "Blachownia",
