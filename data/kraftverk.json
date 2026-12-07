@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T10:59Z",
+ "uppdaterad": "2026-12-07T11:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -28,6 +28,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 124
+    },
+    {
+     "namn": "Ligga",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 75.0,
+     "status": "begransad",
+     "slut": "2026-12-07T14:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance",
+     "alv": "Luleälven",
+     "produktion_mw": 85
     },
     {
      "namn": "Harsprånget",
@@ -85,15 +97,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Ligga",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 85
     },
     {
      "namn": "Porsi",
@@ -955,8 +958,11 @@
      "namn": "Nedre Vinstra",
      "kraftslag": "vattenkraft",
      "mw": 338,
-     "tillganglig_mw": 338,
-     "status": "drift"
+     "tillganglig_mw": 230.0,
+     "status": "begransad",
+     "slut": "2026-12-07T15:00Z",
+     "typ": "planerat",
+     "orsak": "Installation and commissioning of test equipment in preparation for the FCR test unit 5."
     },
     {
      "namn": "F.K.F",
@@ -1661,17 +1667,6 @@
      "produktion_mw": 260
     },
     {
-     "namn": "Skjomen",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T11:00Z",
-     "typ": "planerat",
-     "orsak": "Stopped due to vibrations.",
-     "produktion_mw": 45
-    },
-    {
      "namn": "Kobbelv",
      "kraftslag": "vattenkraft",
      "mw": 300,
@@ -1702,6 +1697,14 @@
      "mw": 369,
      "tillganglig_mw": 369,
      "status": "drift"
+    },
+    {
+     "namn": "Skjomen",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 309,
+     "status": "drift",
+     "produktion_mw": 45
     },
     {
      "namn": "Melkøya",
@@ -2971,6 +2974,16 @@
      "orsak": "External Factors; Other"
     },
     {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
+     "mw": 400,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T14:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3079,6 +3092,16 @@
      "slut": "2026-12-08T15:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Küstenkraftwerk",
+     "kraftslag": "gas",
+     "mw": 190,
+     "tillganglig_mw": 81.4,
+     "status": "begransad",
+     "slut": "2026-12-07T20:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "KW Lippendorf",
@@ -3321,13 +3344,6 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
-     "mw": 400,
-     "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -3589,13 +3605,6 @@
      "kraftslag": "gas",
      "mw": 195,
      "tillganglig_mw": 195,
-     "status": "drift"
-    },
-    {
-     "namn": "Küstenkraftwerk",
-     "kraftslag": "gas",
-     "mw": 190,
-     "tillganglig_mw": 190,
      "status": "drift"
     },
     {
@@ -3868,7 +3877,7 @@
      "mw": 4680,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-11T17:00Z",
+     "slut": "2026-12-19T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
      "produktion_mw": 3547
@@ -4032,6 +4041,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 505.0,
+     "status": "begransad",
+     "slut": "2026-12-07T15:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 322
+    },
+    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4066,14 +4086,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 322
     },
     {
      "namn": "EC Siekierki",

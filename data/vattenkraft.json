@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T10:59Z",
+ "uppdaterad": "2026-12-07T11:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,13 +9,20 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3926,
-     "tillganglig_mw": 3191,
+     "tillganglig_mw": 2946.0,
      "avbrott": [
       {
        "namn": "Messaure",
        "tillganglig_mw": 0.0,
        "nominell_mw": 428,
        "slut": "2026-12-18T13:00Z",
+       "orsak": "Maintenance"
+      },
+      {
+       "namn": "Ligga",
+       "tillganglig_mw": 75.0,
+       "nominell_mw": 320,
+       "slut": "2026-12-07T14:00Z",
        "orsak": "Maintenance"
       },
       {
@@ -146,7 +153,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 2433,
-     "tillganglig_mw": 2091,
+     "tillganglig_mw": 1983.0,
      "avbrott": [
       {
        "namn": "Vamma",
@@ -154,6 +161,13 @@
        "nominell_mw": 342,
        "slut": "2027-03-20T14:00Z",
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
+      },
+      {
+       "namn": "Nedre Vinstra",
+       "tillganglig_mw": 230.0,
+       "nominell_mw": 338,
+       "slut": "2026-12-07T15:00Z",
+       "orsak": "Installation and commissioning of test equipment in preparation for the FCR test unit 5."
       }
      ],
      "produktion_mw": 263,
@@ -225,7 +239,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2576,
+     "tillganglig_mw": 2885,
      "avbrott": [
       {
        "namn": "Rana",
@@ -233,13 +247,6 @@
        "nominell_mw": 527,
        "slut": "2027-01-18T22:59Z",
        "orsak": "Turbine rehabilitation"
-      },
-      {
-       "namn": "Skjomen",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 309,
-       "slut": "2026-12-07T11:00Z",
-       "orsak": "Stopped due to vibrations."
       },
       {
        "namn": "Kobbelv",
