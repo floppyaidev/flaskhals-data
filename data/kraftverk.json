@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T13:58Z",
+ "uppdaterad": "2026-12-07T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -28,18 +28,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 125
-    },
-    {
-     "namn": "Ligga",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 75.0,
-     "status": "begransad",
-     "slut": "2026-12-07T14:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance",
-     "alv": "Luleälven",
-     "produktion_mw": 88
     },
     {
      "namn": "Harsprånget",
@@ -97,6 +85,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Ligga",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 88
     },
     {
      "namn": "Porsi",
@@ -2974,16 +2971,6 @@
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
-     "mw": 400,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T14:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3344,6 +3331,13 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
+     "mw": 400,
+     "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
