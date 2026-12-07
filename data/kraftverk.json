@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T03:59Z",
+ "uppdaterad": "2026-12-07T04:20Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 192
+    },
+    {
+     "namn": "Ligga",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T04:30Z",
+     "typ": "oplanerat",
+     "orsak": "failure",
+     "alv": "Luleälven",
+     "produktion_mw": 67
     },
     {
      "namn": "Harsprånget",
@@ -73,15 +85,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Ligga",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 67
     },
     {
      "namn": "Vietas",
@@ -222,6 +225,16 @@
    "produktion_tid": "2026-12-02T02:00Z",
    "verk": [
     {
+     "namn": "Skaftåsen",
+     "kraftslag": "vind_land",
+     "mw": 231,
+     "tillganglig_mw": 92.0,
+     "status": "begransad",
+     "slut": "2026-12-07T04:27Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -307,13 +320,6 @@
      "kraftslag": "vind_land",
      "mw": 237,
      "tillganglig_mw": 237,
-     "status": "drift"
-    },
-    {
-     "namn": "Skaftåsen",
-     "kraftslag": "vind_land",
-     "mw": 231,
-     "tillganglig_mw": 231,
      "status": "drift"
     },
     {
@@ -640,7 +646,7 @@
      "mw": 384,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-07T05:00Z",
+     "slut": "2026-12-07T06:00Z",
      "typ": "oplanerat",
      "orsak": "Steam temperature failure."
     },
@@ -2263,7 +2269,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-02T01:00Z",
+   "produktion_tid": "2026-12-02T04:15Z",
    "verk": [
     {
      "namn": "Vuosaari",
@@ -2381,7 +2387,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 183
+     "produktion_mw": 177
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2469,7 +2475,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 48
+     "produktion_mw": 46
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2528,7 +2534,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 29
     },
     {
      "namn": "Haapaniemi",
@@ -2587,7 +2593,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 79
+     "produktion_mw": 84
     },
     {
      "namn": "Olkiluoto kt",
@@ -2602,7 +2608,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 21
+     "produktion_mw": 22
     },
     {
      "namn": "Paskoonharju",
@@ -2665,7 +2671,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-06T23:45Z",
+   "produktion_tid": "2026-12-07T03:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2683,7 +2689,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 160
+     "produktion_mw": 186
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2691,7 +2697,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 117
+     "produktion_mw": 129
     },
     {
      "namn": "IRU Elektrijaam",
@@ -2764,7 +2770,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-06T01:15Z",
+   "produktion_tid": "2026-12-06T03:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3866,7 +3872,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-07T00:15Z",
+   "produktion_tid": "2026-12-07T02:45Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3877,7 +3883,7 @@
      "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3186
+     "produktion_mw": 3191
     },
     {
      "namn": "Opole",
@@ -3888,7 +3894,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1828
+     "produktion_mw": 1768
     },
     {
      "namn": "Kozienice 2",
@@ -3899,7 +3905,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 1187
+     "produktion_mw": 1342
     },
     {
      "namn": "Turów",
@@ -3910,7 +3916,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 598
+     "produktion_mw": 597
     },
     {
      "namn": "Kozienice 1",
@@ -3921,7 +3927,7 @@
      "slut": "2026-12-07T19:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1179
+     "produktion_mw": 1315
     },
     {
      "namn": "Połaniec",
@@ -3932,7 +3938,7 @@
      "slut": "2026-12-09T18:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 684
+     "produktion_mw": 698
     },
     {
      "namn": "Jaworzno 3",
@@ -3943,7 +3949,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 419
+     "produktion_mw": 480
     },
     {
      "namn": "Rybnik",
@@ -3954,7 +3960,7 @@
      "slut": "2026-12-07T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 199
+     "produktion_mw": 277
     },
     {
      "namn": "Ostrołęka B",
@@ -3965,7 +3971,7 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 286
+     "produktion_mw": 428
     },
     {
      "namn": "Porąbka Żar",
@@ -4046,7 +4052,7 @@
      "slut": "2026-12-07T09:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 467
+     "produktion_mw": 434
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4068,7 +4074,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 287
+     "produktion_mw": 263
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4111,7 +4117,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 422
+     "produktion_mw": 384
     },
     {
      "namn": "Kraków Łęg",
@@ -4119,7 +4125,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 134
+     "produktion_mw": 133
     },
     {
      "namn": "PKN Orlen",
@@ -4192,7 +4198,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 150
+     "produktion_mw": 145
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4221,7 +4227,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 187
+     "produktion_mw": 188
     },
     {
      "namn": "Mondi Świecie",
@@ -4287,7 +4293,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 779
+     "produktion_mw": 527
     },
     {
      "namn": "Blachownia",
