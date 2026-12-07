@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T11:59Z",
+ "uppdaterad": "2026-12-07T12:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3981,16 +3981,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4027,16 +4017,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-09T18:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-07T12:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
     },
@@ -4092,6 +4072,13 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4510,6 +4497,13 @@
      "status": "drift"
     },
     {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "drift"
+    },
+    {
      "namn": "Stalowa Wola Pasywna blok 7",
      "kraftslag": "kol",
      "mw": 0,
@@ -4587,7 +4581,7 @@
      "namn": "Hollandse Kust Zuid",
      "kraftslag": "vind_hav",
      "mw": 1420,
-     "tillganglig_mw": 1393.0,
+     "tillganglig_mw": 1403.0,
      "status": "begransad",
      "slut": "2026-12-07T15:30Z",
      "typ": "planerat",
