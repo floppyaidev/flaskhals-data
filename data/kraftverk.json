@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-07T08:59Z",
+ "uppdaterad": "2026-12-07T09:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 193
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 307,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-07T19:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance",
+     "alv": "Luleälven",
+     "produktion_mw": 124
     },
     {
      "namn": "Harsprånget",
@@ -82,15 +94,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 85
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 307,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 124
     },
     {
      "namn": "Porsi",
@@ -3942,7 +3945,7 @@
      "mw": 835,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-07T23:00Z",
+     "slut": "2026-12-09T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 247
@@ -4030,17 +4033,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
-     "status": "begransad",
-     "slut": "2026-12-07T09:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 488
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4075,6 +4067,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 488
     },
     {
      "namn": "EC Siekierki",
@@ -4592,16 +4592,6 @@
      "orsak": null
     },
     {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 300.0,
-     "status": "begransad",
-     "slut": "2026-12-07T12:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4664,6 +4654,13 @@
      "kraftslag": "biobransle",
      "mw": 631,
      "tillganglig_mw": 631,
+     "status": "drift"
+    },
+    {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
