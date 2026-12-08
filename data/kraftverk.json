@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T09:29Z",
+ "uppdaterad": "2026-12-08T09:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2305,17 +2305,6 @@
      "produktion_mw": 743
     },
     {
-     "namn": "Metsä Fibre Kemi",
-     "kraftslag": "biobransle",
-     "mw": 250,
-     "tillganglig_mw": 90.0,
-     "status": "begransad",
-     "slut": "2026-12-08T23:00Z",
-     "typ": "oplanerat",
-     "orsak": "Technical problems",
-     "produktion_mw": 171
-    },
-    {
      "namn": "Olkiluoto 1",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2399,6 +2388,14 @@
      "tillganglig_mw": 260,
      "status": "drift",
      "produktion_mw": 168
+    },
+    {
+     "namn": "Metsä Fibre Kemi",
+     "kraftslag": "biobransle",
+     "mw": 250,
+     "tillganglig_mw": 250,
+     "status": "drift",
+     "produktion_mw": 171
     },
     {
      "namn": "Tahkoluoto",
