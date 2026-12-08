@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T08:59Z",
+ "uppdaterad": "2026-12-08T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1650,16 +1650,6 @@
    "produktion_tid": "2026-12-03T07:00Z",
    "verk": [
     {
-     "namn": "Svartisen",
-     "kraftslag": "vattenkraft",
-     "mw": 628,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T09:00Z",
-     "typ": "planerat",
-     "orsak": "Dead station test"
-    },
-    {
      "namn": "Rana",
      "kraftslag": "vattenkraft",
      "mw": 527,
@@ -1680,6 +1670,13 @@
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
      "produktion_mw": 134
+    },
+    {
+     "namn": "Svartisen",
+     "kraftslag": "vattenkraft",
+     "mw": 628,
+     "tillganglig_mw": 628,
+     "status": "drift"
     },
     {
      "namn": "Øyfjellet Vindkraftverk",
