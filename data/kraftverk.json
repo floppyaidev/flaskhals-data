@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T19:29Z",
+ "uppdaterad": "2026-12-08T19:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2858,6 +2858,16 @@
      "orsak": null
     },
     {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T11:30Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3003,7 +3013,7 @@
      "mw": 2470,
      "tillganglig_mw": 305.0,
      "status": "begransad",
-     "slut": "2026-12-08T23:00Z",
+     "slut": "2026-12-09T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3076,13 +3086,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 2011,
-     "status": "drift"
     },
     {
      "namn": "KW Lippendorf",
