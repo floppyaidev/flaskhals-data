@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T22:48Z",
+ "uppdaterad": "2026-12-08T22:58Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -638,17 +638,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Forsmark block 2",
-     "kraftslag": "karnkraft",
-     "mw": 1121,
-     "tillganglig_mw": 430.0,
-     "status": "begransad",
-     "slut": "2026-12-08T22:55Z",
-     "typ": "oplanerat",
-     "orsak": "Turbine valve failure.",
-     "produktion_mw": 0
-    },
-    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -662,6 +651,14 @@
      "tillganglig_mw": 1172,
      "status": "drift",
      "produktion_mw": 1220
+    },
+    {
+     "namn": "Forsmark block 2",
+     "kraftslag": "karnkraft",
+     "mw": 1121,
+     "tillganglig_mw": 1121,
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Forsmark block 1",
