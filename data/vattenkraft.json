@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T06:59Z",
+ "uppdaterad": "2026-12-08T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -133,7 +133,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-03T04:00Z",
+   "produktion_tid": "2026-12-03T07:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -149,13 +149,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 268,
+     "produktion_mw": 237,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-03T04:00Z",
+   "produktion_tid": "2026-12-03T07:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -199,7 +199,7 @@
        "orsak": "Oil leak on 300T1 that needs to be repaired."
       }
      ],
-     "produktion_mw": 3004,
+     "produktion_mw": 3572,
      "med_produktion": 15
     }
    ]
@@ -219,7 +219,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-03T04:00Z",
+   "produktion_tid": "2026-12-03T07:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -249,13 +249,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 520,
+     "produktion_mw": 716,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-03T04:00Z",
+   "produktion_tid": "2026-12-03T07:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -292,7 +292,7 @@
        "orsak": "Annual controls for G4, G5 and G6"
       }
      ],
-     "produktion_mw": 1832,
+     "produktion_mw": 1828,
      "med_produktion": 10
     }
    ]
@@ -363,7 +363,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 5128.0,
+     "tillganglig_mw": 4648.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -398,6 +398,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 870,
        "slut": "2026-12-13T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Waldeck II",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 480,
+       "slut": "2026-12-08T11:00Z",
        "orsak": null
       },
       {
