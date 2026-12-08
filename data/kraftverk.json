@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T21:50Z",
+ "uppdaterad": "2026-12-08T22:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -638,18 +638,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Trängslet",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T22:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure, reason unknown.",
-     "alv": "Dalälven",
-     "produktion_mw": 157
-    },
-    {
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
@@ -689,6 +677,15 @@
      "mw": 384,
      "tillganglig_mw": 384,
      "status": "drift"
+    },
+    {
+     "namn": "Trängslet",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 330,
+     "status": "drift",
+     "alv": "Dalälven",
+     "produktion_mw": 157
     },
     {
      "namn": "Stenungsund B3",
@@ -1118,17 +1115,6 @@
      "produktion_mw": 268
     },
     {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T22:00Z",
-     "typ": "planerat",
-     "orsak": "Stans pga DIRIS inspeksjon.",
-     "produktion_mw": 210
-    },
-    {
      "namn": "Blåfal.V",
      "kraftslag": "vattenkraft",
      "mw": 235,
@@ -1192,6 +1178,14 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 270
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 210
     },
     {
      "namn": "Tysso 2",

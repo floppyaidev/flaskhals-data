@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T21:50Z",
+ "uppdaterad": "2026-12-08T22:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -107,16 +107,8 @@
      "alv": "Dalälven",
      "verk": 2,
      "nominell_mw": 450,
-     "tillganglig_mw": 120,
-     "avbrott": [
-      {
-       "namn": "Trängslet",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 330,
-       "slut": "2026-12-08T22:00Z",
-       "orsak": "Failure, reason unknown."
-      }
-     ],
+     "tillganglig_mw": 450,
+     "avbrott": [],
      "produktion_mw": 157,
      "med_produktion": 1
     },
@@ -169,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 5924,
+     "tillganglig_mw": 6199,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -191,13 +183,6 @@
        "nominell_mw": 415,
        "slut": "2026-12-21T11:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Sønnå",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 275,
-       "slut": "2026-12-08T22:00Z",
-       "orsak": "Stans pga DIRIS inspeksjon."
       },
       {
        "namn": "Blåfal.V",
