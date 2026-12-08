@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T17:29Z",
+ "uppdaterad": "2026-12-08T17:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -254,7 +254,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5538.0,
+     "tillganglig_mw": 4908.0,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -262,6 +262,13 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Sy Sima",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 630,
+       "slut": "2026-12-09T14:00Z",
+       "orsak": "Failed start"
       },
       {
        "namn": "Fortun",
@@ -393,7 +400,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-08T10:30Z",
+   "produktion_tid": "2026-12-08T16:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -409,8 +416,8 @@
        "orsak": "Long-term planned overhaul"
       }
      ],
-     "produktion_mw": 0,
-     "med_produktion": 0
+     "produktion_mw": 121,
+     "med_produktion": 1
     }
    ]
   }
