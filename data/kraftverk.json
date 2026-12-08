@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T11:59Z",
+ "uppdaterad": "2026-12-08T12:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1115,17 +1115,6 @@
      "produktion_mw": 114
     },
     {
-     "namn": "Vinje",
-     "kraftslag": "vattenkraft",
-     "mw": 309,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T12:00Z",
-     "typ": "planerat",
-     "orsak": "Hatch inspection.",
-     "produktion_mw": 181
-    },
-    {
      "namn": "Sønnå",
      "kraftslag": "vattenkraft",
      "mw": 275,
@@ -1192,6 +1181,14 @@
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
+    },
+    {
+     "namn": "Vinje",
+     "kraftslag": "vattenkraft",
+     "mw": 309,
+     "tillganglig_mw": 309,
+     "status": "drift",
+     "produktion_mw": 181
     },
     {
      "namn": "Tysso 2",
