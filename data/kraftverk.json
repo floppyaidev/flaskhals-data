@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-08T08:30Z",
+ "uppdaterad": "2026-12-08T08:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-03T05:00Z",
+   "produktion_tid": "2026-12-03T08:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 123
+     "produktion_mw": 196
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 164
+     "produktion_mw": 243
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 181
+     "produktion_mw": 209
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 147
+     "produktion_mw": 149
     },
     {
      "namn": "Djupdal",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 86
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 89
+     "produktion_mw": 123
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-03T05:00Z",
+   "produktion_tid": "2026-12-03T08:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -615,7 +615,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-03T05:00Z",
+   "produktion_tid": "2026-12-03T08:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -661,7 +661,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1220
+     "produktion_mw": 1219
     },
     {
      "namn": "Forsmark block 1",
@@ -685,7 +685,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 113
+     "produktion_mw": 289
     },
     {
      "namn": "Stenungsund B3",
@@ -834,7 +834,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-03T05:00Z",
+   "produktion_tid": "2026-12-03T08:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -4589,6 +4589,16 @@
      "orsak": null
     },
     {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 627.0,
+     "status": "begransad",
+     "slut": "2026-12-08T15:30Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4629,13 +4639,6 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
-     "status": "drift"
-    },
-    {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
