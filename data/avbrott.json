@@ -1,25 +1,25 @@
 {
- "uppdaterad": "2026-12-08T14:47Z",
+ "uppdaterad": "2026-12-08T15:48Z",
  "enhet": "MW",
  "zon_tid": {
   "SE1": "2026-12-08T13:30Z",
   "SE2": "2026-12-08T13:30Z",
   "SE3": "2026-12-08T13:30Z",
   "SE4": "2026-12-08T12:30Z",
-  "NO1": "2026-12-08T11:30Z",
-  "NO2": "2026-12-08T12:30Z",
-  "NO3": "2026-12-08T12:30Z",
-  "NO4": "2026-12-08T12:30Z",
-  "NO5": "2026-12-08T12:30Z",
-  "DK1": "2026-12-08T12:30Z",
-  "DK2": "2026-12-08T12:30Z",
+  "NO1": "2026-12-08T15:30Z",
+  "NO2": "2026-12-08T15:30Z",
+  "NO3": "2026-12-08T15:30Z",
+  "NO4": "2026-12-08T15:30Z",
+  "NO5": "2026-12-08T15:30Z",
+  "DK1": "2026-12-08T15:30Z",
+  "DK2": "2026-12-08T15:30Z",
   "FI": "2026-12-08T13:30Z",
   "EE": "2026-12-08T13:30Z",
   "LV": "2026-12-08T13:30Z",
-  "LT": "2026-12-08T11:30Z",
+  "LT": "2026-12-08T15:30Z",
   "DE": "2026-12-08T13:30Z",
-  "PL": "2026-12-08T10:30Z",
-  "NL": "2026-12-08T11:30Z"
+  "PL": "2026-12-08T15:30Z",
+  "NL": "2026-12-08T15:30Z"
  },
  "zoner": {
   "PL": [
@@ -41,6 +41,16 @@
     "nominell_mw": 534.0,
     "tillganglig_mw": 0.0,
     "orsak": "Long-term planned overhaul",
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Jaworzno 2 JWCD",
+    "typ": "planerat",
+    "start": "2026-12-09T00:00Z",
+    "slut": "2026-12-09T01:45Z",
+    "nominell_mw": 834.0,
+    "tillganglig_mw": 377.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "kol"
    },
    {
@@ -146,7 +156,7 @@
    {
     "namn": "Połaniec",
     "typ": "planerat",
-    "start": "2026-12-08T10:00Z",
+    "start": "2026-12-08T10:22Z",
     "slut": "2026-12-11T23:00Z",
     "nominell_mw": 224.0,
     "tillganglig_mw": 0.0,
@@ -195,12 +205,12 @@
    },
    {
     "namn": "Jaworzno 3",
-    "typ": "planerat",
-    "start": "2026-12-08T15:00Z",
+    "typ": "oplanerat",
+    "start": "2026-12-08T12:14Z",
     "slut": "2026-12-09T23:00Z",
     "nominell_mw": 211.1,
     "tillganglig_mw": 0.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "orsak": "Unplanned outage",
     "kraftslag": "kol"
    },
    {
@@ -219,16 +229,6 @@
     "start": "2026-12-07T23:00Z",
     "slut": "2026-12-09T23:00Z",
     "nominell_mw": 208.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Jaworzno 3",
-    "typ": "planerat",
-    "start": "2026-12-08T16:30Z",
-    "slut": "2026-12-09T23:00Z",
-    "nominell_mw": 205.9,
     "tillganglig_mw": 0.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "kol"
@@ -314,6 +314,16 @@
     "kraftslag": "pumpkraft"
    },
    {
+    "namn": "Porąbka Żar",
+    "typ": "planerat",
+    "start": "2026-12-09T14:15Z",
+    "slut": "2026-12-09T16:30Z",
+    "nominell_mw": 136.8,
+    "tillganglig_mw": 0.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "pumpkraft"
+   },
+   {
     "namn": "Turów",
     "typ": "planerat",
     "start": "2026-12-08T22:00Z",
@@ -346,18 +356,18 @@
    {
     "namn": "Płock",
     "typ": "planerat",
-    "start": "2026-12-08T10:00Z",
-    "slut": "2026-12-08T13:00Z",
+    "start": "2026-12-08T13:00Z",
+    "slut": "2026-12-08T16:00Z",
     "nominell_mw": 620.0,
-    "tillganglig_mw": 490.0,
+    "tillganglig_mw": 495.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "gas"
    },
    {
     "namn": "Płock",
     "typ": "planerat",
-    "start": "2026-12-08T13:00Z",
-    "slut": "2026-12-08T16:00Z",
+    "start": "2026-12-09T11:00Z",
+    "slut": "2026-12-09T15:00Z",
     "nominell_mw": 620.0,
     "tillganglig_mw": 495.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
@@ -396,32 +406,22 @@
    {
     "namn": "Płock",
     "typ": "planerat",
-    "start": "2026-12-08T20:00Z",
-    "slut": "2026-12-08T23:00Z",
+    "start": "2026-12-09T15:00Z",
+    "slut": "2026-12-09T22:00Z",
     "nominell_mw": 620.0,
-    "tillganglig_mw": 505.0,
+    "tillganglig_mw": 500.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "gas"
    },
    {
     "namn": "Płock",
     "typ": "planerat",
-    "start": "2026-12-08T23:00Z",
-    "slut": "2026-12-09T08:00Z",
+    "start": "2026-12-08T20:00Z",
+    "slut": "2026-12-08T23:00Z",
     "nominell_mw": 620.0,
     "tillganglig_mw": 505.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "gas"
-   },
-   {
-    "namn": "Turów",
-    "typ": "planerat",
-    "start": "2026-12-08T21:45Z",
-    "slut": "2026-12-08T22:00Z",
-    "nominell_mw": 236.0,
-    "tillganglig_mw": 123.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
    }
   ],
   "NO1": [
@@ -538,16 +538,6 @@
     "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "gas"
-   },
-   {
-    "namn": "Borssele Windfarm III and IV",
-    "typ": "oplanerat",
-    "start": "2026-12-08T08:00Z",
-    "slut": "2026-12-08T15:30Z",
-    "nominell_mw": 731.5,
-    "tillganglig_mw": 627.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
    }
   ],
   "SE4": [
@@ -658,26 +648,6 @@
    }
   ],
   "NO5": [
-   {
-    "namn": "Lang Sima",
-    "typ": "planerat",
-    "start": "2026-12-08T06:00Z",
-    "slut": "2026-12-08T14:00Z",
-    "nominell_mw": 500.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Dark station drill",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Sy Sima",
-    "typ": "planerat",
-    "start": "2026-12-08T06:00Z",
-    "slut": "2026-12-08T14:00Z",
-    "nominell_mw": 315.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Dark station drill",
-    "kraftslag": "vattenkraft"
-   },
    {
     "namn": "Aurland1",
     "typ": "planerat",

@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T15:29Z",
+ "uppdaterad": "2026-12-08T15:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2858,16 +2858,6 @@
      "orsak": null
     },
     {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T15:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3076,6 +3066,13 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 2011,
+     "status": "drift"
     },
     {
      "namn": "KW Lippendorf",
@@ -4564,16 +4561,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 627.0,
-     "status": "begransad",
-     "slut": "2026-12-08T15:30Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4621,6 +4608,13 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
+     "status": "drift"
+    },
+    {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
