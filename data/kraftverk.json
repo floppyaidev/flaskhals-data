@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T05:59Z",
+ "uppdaterad": "2026-12-08T06:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1126,6 +1126,16 @@
      "produktion_mw": 160
     },
     {
+     "namn": "Blåfal.V",
+     "kraftslag": "vattenkraft",
+     "mw": 235,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T18:00Z",
+     "typ": "planerat",
+     "orsak": "Oil leak on 300T1 that needs to be repaired."
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1179,13 +1189,6 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 99
-    },
-    {
-     "namn": "Blåfal.V",
-     "kraftslag": "vattenkraft",
-     "mw": 235,
-     "tillganglig_mw": 235,
-     "status": "drift"
     },
     {
      "namn": "Tysso 2",
@@ -1647,6 +1650,16 @@
    "produktion_tid": "2026-12-03T04:00Z",
    "verk": [
     {
+     "namn": "Svartisen",
+     "kraftslag": "vattenkraft",
+     "mw": 628,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T09:00Z",
+     "typ": "planerat",
+     "orsak": "Dead station test"
+    },
+    {
      "namn": "Rana",
      "kraftslag": "vattenkraft",
      "mw": 527,
@@ -1667,13 +1680,6 @@
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
      "produktion_mw": 92
-    },
-    {
-     "namn": "Svartisen",
-     "kraftslag": "vattenkraft",
-     "mw": 628,
-     "tillganglig_mw": 628,
-     "status": "drift"
     },
     {
      "namn": "Øyfjellet Vindkraftverk",
@@ -1842,6 +1848,26 @@
      "produktion_mw": 218
     },
     {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T14:00Z",
+     "typ": "planerat",
+     "orsak": "Dark station drill"
+    },
+    {
+     "namn": "Lang Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 500,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T14:00Z",
+     "typ": "planerat",
+     "orsak": "Dark station drill"
+    },
+    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1850,20 +1876,6 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
-    },
-    {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 630,
-     "status": "drift"
-    },
-    {
-     "namn": "Lang Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 500,
-     "tillganglig_mw": 500,
-     "status": "drift"
     },
     {
      "namn": "Tyin",

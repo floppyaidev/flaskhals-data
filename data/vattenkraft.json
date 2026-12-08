@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T05:59Z",
+ "uppdaterad": "2026-12-08T06:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6159,
+     "tillganglig_mw": 5924,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -190,6 +190,13 @@
        "nominell_mw": 275,
        "slut": "2026-12-08T22:00Z",
        "orsak": "Stans pga DIRIS inspeksjon."
+      },
+      {
+       "namn": "Blåfal.V",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 235,
+       "slut": "2026-12-09T18:00Z",
+       "orsak": "Oil leak on 300T1 that needs to be repaired."
       }
      ],
      "produktion_mw": 3004,
@@ -218,8 +225,15 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2885,
+     "tillganglig_mw": 2257,
      "avbrott": [
+      {
+       "namn": "Svartisen",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 628,
+       "slut": "2026-12-08T09:00Z",
+       "orsak": "Dead station test"
+      },
       {
        "namn": "Rana",
        "tillganglig_mw": 0.0,
@@ -247,7 +261,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5538.0,
+     "tillganglig_mw": 4408.0,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -255,6 +269,20 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Sy Sima",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 630,
+       "slut": "2026-12-08T14:00Z",
+       "orsak": "Dark station drill"
+      },
+      {
+       "namn": "Lang Sima",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 500,
+       "slut": "2026-12-08T14:00Z",
+       "orsak": "Dark station drill"
       },
       {
        "namn": "Fortun",
