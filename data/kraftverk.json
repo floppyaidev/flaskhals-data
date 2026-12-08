@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-08T17:59Z",
+ "uppdaterad": "2026-12-08T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-03T11:00Z",
+   "produktion_tid": "2026-12-03T18:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 199
+     "produktion_mw": 196
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 241
+     "produktion_mw": 105
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 251
+     "produktion_mw": 230
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 148
+     "produktion_mw": 147
     },
     {
      "namn": "Djupdal",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 75
+     "produktion_mw": 114
     },
     {
      "namn": "Vietas",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 115
+     "produktion_mw": 145
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-03T11:00Z",
+   "produktion_tid": "2026-12-03T18:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 287
+     "produktion_mw": 261
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -615,7 +615,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-03T11:00Z",
+   "produktion_tid": "2026-12-03T18:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -669,7 +669,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1105
+     "produktion_mw": 1107
     },
     {
      "namn": "Värtaverket",
@@ -685,7 +685,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 196
+     "produktion_mw": 259
     },
     {
      "namn": "Stenungsund B3",
@@ -834,7 +834,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-03T11:00Z",
+   "produktion_tid": "2026-12-03T18:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
