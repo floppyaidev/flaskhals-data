@@ -1,221 +1,27 @@
 {
- "uppdaterad": "2026-12-08T06:48Z",
+ "uppdaterad": "2026-12-08T07:48Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-12-08T06:30Z",
-  "SE2": "2026-12-08T06:30Z",
-  "SE3": "2026-12-08T06:30Z",
+  "SE1": "2026-12-08T07:30Z",
+  "SE2": "2026-12-08T07:30Z",
+  "SE3": "2026-12-08T07:30Z",
   "SE4": "2026-12-08T06:30Z",
   "NO1": "2026-12-08T06:30Z",
-  "NO2": "2026-12-08T05:30Z",
-  "NO3": "2026-12-08T05:30Z",
-  "NO4": "2026-12-08T05:30Z",
-  "NO5": "2026-12-08T05:30Z",
-  "DK1": "2026-12-08T05:30Z",
-  "DK2": "2026-12-08T05:30Z",
-  "FI": "2026-12-08T05:30Z",
-  "EE": "2026-12-08T05:30Z",
-  "LV": "2026-12-08T05:30Z",
+  "NO2": "2026-12-08T07:30Z",
+  "NO3": "2026-12-08T07:30Z",
+  "NO4": "2026-12-08T07:30Z",
+  "NO5": "2026-12-08T07:30Z",
+  "DK1": "2026-12-08T07:30Z",
+  "DK2": "2026-12-08T07:30Z",
+  "FI": "2026-12-08T07:30Z",
+  "EE": "2026-12-08T07:30Z",
+  "LV": "2026-12-08T07:30Z",
   "LT": "2026-12-08T06:30Z",
-  "DE": "2026-12-08T05:30Z",
-  "PL": "2026-12-08T05:30Z",
+  "DE": "2026-12-08T07:30Z",
+  "PL": "2026-12-08T07:30Z",
   "NL": "2026-12-08T06:30Z"
  },
  "zoner": {
-  "LT": [
-   {
-    "namn": "Lietuvos elektrine",
-    "typ": "planerat",
-    "start": "2026-10-22T22:00Z",
-    "slut": "2026-12-17T22:59Z",
-    "nominell_mw": 445.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Technical maintenance.",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Lietuvos elektrine",
-    "typ": "planerat",
-    "start": "2025-08-11T05:00Z",
-    "slut": "2027-02-07T22:59Z",
-    "nominell_mw": 300.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance.",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "KruonioHAE",
-    "typ": "planerat",
-    "start": "2026-05-26T05:00Z",
-    "slut": "2027-04-02T21:59Z",
-    "nominell_mw": 225.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance",
-    "kraftslag": "pumpkraft"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-11-20T07:30Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "Eemshaven",
-    "typ": "planerat",
-    "start": "2026-12-08T21:00Z",
-    "slut": "2026-12-09T05:00Z",
-    "nominell_mw": 790.0,
-    "tillganglig_mw": 300.0,
-    "orsak": null,
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Hemweg",
-    "typ": "planerat",
-    "start": "2026-08-28T08:00Z",
-    "slut": "2026-12-18T23:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-10-08T05:00Z",
-    "slut": "2026-12-13T23:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-12-05T00:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2028-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust Zuid",
-    "typ": "planerat",
-    "start": "2026-12-08T07:00Z",
-    "slut": "2026-12-08T15:30Z",
-    "nominell_mw": 1420.0,
-    "tillganglig_mw": 1403.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
-   }
-  ],
-  "SE1": [
-   {
-    "namn": "Messaure",
-    "typ": "planerat",
-    "start": "2026-11-23T08:00Z",
-    "slut": "2026-12-18T13:00Z",
-    "nominell_mw": 150.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Maintenance",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "SE2": [
-   {
-    "namn": "Stornorrfors",
-    "typ": "planerat",
-    "start": "2026-12-07T06:00Z",
-    "slut": "2026-12-17T14:30Z",
-    "nominell_mw": 602.0,
-    "tillganglig_mw": 500.0,
-    "orsak": "Grid maintenance",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "SE3": [
-   {
-    "namn": "Ringhals 4",
-    "typ": "oplanerat",
-    "start": "2026-12-01T05:00Z",
-    "slut": "2026-12-14T22:59Z",
-    "nominell_mw": 1134.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Power reduction due to seal leakage.",
-    "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Ringhals 3",
-    "typ": "planerat",
-    "start": "2026-05-04T03:00Z",
-    "slut": "2026-12-28T22:59Z",
-    "nominell_mw": 1081.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Delayed startup after yearly maintenance.",
-    "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Forsmark block 2",
-    "typ": "oplanerat",
-    "start": "2026-12-05T19:35Z",
-    "slut": "2026-12-09T02:00Z",
-    "nominell_mw": 1121.0,
-    "tillganglig_mw": 500.0,
-    "orsak": "Turbine valve failure.",
-    "kraftslag": "karnkraft"
-   }
-  ],
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
-   }
-  ],
-  "NO1": [
-   {
-    "namn": "Vamma",
-    "typ": "oplanerat",
-    "start": "2026-08-10T05:00Z",
-    "slut": "2027-03-20T14:00Z",
-    "nominell_mw": 105.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-    "kraftslag": "stromkraft"
-   }
-  ],
   "NO2": [
    {
     "namn": "Kvilldal",
@@ -544,20 +350,10 @@
     "kraftslag": "kol"
    },
    {
-    "namn": "GuD Dormagen",
-    "typ": "planerat",
-    "start": "2026-11-24T21:00Z",
-    "slut": "2026-12-08T07:30Z",
-    "nominell_mw": 562.0,
-    "tillganglig_mw": 90.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
     "namn": "Schkopau",
     "typ": "planerat",
     "start": "2026-12-04T16:30Z",
-    "slut": "2026-12-09T23:00Z",
+    "slut": "2026-12-10T23:00Z",
     "nominell_mw": 450.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -582,6 +378,16 @@
     "tillganglig_mw": 116.0,
     "orsak": null,
     "kraftslag": "gas"
+   },
+   {
+    "namn": "KW Boxberg",
+    "typ": "planerat",
+    "start": "2026-12-07T23:00Z",
+    "slut": "2026-12-08T17:00Z",
+    "nominell_mw": 630.0,
+    "tillganglig_mw": 305.0,
+    "orsak": null,
+    "kraftslag": "brunkol"
    },
    {
     "namn": "HKW Mitte",
@@ -632,16 +438,6 @@
     "tillganglig_mw": 0.0,
     "orsak": "Other",
     "kraftslag": "kol"
-   },
-   {
-    "namn": "GuD Dormagen",
-    "typ": "oplanerat",
-    "start": "2026-11-27T21:40Z",
-    "slut": "2026-12-08T06:30Z",
-    "nominell_mw": 562.0,
-    "tillganglig_mw": 284.0,
-    "orsak": null,
-    "kraftslag": "gas"
    },
    {
     "namn": "PSW Goldisthal",
@@ -724,16 +520,6 @@
     "kraftslag": "kol"
    },
    {
-    "namn": "KW Boxberg",
-    "typ": "planerat",
-    "start": "2026-12-07T23:00Z",
-    "slut": "2026-12-08T09:00Z",
-    "nominell_mw": 630.0,
-    "tillganglig_mw": 453.0,
-    "orsak": null,
-    "kraftslag": "brunkol"
-   },
-   {
     "namn": "PSW Markersbach",
     "typ": "planerat",
     "start": "2026-02-28T23:00Z",
@@ -764,6 +550,16 @@
     "kraftslag": "pumpkraft"
    },
    {
+    "namn": "PSW Markersbach",
+    "typ": "planerat",
+    "start": "2026-12-09T07:00Z",
+    "slut": "2026-12-09T15:00Z",
+    "nominell_mw": 160.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "pumpkraft"
+   },
+   {
     "namn": "HKW Reuter West",
     "typ": "planerat",
     "start": "2026-12-07T23:00Z",
@@ -772,6 +568,16 @@
     "tillganglig_mw": 145.0,
     "orsak": "Other",
     "kraftslag": "kol"
+   },
+   {
+    "namn": "KW Lippendorf",
+    "typ": "planerat",
+    "start": "2026-12-08T08:00Z",
+    "slut": "2026-12-08T15:00Z",
+    "nominell_mw": 891.0,
+    "tillganglig_mw": 781.0,
+    "orsak": null,
+    "kraftslag": "brunkol"
    },
    {
     "namn": "Sued GuD1",
@@ -856,10 +662,10 @@
    {
     "namn": "Global Tech I",
     "typ": "planerat",
-    "start": "2026-12-08T00:00Z",
+    "start": "2026-12-08T07:15Z",
     "slut": "2026-12-09T00:00Z",
     "nominell_mw": 400.0,
-    "tillganglig_mw": 337.5,
+    "tillganglig_mw": 332.5,
     "orsak": null,
     "kraftslag": "vind_hav"
    },
@@ -869,7 +675,7 @@
     "start": "2026-12-09T00:00Z",
     "slut": "2026-12-10T00:00Z",
     "nominell_mw": 400.0,
-    "tillganglig_mw": 337.5,
+    "tillganglig_mw": 332.5,
     "orsak": null,
     "kraftslag": "vind_hav"
    },
@@ -976,6 +782,16 @@
     "kraftslag": "kol"
    },
    {
+    "namn": "Jaworzno 2 JWCD",
+    "typ": "planerat",
+    "start": "2026-12-08T06:45Z",
+    "slut": "2026-12-08T07:45Z",
+    "nominell_mw": 834.0,
+    "tillganglig_mw": 574.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "kol"
+   },
+   {
     "namn": "Turów",
     "typ": "planerat",
     "start": "2026-11-28T23:12Z",
@@ -1076,6 +892,16 @@
     "kraftslag": "kol"
    },
    {
+    "namn": "Jaworzno 3",
+    "typ": "planerat",
+    "start": "2026-12-08T16:30Z",
+    "slut": "2026-12-09T23:00Z",
+    "nominell_mw": 205.9,
+    "tillganglig_mw": 0.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "kol"
+   },
+   {
     "namn": "Opole",
     "typ": "planerat",
     "start": "2026-12-08T22:00Z",
@@ -1094,16 +920,6 @@
     "tillganglig_mw": 168.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "kol"
-   },
-   {
-    "namn": "Turów",
-    "typ": "planerat",
-    "start": "2026-12-08T06:15Z",
-    "slut": "2026-12-08T06:30Z",
-    "nominell_mw": 444.0,
-    "tillganglig_mw": 267.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
    },
    {
     "namn": "Turów",
@@ -1162,16 +978,6 @@
     "slut": "2026-12-08T23:00Z",
     "nominell_mw": 236.0,
     "tillganglig_mw": 103.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
-   },
-   {
-    "namn": "Turów",
-    "typ": "planerat",
-    "start": "2026-12-07T23:00Z",
-    "slut": "2026-12-08T06:00Z",
-    "nominell_mw": 236.0,
-    "tillganglig_mw": 104.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "brunkol"
    },
@@ -1256,6 +1062,16 @@
     "kraftslag": "gas"
    },
    {
+    "namn": "Płock",
+    "typ": "planerat",
+    "start": "2026-12-08T23:00Z",
+    "slut": "2026-12-09T08:00Z",
+    "nominell_mw": 620.0,
+    "tillganglig_mw": 505.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "gas"
+   },
+   {
     "namn": "Turów",
     "typ": "planerat",
     "start": "2026-12-08T21:45Z",
@@ -1264,26 +1080,200 @@
     "tillganglig_mw": 123.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "brunkol"
+   }
+  ],
+  "SE1": [
+   {
+    "namn": "Messaure",
+    "typ": "planerat",
+    "start": "2026-11-23T08:00Z",
+    "slut": "2026-12-18T13:00Z",
+    "nominell_mw": 150.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Maintenance",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "SE2": [
+   {
+    "namn": "Stornorrfors",
+    "typ": "planerat",
+    "start": "2026-12-07T06:00Z",
+    "slut": "2026-12-17T14:30Z",
+    "nominell_mw": 602.0,
+    "tillganglig_mw": 500.0,
+    "orsak": "Grid maintenance",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "SE3": [
+   {
+    "namn": "Ringhals 4",
+    "typ": "oplanerat",
+    "start": "2026-12-01T05:00Z",
+    "slut": "2026-12-14T22:59Z",
+    "nominell_mw": 1134.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Power reduction due to seal leakage.",
+    "kraftslag": "karnkraft"
    },
    {
-    "namn": "Turów",
+    "namn": "Ringhals 3",
     "typ": "planerat",
-    "start": "2026-12-08T06:30Z",
-    "slut": "2026-12-08T06:45Z",
-    "nominell_mw": 444.0,
-    "tillganglig_mw": 337.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
+    "start": "2026-05-04T03:00Z",
+    "slut": "2026-12-28T22:59Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
    },
    {
-    "namn": "Turów",
+    "namn": "Forsmark block 2",
+    "typ": "oplanerat",
+    "start": "2026-12-05T19:35Z",
+    "slut": "2026-12-09T02:00Z",
+    "nominell_mw": 1121.0,
+    "tillganglig_mw": 500.0,
+    "orsak": "Turbine valve failure.",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
     "typ": "planerat",
-    "start": "2026-12-08T06:00Z",
-    "slut": "2026-12-08T06:15Z",
-    "nominell_mw": 236.0,
-    "tillganglig_mw": 132.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
+  "NO1": [
+   {
+    "namn": "Vamma",
+    "typ": "oplanerat",
+    "start": "2026-08-10T05:00Z",
+    "slut": "2027-03-20T14:00Z",
+    "nominell_mw": 105.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
+    "kraftslag": "stromkraft"
+   }
+  ],
+  "LT": [
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2026-10-22T22:00Z",
+    "slut": "2026-12-17T22:59Z",
+    "nominell_mw": 445.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Technical maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2025-08-11T05:00Z",
+    "slut": "2027-02-07T22:59Z",
+    "nominell_mw": 300.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "KruonioHAE",
+    "typ": "planerat",
+    "start": "2026-05-26T05:00Z",
+    "slut": "2027-04-02T21:59Z",
+    "nominell_mw": 225.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance",
+    "kraftslag": "pumpkraft"
+   }
+  ],
+  "NL": [
+   {
+    "namn": "Hollandse Kust West VI",
+    "typ": "planerat",
+    "start": "2026-11-20T07:30Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 760.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "Eemshaven",
+    "typ": "planerat",
+    "start": "2026-12-08T21:00Z",
+    "slut": "2026-12-09T05:00Z",
+    "nominell_mw": 790.0,
+    "tillganglig_mw": 300.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Hemweg",
+    "typ": "planerat",
+    "start": "2026-08-28T08:00Z",
+    "slut": "2026-12-18T23:00Z",
+    "nominell_mw": 440.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 6",
+    "typ": "planerat",
+    "start": "2026-10-08T05:00Z",
+    "slut": "2026-12-13T23:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-12-05T00:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2025-12-31T23:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2028-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Hollandse Kust Zuid",
+    "typ": "planerat",
+    "start": "2026-12-08T07:00Z",
+    "slut": "2026-12-08T15:30Z",
+    "nominell_mw": 1420.0,
+    "tillganglig_mw": 1403.0,
+    "orsak": null,
+    "kraftslag": "vind_hav"
    }
   ]
  }

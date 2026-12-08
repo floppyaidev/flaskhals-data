@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T07:29Z",
+ "uppdaterad": "2026-12-08T07:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2955,7 +2955,7 @@
      "mw": 900,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T23:00Z",
+     "slut": "2026-12-10T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3023,9 +3023,9 @@
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
-     "tillganglig_mw": 453.0,
+     "tillganglig_mw": 305.0,
      "status": "begransad",
-     "slut": "2026-12-08T09:00Z",
+     "slut": "2026-12-08T17:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3068,16 +3068,6 @@
      "slut": "2026-12-19T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "GuD Dormagen",
-     "kraftslag": "gas",
-     "mw": 562,
-     "tillganglig_mw": 90.0,
-     "status": "begransad",
-     "slut": "2026-12-08T07:30Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Schluchseewerk AG",
@@ -3244,6 +3234,13 @@
      "kraftslag": "kol",
      "mw": 595,
      "tillganglig_mw": 595,
+     "status": "drift"
+    },
+    {
+     "namn": "GuD Dormagen",
+     "kraftslag": "gas",
+     "mw": 562,
+     "tillganglig_mw": 562,
      "status": "drift"
     },
     {
