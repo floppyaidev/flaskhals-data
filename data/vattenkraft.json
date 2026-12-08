@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T13:48Z",
+ "uppdaterad": "2026-12-08T14:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -254,7 +254,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 4408.0,
+     "tillganglig_mw": 5538.0,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -262,20 +262,6 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
-      },
-      {
-       "namn": "Sy Sima",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 630,
-       "slut": "2026-12-08T14:00Z",
-       "orsak": "Dark station drill"
-      },
-      {
-       "namn": "Lang Sima",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 500,
-       "slut": "2026-12-08T14:00Z",
-       "orsak": "Dark station drill"
       },
       {
        "namn": "Fortun",
@@ -291,7 +277,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-03T10:45Z",
+   "produktion_tid": "2026-12-03T13:45Z",
    "alvar": [
     {
      "alv": "Kemijoki",
@@ -419,8 +405,8 @@
        "namn": "Porąbka Żar",
        "tillganglig_mw": 0.0,
        "nominell_mw": 582,
-       "slut": "2030-02-10T22:45Z",
-       "orsak": "Long-term planned overhaul"
+       "slut": "2026-12-08T16:15Z",
+       "orsak": "Non-usable capacity due to power plant equipment failure"
       }
      ],
      "produktion_mw": 0,

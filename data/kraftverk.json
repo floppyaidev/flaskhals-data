@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T13:48Z",
+ "uppdaterad": "2026-12-08T14:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1845,26 +1845,6 @@
      "produktion_mw": 262
     },
     {
-     "namn": "Sy Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 630,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T14:00Z",
-     "typ": "planerat",
-     "orsak": "Dark station drill"
-    },
-    {
-     "namn": "Lang Sima",
-     "kraftslag": "vattenkraft",
-     "mw": 500,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-08T14:00Z",
-     "typ": "planerat",
-     "orsak": "Dark station drill"
-    },
-    {
      "namn": "Fortun",
      "kraftslag": "vattenkraft",
      "mw": 270,
@@ -1873,6 +1853,20 @@
      "slut": "2026-12-11T14:00Z",
      "typ": "planerat",
      "orsak": "Annual controls for G4, G5 and G6"
+    },
+    {
+     "namn": "Sy Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 630,
+     "tillganglig_mw": 630,
+     "status": "drift"
+    },
+    {
+     "namn": "Lang Sima",
+     "kraftslag": "vattenkraft",
+     "mw": 500,
+     "tillganglig_mw": 500,
+     "status": "drift"
     },
     {
      "namn": "Tyin",
@@ -2055,7 +2049,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-07T10:30Z",
+   "produktion_tid": "2026-12-07T13:30Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2077,7 +2071,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 201
+     "produktion_mw": 194
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2092,7 +2086,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 310
+     "produktion_mw": 285
     },
     {
      "namn": "Fynsvaerket",
@@ -2122,7 +2116,7 @@
      "mw": 303,
      "tillganglig_mw": 303,
      "status": "drift",
-     "produktion_mw": 23
+     "produktion_mw": 6
     },
     {
      "namn": "Horns Rev B",
@@ -2130,7 +2124,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 132
+     "produktion_mw": 191
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2138,7 +2132,7 @@
      "mw": 200,
      "tillganglig_mw": 200,
      "status": "drift",
-     "produktion_mw": 22
+     "produktion_mw": 4
     },
     {
      "namn": "Vesterhav Nord",
@@ -2146,7 +2140,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 149
+     "produktion_mw": 179
     },
     {
      "namn": "Solar Park Holsted",
@@ -2154,7 +2148,7 @@
      "mw": 175,
      "tillganglig_mw": 175,
      "status": "drift",
-     "produktion_mw": 14
+     "produktion_mw": 4
     },
     {
      "namn": "Vesterhav Syd",
@@ -2162,7 +2156,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 126
+     "produktion_mw": 166
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2170,7 +2164,7 @@
      "mw": 165,
      "tillganglig_mw": 165,
      "status": "drift",
-     "produktion_mw": 7
+     "produktion_mw": 4
     },
     {
      "namn": "Horns Rev A",
@@ -2178,7 +2172,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 74
+     "produktion_mw": 109
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2191,7 +2185,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-07T10:30Z",
+   "produktion_tid": "2026-12-07T13:30Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2210,7 +2204,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 590
+     "produktion_mw": 574
     },
     {
      "namn": "Asnaesvaerket",
@@ -2240,7 +2234,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 52
+     "produktion_mw": 31
     },
     {
      "namn": "Roedsand 1",
@@ -2248,7 +2242,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 24
+     "produktion_mw": 19
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2264,12 +2258,12 @@
      "mw": 90,
      "tillganglig_mw": 90,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 2
     }
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-03T10:45Z",
+   "produktion_tid": "2026-12-03T13:45Z",
    "verk": [
     {
      "namn": "Vuosaari",
@@ -2387,7 +2381,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 179
+     "produktion_mw": 175
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2395,7 +2389,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 150
     },
     {
      "namn": "Tahkoluoto",
@@ -2475,7 +2469,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 50
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2593,7 +2587,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 46
+     "produktion_mw": 44
     },
     {
      "namn": "Olkiluoto kt",
@@ -2608,7 +2602,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 16
+     "produktion_mw": 11
     },
     {
      "namn": "Paskoonharju",
@@ -2623,7 +2617,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 43
+     "produktion_mw": 0
     },
     {
      "namn": "Toppila",
@@ -2671,7 +2665,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-08T09:45Z",
+   "produktion_tid": "2026-12-08T12:45Z",
    "verk": [
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2689,7 +2683,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 217
+     "produktion_mw": 231
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2697,7 +2691,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 176
     },
     {
      "namn": "IRU Elektrijaam",
@@ -3959,9 +3953,9 @@
      "mw": 582,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2030-02-10T22:45Z",
+     "slut": "2026-12-08T16:15Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul"
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Pątnów 2",
