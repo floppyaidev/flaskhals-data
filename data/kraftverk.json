@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T16:29Z",
+ "uppdaterad": "2026-12-08T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -641,9 +641,9 @@
      "namn": "Forsmark block 2",
      "kraftslag": "karnkraft",
      "mw": 1121,
-     "tillganglig_mw": 500.0,
+     "tillganglig_mw": 430.0,
      "status": "begransad",
-     "slut": "2026-12-09T02:00Z",
+     "slut": "2026-12-08T21:00Z",
      "typ": "oplanerat",
      "orsak": "Turbine valve failure.",
      "produktion_mw": 0
@@ -2282,7 +2282,7 @@
      "mw": 1600,
      "tillganglig_mw": 440.0,
      "status": "begransad",
-     "slut": "2026-12-08T21:00Z",
+     "slut": "2026-12-08T17:30Z",
      "typ": "oplanerat",
      "orsak": "Updated schedule. OL3 power increase is delayed due to an ongoing investigation into a turbine-side fault. Production output is limited to approximately 440 MW ",
      "produktion_mw": 0
@@ -3038,6 +3038,16 @@
      "orsak": null
     },
     {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 600.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
+    },
+    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -3184,13 +3194,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
