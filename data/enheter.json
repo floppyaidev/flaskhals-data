@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T04:59Z",
+ "uppdaterad": "2026-12-08T05:15Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -19,8 +19,8 @@
   "FI": "2026-12-08T04:59Z",
   "EE": "2026-12-08T04:59Z",
   "LV": "2026-12-08T03:14Z",
-  "LT": "2026-12-08T02:14Z",
-  "PL": "2026-12-08T02:14Z",
+  "LT": "2026-12-08T05:15Z",
+  "PL": "2026-12-08T05:15Z",
   "NL": "2026-12-08T02:15Z"
  },
  "zoner": {
@@ -1136,7 +1136,7 @@
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-07T00:00Z",
+   "data_tid": "2026-12-07T04:15Z",
    "enheter": [
     {
      "namn": "KHAE HA1",
@@ -1148,7 +1148,7 @@
      "namn": "KHAE HA2",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-12-07T00:00Z"
+     "t": "2026-12-07T04:15Z"
     },
     {
      "namn": "KHAE HA3",
@@ -1328,343 +1328,337 @@
   },
   "PL": {
    "lag_dagar": 0,
-   "data_tid": "2026-12-08T00:45Z",
+   "data_tid": "2026-12-08T04:00Z",
    "enheter": [
     {
      "namn": "Kozienice 2 B11",
      "kraftslag": "kol",
-     "mw": 927,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "MFW Baltic Power",
-     "kraftslag": "vind_hav",
-     "mw": 688,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Kozienice 2 B09",
-     "kraftslag": "kol",
-     "mw": 509,
-     "t": "2026-12-08T00:45Z"
+     "mw": 920,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Jaworzno 2 B7",
      "kraftslag": "kol",
-     "mw": 426,
-     "t": "2026-12-08T00:45Z"
+     "mw": 805,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "MFW Baltic Power",
+     "kraftslag": "vind_hav",
+     "mw": 675,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Kozienice 2 B09",
+     "kraftslag": "kol",
+     "mw": 423,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Opole B6",
      "kraftslag": "kol",
-     "mw": 422,
-     "t": "2026-12-08T00:45Z"
+     "mw": 414,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Opole B5",
      "kraftslag": "kol",
-     "mw": 411,
-     "t": "2026-12-08T00:45Z"
+     "mw": 412,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "EC Żerań BGP",
      "kraftslag": "gas",
-     "mw": 376,
-     "t": "2026-12-08T00:45Z"
+     "mw": 372,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B05",
      "kraftslag": "brunkol",
-     "mw": 350,
-     "t": "2026-12-08T00:45Z"
+     "mw": 351,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B04",
      "kraftslag": "brunkol",
-     "mw": 347,
-     "t": "2026-12-08T00:45Z"
+     "mw": 349,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B02",
      "kraftslag": "brunkol",
-     "mw": 342,
-     "t": "2026-12-08T00:45Z"
+     "mw": 343,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B12",
      "kraftslag": "brunkol",
-     "mw": 288,
-     "t": "2026-12-08T00:45Z"
+     "mw": 322,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Płock B01",
      "kraftslag": "gas",
-     "mw": 287,
-     "t": "2026-12-08T00:45Z"
+     "mw": 285,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B03",
      "kraftslag": "brunkol",
-     "mw": 270,
-     "t": "2026-12-08T00:45Z"
+     "mw": 275,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Gryfino Blok 10",
      "kraftslag": "gas",
-     "mw": 267,
-     "t": "2026-12-08T00:45Z"
+     "mw": 266,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "EC Stalowa Wola  B12",
      "kraftslag": "gas",
-     "mw": 231,
-     "t": "2026-12-08T00:45Z"
+     "mw": 233,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B06",
      "kraftslag": "brunkol",
-     "mw": 218,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "EC Wrotków B1",
-     "kraftslag": "gas",
-     "mw": 215,
-     "t": "2026-12-08T00:45Z"
+     "mw": 228,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B08",
      "kraftslag": "brunkol",
-     "mw": 213,
-     "t": "2026-12-08T00:45Z"
+     "mw": 218,
+     "t": "2026-12-08T04:00Z"
     },
     {
-     "namn": "Połaniec B2",
-     "kraftslag": "kol",
-     "mw": 207,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Bełchatów B09",
-     "kraftslag": "brunkol",
-     "mw": 198,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Kozienice 1 B8",
-     "kraftslag": "kol",
-     "mw": 198,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Bełchatów B10",
-     "kraftslag": "brunkol",
-     "mw": 196,
-     "t": "2026-12-08T00:45Z"
+     "namn": "EC Wrotków B1",
+     "kraftslag": "gas",
+     "mw": 209,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Bełchatów B11",
      "kraftslag": "brunkol",
-     "mw": 196,
-     "t": "2026-12-08T00:45Z"
+     "mw": 199,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Turów B11",
      "kraftslag": "brunkol",
-     "mw": 196,
-     "t": "2026-12-08T00:45Z"
+     "mw": 199,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Ostrołęka B B02",
      "kraftslag": "kol",
-     "mw": 195,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Kozienice 1 B5",
-     "kraftslag": "kol",
-     "mw": 188,
-     "t": "2026-12-08T00:45Z"
+     "mw": 192,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Kozienice 1 B2",
      "kraftslag": "kol",
-     "mw": 186,
-     "t": "2026-12-08T00:45Z"
+     "mw": 187,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Kozienice 1 B1",
      "kraftslag": "kol",
-     "mw": 186,
-     "t": "2026-12-08T00:45Z"
+     "mw": 187,
+     "t": "2026-12-08T04:00Z"
     },
     {
-     "namn": "Kozienice 1 B7",
+     "namn": "Kozienice 1 B5",
      "kraftslag": "kol",
-     "mw": 185,
-     "t": "2026-12-08T00:45Z"
+     "mw": 187,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Bełchatów B09",
+     "kraftslag": "brunkol",
+     "mw": 186,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Bełchatów B10",
+     "kraftslag": "brunkol",
+     "mw": 186,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Kozienice 1 B6",
      "kraftslag": "kol",
      "mw": 184,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Połaniec B2",
+     "kraftslag": "kol",
+     "mw": 182,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Kozienice 1 B8",
+     "kraftslag": "kol",
+     "mw": 181,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Kozienice 1 B7",
+     "kraftslag": "kol",
+     "mw": 179,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Połaniec 2 blok 9",
      "kraftslag": "biobransle",
-     "mw": 181,
-     "t": "2026-12-08T00:45Z"
+     "mw": 171,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Opole B2",
      "kraftslag": "kol",
      "mw": 169,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Jaworzno 3 B3",
+     "kraftslag": "kol",
+     "mw": 162,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "BGP Włocławek",
      "kraftslag": "gas",
      "mw": 152,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Zielona Góra BGP",
      "kraftslag": "gas",
      "mw": 150,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
-     "namn": "Łaziska 3 B09",
+     "namn": "Połaniec B5",
      "kraftslag": "kol",
-     "mw": 133,
-     "t": "2026-12-08T00:45Z"
+     "mw": 134,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Łaziska 3 B12",
      "kraftslag": "kol",
      "mw": 133,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
-     "namn": "Jaworzno 3 B3",
+     "namn": "Łaziska 3 B09",
      "kraftslag": "kol",
      "mw": 132,
-     "t": "2026-12-08T00:00Z"
-    },
-    {
-     "namn": "Jaworzno 3 B2",
-     "kraftslag": "kol",
-     "mw": 131,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "Jaworzno 3 B1",
-     "kraftslag": "kol",
-     "mw": 130,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Łaziska 3 B10",
      "kraftslag": "kol",
      "mw": 130,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "FW Biały Bór",
+     "kraftslag": "vind_land",
+     "mw": 130,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "Jaworzno 3 B1",
+     "kraftslag": "kol",
+     "mw": 129,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Łaziska 3 B11",
      "kraftslag": "kol",
      "mw": 128,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Rybnik B6",
      "kraftslag": "kol",
      "mw": 123,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T03:45Z"
     },
     {
-     "namn": "Połaniec B5",
-     "kraftslag": "kol",
-     "mw": 122,
-     "t": "2026-12-08T00:45Z"
+     "namn": "FW Dunowo (Dargikowo)",
+     "kraftslag": "vind_land",
+     "mw": 123,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "EC Czechnica-2",
      "kraftslag": "gas",
      "mw": 112,
-     "t": "2026-12-08T00:30Z"
-    },
-    {
-     "namn": "FW Dunowo (Dargikowo)",
-     "kraftslag": "vind_land",
-     "mw": 104,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Turów B04",
      "kraftslag": "brunkol",
      "mw": 103,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Turów B05",
      "kraftslag": "brunkol",
      "mw": 103,
-     "t": "2026-12-08T00:30Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Turów B06",
      "kraftslag": "brunkol",
      "mw": 103,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Katowice B1",
      "kraftslag": "kol",
      "mw": 92,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Turów B01",
      "kraftslag": "brunkol",
-     "mw": 88,
-     "t": "2026-12-08T00:45Z"
+     "mw": 89,
+     "t": "2026-12-08T04:00Z"
+    },
+    {
+     "namn": "FW Miejska Górka",
+     "kraftslag": "vind_land",
+     "mw": 85,
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Kraków Łęg B2",
      "kraftslag": "kol",
      "mw": 75,
-     "t": "2026-12-08T00:45Z"
-    },
-    {
-     "namn": "FW Biały Bór",
-     "kraftslag": "vind_land",
-     "mw": 70,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Skawina Tg5",
      "kraftslag": "kol",
      "mw": 54,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T04:00Z"
     },
     {
      "namn": "Chorzów B1",
      "kraftslag": "kol",
      "mw": 47,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T03:45Z"
     },
     {
      "namn": "Chorzów B2",
      "kraftslag": "kol",
      "mw": 47,
-     "t": "2026-12-08T00:00Z"
-    },
-    {
-     "namn": "FW Miejska Górka",
-     "kraftslag": "vind_land",
-     "mw": 22,
-     "t": "2026-12-08T00:45Z"
+     "t": "2026-12-08T03:15Z"
     },
     {
      "namn": "Bełchatów B07",
@@ -1677,6 +1671,12 @@
      "kraftslag": "brunkol",
      "mw": 0,
      "t": "2026-12-08T00:00Z"
+    },
+    {
+     "namn": "Jaworzno 3 B2",
+     "kraftslag": "kol",
+     "mw": 0,
+     "t": "2026-12-08T03:00Z"
     },
     {
      "namn": "Jaworzno 3 B4",
