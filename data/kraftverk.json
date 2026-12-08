@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T18:29Z",
+ "uppdaterad": "2026-12-08T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3876,8 +3876,8 @@
      "mw": 3090,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T23:00Z",
-     "typ": "planerat",
+     "slut": "2026-12-08T21:00Z",
+     "typ": "oplanerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 1289
     },
@@ -3898,9 +3898,9 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-14T23:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage",
+     "slut": "2026-12-09T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
      "produktion_mw": 784
     },
     {
@@ -3909,7 +3909,7 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-11T23:00Z",
+     "slut": "2026-12-08T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 737
@@ -3931,7 +3931,7 @@
      "mw": 835,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T23:00Z",
+     "slut": "2026-12-08T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 123
@@ -3957,6 +3957,16 @@
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
      "produktion_mw": 121
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T22:00Z",
+     "typ": "planerat",
+     "orsak": "Unplanned outage"
     },
     {
      "namn": "Pątnów 2",
@@ -3994,9 +4004,19 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-11T23:00Z",
+     "slut": "2026-12-08T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-08T22:00Z",
+     "typ": "planerat",
+     "orsak": "Unplanned outage"
     },
     {
      "namn": "Płock",
@@ -4058,13 +4078,6 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4478,13 +4491,6 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
