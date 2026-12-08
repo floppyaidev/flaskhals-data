@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-08T23:29Z",
+ "uppdaterad": "2026-12-08T23:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -834,6 +834,17 @@
    "produktion_tid": "2026-12-03T21:00Z",
    "verk": [
     {
+     "namn": "Karlshamn",
+     "kraftslag": "olja",
+     "mw": 670,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-11T11:30Z",
+     "typ": "planerat",
+     "orsak": "Cleaning of air preheaters.",
+     "produktion_mw": 314
+    },
+    {
      "namn": "Öresundsverket CHP",
      "kraftslag": "gas",
      "mw": 450,
@@ -843,14 +854,6 @@
      "typ": "planerat",
      "orsak": "Outage",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Karlshamn",
-     "kraftslag": "olja",
-     "mw": 670,
-     "tillganglig_mw": 670,
-     "status": "drift",
-     "produktion_mw": 314
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -2761,7 +2764,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-07T20:45Z",
+   "produktion_tid": "2026-12-08T00:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
