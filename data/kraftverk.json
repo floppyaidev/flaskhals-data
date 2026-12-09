@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T20:44Z",
+ "uppdaterad": "2026-12-09T21:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3042,6 +3042,16 @@
      "orsak": null
     },
     {
+     "namn": "Datteln",
+     "kraftslag": "kol",
+     "mw": 1052,
+     "tillganglig_mw": 930.0,
+     "status": "begransad",
+     "slut": "2026-12-10T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3103,13 +3113,6 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
-     "status": "drift"
-    },
-    {
-     "namn": "Datteln",
-     "kraftslag": "kol",
-     "mw": 1052,
-     "tillganglig_mw": 1052,
      "status": "drift"
     },
     {
