@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T08:30Z",
+ "uppdaterad": "2026-12-09T08:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -11,7 +11,7 @@
      "mw": 428,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-18T13:00Z",
+     "slut": "2026-12-09T09:00Z",
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
@@ -1847,7 +1847,7 @@
      "mw": 630,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T14:00Z",
+     "slut": "2026-12-10T14:00Z",
      "typ": "oplanerat",
      "orsak": "Failed start"
     },
@@ -2950,7 +2950,7 @@
      "mw": 600,
      "tillganglig_mw": 3.0,
      "status": "still",
-     "slut": "2026-12-10T17:00Z",
+     "slut": "2026-12-11T17:00Z",
      "typ": "oplanerat",
      "orsak": "Other"
     },
@@ -2960,7 +2960,7 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T09:00Z",
+     "slut": "2026-12-09T14:00Z",
      "typ": "oplanerat",
      "orsak": null
     },
@@ -2988,16 +2988,6 @@
      "namn": "HAMBORN-KW",
      "kraftslag": "kolgas",
      "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-09T23:00Z",
@@ -3045,16 +3035,6 @@
      "orsak": null
     },
     {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 640.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -3081,6 +3061,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Amrumbank West",
+     "kraftslag": "vind_hav",
+     "mw": 301,
+     "tillganglig_mw": 107.34,
+     "status": "begransad",
+     "slut": "2026-12-09T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3187,6 +3177,13 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 717,
      "status": "drift"
     },
     {
@@ -3393,6 +3390,13 @@
      "status": "drift"
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift"
+    },
+    {
      "namn": "PSW Hohenwarte II",
      "kraftslag": "pumpkraft",
      "mw": 320,
@@ -3425,13 +3429,6 @@
      "kraftslag": "vind_hav",
      "mw": 312,
      "tillganglig_mw": 312,
-     "status": "drift"
-    },
-    {
-     "namn": "Amrumbank West",
-     "kraftslag": "vind_hav",
-     "mw": 301,
-     "tillganglig_mw": 301,
      "status": "drift"
     },
     {
@@ -3926,17 +3923,6 @@
      "produktion_mw": 565
     },
     {
-     "namn": "Rybnik",
-     "kraftslag": "kol",
-     "mw": 835,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 276
-    },
-    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -3963,7 +3949,7 @@
      "mw": 484,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T23:00Z",
+     "slut": "2026-12-14T23:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
     },
@@ -4013,7 +3999,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T23:00Z",
+     "slut": "2026-12-14T23:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
     },
@@ -4057,6 +4043,14 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 583
+    },
+    {
+     "namn": "Rybnik",
+     "kraftslag": "kol",
+     "mw": 835,
+     "tillganglig_mw": 835,
+     "status": "drift",
+     "produktion_mw": 276
     },
     {
      "namn": "Jaworzno 2 JWCD",
