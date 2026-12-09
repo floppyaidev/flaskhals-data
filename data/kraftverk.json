@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T19:29Z",
+ "uppdaterad": "2026-12-09T19:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3926,6 +3926,17 @@
      "produktion_mw": 781
     },
     {
+     "namn": "Rybnik",
+     "kraftslag": "kol",
+     "mw": 835,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 613
+    },
+    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -4047,14 +4058,6 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 771
-    },
-    {
-     "namn": "Rybnik",
-     "kraftslag": "kol",
-     "mw": 835,
-     "tillganglig_mw": 835,
-     "status": "drift",
-     "produktion_mw": 613
     },
     {
      "namn": "Jaworzno 2 JWCD",
