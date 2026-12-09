@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T12:01Z",
+ "uppdaterad": "2026-12-09T12:16Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -89,6 +89,18 @@
    "zon": "FI"
   },
   {
+   "namn": "Olkiluoto 3",
+   "typ": "oplanerat",
+   "start": "2026-12-06T19:45Z",
+   "slut": "2026-12-08T17:30Z",
+   "nominell_mw": 1600.0,
+   "tillganglig_mw": 440.0,
+   "orsak": "Updated schedule. OL3 power increase is delayed due to an ongoing investigation into a turbine-side fault. Production output is limited to approximately 440 MW until 19:30 8 December 2026. After event stop full capacity can be reached within 12 hours.",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "FI"
+  },
+  {
    "namn": "Forsmark block 2",
    "typ": "oplanerat",
    "start": "2026-12-05T19:35Z",
@@ -137,8 +149,5 @@
    "zon": "SE3"
   }
  ],
- "fel": [
-  "FI",
-  "NL"
- ]
+ "fel": []
 }
