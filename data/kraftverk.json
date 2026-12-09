@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T04:29Z",
+ "uppdaterad": "2026-12-09T04:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2995,6 +2995,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3380,13 +3390,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -4566,24 +4569,11 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Den Haag",
-     "kraftslag": "gas",
-     "mw": 112,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T04:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
-     "tillganglig_mw": 300.0,
-     "status": "begransad",
-     "slut": "2026-12-09T05:00Z",
-     "typ": "planerat",
-     "orsak": null
+     "tillganglig_mw": 1580,
+     "status": "drift"
     },
     {
      "namn": "Hollandse Kust Zuid",
@@ -4885,6 +4875,13 @@
      "kraftslag": "vind_land",
      "mw": 117,
      "tillganglig_mw": 117,
+     "status": "drift"
+    },
+    {
+     "namn": "Den Haag",
+     "kraftslag": "gas",
+     "mw": 112,
+     "tillganglig_mw": 112,
      "status": "drift"
     },
     {
