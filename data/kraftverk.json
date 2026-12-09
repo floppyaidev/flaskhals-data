@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T06:30Z",
+ "uppdaterad": "2026-12-09T06:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3010,7 +3010,7 @@
      "mw": 2470,
      "tillganglig_mw": 305.0,
      "status": "begransad",
-     "slut": "2026-12-09T08:00Z",
+     "slut": "2026-12-09T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4534,6 +4534,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Rijnmond 1",
+     "kraftslag": "gas",
+     "mw": 750,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4553,6 +4563,17 @@
      "typ": "planerat",
      "orsak": null,
      "produktion_mw": 0
+    },
+    {
+     "namn": "Eems 3",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T09:00Z",
+     "typ": "oplanerat",
+     "orsak": null,
+     "produktion_mw": 369
     },
     {
      "namn": "NAM Schoonebeek",
@@ -4606,13 +4627,6 @@
      "kraftslag": "vind_hav",
      "mw": 760,
      "tillganglig_mw": 760,
-     "status": "drift"
-    },
-    {
-     "namn": "Rijnmond 1",
-     "kraftslag": "gas",
-     "mw": 750,
-     "tillganglig_mw": 750,
      "status": "drift"
     },
     {
@@ -4747,14 +4761,6 @@
      "tillganglig_mw": 360,
      "status": "drift",
      "produktion_mw": 370
-    },
-    {
-     "namn": "Eems 3",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 360,
-     "status": "drift",
-     "produktion_mw": 369
     },
     {
      "namn": "Delesto 2",
