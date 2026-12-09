@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T11:14Z",
+ "uppdaterad": "2026-12-09T11:28Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1115,17 +1115,6 @@
      "produktion_mw": 272
     },
     {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T11:15Z",
-     "typ": "oplanerat",
-     "orsak": null,
-     "produktion_mw": 210
-    },
-    {
      "namn": "Blåfal.V",
      "kraftslag": "vattenkraft",
      "mw": 235,
@@ -1189,6 +1178,14 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 240
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 210
     },
     {
      "namn": "Tysso 2",
