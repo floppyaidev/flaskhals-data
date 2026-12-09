@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T00:29Z",
+ "uppdaterad": "2026-12-09T00:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2960,9 +2960,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
+     "slut": "2026-12-09T09:00Z",
+     "typ": "oplanerat",
+     "orsak": null
     },
     {
      "namn": "Gersteinwerk",
@@ -3033,16 +3033,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 600.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External factors that cannot be influenced even by invoking Section 13(2) of the Energy Industry Act (EnWG)"
     },
     {
      "namn": "HKW Reuter West",
@@ -3177,6 +3167,13 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
+     "status": "drift"
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
