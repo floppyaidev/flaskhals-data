@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T04:58Z",
+ "uppdaterad": "2026-12-09T05:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2049,7 +2049,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-08T01:45Z",
+   "produktion_tid": "2026-12-08T05:00Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2060,7 +2060,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 179
+     "produktion_mw": 178
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2086,7 +2086,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 267
+     "produktion_mw": 270
     },
     {
      "namn": "Fynsvaerket",
@@ -2124,7 +2124,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 117
+     "produktion_mw": 142
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2140,7 +2140,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 43
+     "produktion_mw": 179
     },
     {
      "namn": "Solar Park Holsted",
@@ -2156,7 +2156,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 158
+     "produktion_mw": 151
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2172,7 +2172,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 54
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2185,7 +2185,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-08T01:45Z",
+   "produktion_tid": "2026-12-08T05:00Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2204,7 +2204,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 296
+     "produktion_mw": 457
     },
     {
      "namn": "Asnaesvaerket",
@@ -2234,7 +2234,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 185
+     "produktion_mw": 128
     },
     {
      "namn": "Roedsand 1",
@@ -2242,7 +2242,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 146
+     "produktion_mw": 129
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2263,7 +2263,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-04T02:00Z",
+   "produktion_tid": "2026-12-04T05:15Z",
    "verk": [
     {
      "namn": "Vuosaari",
@@ -2301,7 +2301,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 894
     },
     {
      "namn": "Meri-Pori",
@@ -2378,7 +2378,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 166
+     "produktion_mw": 182
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2386,7 +2386,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 145
+     "produktion_mw": 159
     },
     {
      "namn": "Tahkoluoto",
@@ -2466,7 +2466,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 120
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2525,7 +2525,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 49
+     "produktion_mw": 130
     },
     {
      "namn": "Haapaniemi",
@@ -2584,7 +2584,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 85
     },
     {
      "namn": "Olkiluoto kt",
@@ -2599,7 +2599,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 24
+     "produktion_mw": 49
     },
     {
      "namn": "Paskoonharju",
@@ -2622,7 +2622,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 44
+     "produktion_mw": 50
     },
     {
      "namn": "Metsälä",
@@ -3025,16 +3025,6 @@
      "orsak": null
     },
     {
-     "namn": "Datteln",
-     "kraftslag": "kol",
-     "mw": 1052,
-     "tillganglig_mw": 930.0,
-     "status": "begransad",
-     "slut": "2026-12-09T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3096,6 +3086,13 @@
      "kraftslag": "brunkol",
      "mw": 1510,
      "tillganglig_mw": 1510,
+     "status": "drift"
+    },
+    {
+     "namn": "Datteln",
+     "kraftslag": "kol",
+     "mw": 1052,
+     "tillganglig_mw": 1052,
      "status": "drift"
     },
     {
