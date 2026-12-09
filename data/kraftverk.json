@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T13:59Z",
+ "uppdaterad": "2026-12-09T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2970,9 +2970,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-09T14:00Z",
-     "typ": "oplanerat",
-     "orsak": null
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
     },
     {
      "namn": "Gersteinwerk",
@@ -3061,16 +3061,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Amrumbank West",
-     "kraftslag": "vind_hav",
-     "mw": 301,
-     "tillganglig_mw": 107.34,
-     "status": "begransad",
-     "slut": "2026-12-09T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3436,6 +3426,13 @@
      "kraftslag": "vind_hav",
      "mw": 312,
      "tillganglig_mw": 312,
+     "status": "drift"
+    },
+    {
+     "namn": "Amrumbank West",
+     "kraftslag": "vind_hav",
+     "mw": 301,
+     "tillganglig_mw": 301,
      "status": "drift"
     },
     {
