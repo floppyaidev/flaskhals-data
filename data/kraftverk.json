@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T10:59Z",
+ "uppdaterad": "2026-12-09T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4010,9 +4010,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 500.0,
+     "tillganglig_mw": 495.0,
      "status": "begransad",
-     "slut": "2026-12-09T11:00Z",
+     "slut": "2026-12-09T15:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 485
@@ -4535,16 +4535,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Rijnmond 1",
-     "kraftslag": "gas",
-     "mw": 750,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T11:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4577,16 +4567,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 869.0,
-     "status": "begransad",
-     "slut": "2026-12-09T11:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4598,6 +4578,13 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
+     "status": "drift"
+    },
+    {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
@@ -4620,6 +4607,13 @@
      "kraftslag": "vind_hav",
      "mw": 760,
      "tillganglig_mw": 760,
+     "status": "drift"
+    },
+    {
+     "namn": "Rijnmond 1",
+     "kraftslag": "gas",
+     "mw": 750,
+     "tillganglig_mw": 750,
      "status": "drift"
     },
     {
