@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T17:48Z",
+ "uppdaterad": "2026-12-09T18:08Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6199,
+     "tillganglig_mw": 6434,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -183,13 +183,6 @@
        "nominell_mw": 415,
        "slut": "2026-12-21T11:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Blåfal.V",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 235,
-       "slut": "2026-12-09T18:00Z",
-       "orsak": "Oil leak on 300T1 that needs to be repaired."
       }
      ],
      "produktion_mw": 3861,

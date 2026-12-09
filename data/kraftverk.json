@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T17:48Z",
+ "uppdaterad": "2026-12-09T18:08Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1115,16 +1115,6 @@
      "produktion_mw": 272
     },
     {
-     "namn": "Blåfal.V",
-     "kraftslag": "vattenkraft",
-     "mw": 235,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T18:00Z",
-     "typ": "planerat",
-     "orsak": "Oil leak on 300T1 that needs to be repaired."
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1186,6 +1176,13 @@
      "tillganglig_mw": 275,
      "status": "drift",
      "produktion_mw": 210
+    },
+    {
+     "namn": "Blåfal.V",
+     "kraftslag": "vattenkraft",
+     "mw": 235,
+     "tillganglig_mw": 235,
+     "status": "drift"
     },
     {
      "namn": "Tysso 2",
