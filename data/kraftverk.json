@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-08T23:59Z",
+ "uppdaterad": "2026-12-09T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-03T21:00Z",
+   "produktion_tid": "2026-12-04T22:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 145
+     "produktion_mw": 91
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 168
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 279
+     "produktion_mw": 0
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 142
     },
     {
      "namn": "Djupdal",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 70
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 88
+     "produktion_mw": 0
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 116
+     "produktion_mw": 50
     },
     {
      "namn": "Seitevare",
@@ -131,7 +131,7 @@
      "tillganglig_mw": 201,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 178
+     "produktion_mw": 0
     },
     {
      "namn": "Laxede",
@@ -207,7 +207,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 98
+     "produktion_mw": 0
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-03T21:00Z",
+   "produktion_tid": "2026-12-04T22:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 261
+     "produktion_mw": 208
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -467,7 +467,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 47
+     "produktion_mw": 0
     },
     {
      "namn": "Hocksjön",
@@ -615,7 +615,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-03T21:00Z",
+   "produktion_tid": "2026-12-04T22:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -650,7 +650,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1220
+     "produktion_mw": 1222
     },
     {
      "namn": "Forsmark block 2",
@@ -658,7 +658,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 403
     },
     {
      "namn": "Forsmark block 1",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 157
+     "produktion_mw": 7
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +704,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 35
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-03T21:00Z",
+   "produktion_tid": "2026-12-04T22:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
@@ -842,7 +842,7 @@
      "slut": "2026-12-11T11:30Z",
      "typ": "planerat",
      "orsak": "Cleaning of air preheaters.",
-     "produktion_mw": 314
+     "produktion_mw": 244
     },
     {
      "namn": "Öresundsverket CHP",
@@ -1115,17 +1115,6 @@
      "produktion_mw": 272
     },
     {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-09T00:00Z",
-     "typ": "planerat",
-     "orsak": "Stans pga DIRIS inspeksjon.",
-     "produktion_mw": 210
-    },
-    {
      "namn": "Blåfal.V",
      "kraftslag": "vattenkraft",
      "mw": 235,
@@ -1189,6 +1178,14 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 280
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 210
     },
     {
      "namn": "Tysso 2",
@@ -3998,6 +3995,16 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-09T01:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -4007,6 +4014,17 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 404
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-09T01:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 760
     },
     {
      "namn": "Kozienice 1",
@@ -4037,13 +4055,6 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 523
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
-     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4254,14 +4265,6 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 760
     },
     {
      "namn": "Blachownia",
