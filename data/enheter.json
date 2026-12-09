@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T02:28Z",
+ "uppdaterad": "2026-12-09T02:49Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -8,7 +8,7 @@
   "FI": 5,
   "EE": 0,
   "LV": 2,
-  "LT": 0,
+  "LT": 1,
   "NL": 2,
   "PL": 0
  },
@@ -17,9 +17,9 @@
   "NO": "2026-12-09T01:29Z",
   "DK": "2026-12-09T02:14Z",
   "FI": "2026-12-09T02:14Z",
-  "EE": "2026-12-08T23:29Z",
+  "EE": "2026-12-09T02:49Z",
   "LV": "2026-12-09T00:48Z",
-  "LT": "2026-12-08T23:48Z",
+  "LT": "2026-12-09T02:49Z",
   "PL": "2026-12-08T23:59Z",
   "NL": "2026-12-09T00:14Z"
  },
@@ -1052,49 +1052,49 @@
   },
   "EE": {
    "lag_dagar": 0,
-   "data_tid": "2026-12-08T22:45Z",
+   "data_tid": "2026-12-09T01:45Z",
    "enheter": [
-    {
-     "namn": "Eesti Elektrijaam- TG8",
-     "kraftslag": "oljeskiffer",
-     "mw": 140,
-     "t": "2026-12-08T22:45Z"
-    },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 136,
-     "t": "2026-12-08T22:45Z"
+     "mw": 148,
+     "t": "2026-12-09T01:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG8",
+     "kraftslag": "oljeskiffer",
+     "mw": 146,
+     "t": "2026-12-09T01:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
      "kraftslag": "oljeskiffer",
-     "mw": 44,
-     "t": "2026-12-08T22:45Z"
+     "mw": 40,
+     "t": "2026-12-09T01:30Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG6",
      "kraftslag": "oljeskiffer",
      "mw": 3,
-     "t": "2026-12-08T19:15Z"
+     "t": "2026-12-09T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG3",
      "kraftslag": "oljeskiffer",
-     "mw": 1,
-     "t": "2026-12-08T22:45Z"
+     "mw": 2,
+     "t": "2026-12-09T00:00Z"
     },
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-08T00:00Z"
+     "t": "2026-12-09T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG4",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-08T05:15Z"
+     "t": "2026-12-09T00:00Z"
     }
    ]
   },
@@ -1135,26 +1135,26 @@
    ]
   },
   "LT": {
-   "lag_dagar": 0,
-   "data_tid": "2026-12-08T00:00Z",
+   "lag_dagar": 1,
+   "data_tid": "2026-12-08T03:00Z",
    "enheter": [
     {
      "namn": "KHAE HA3",
      "kraftslag": "pumpkraft",
-     "mw": 222,
-     "t": "2026-12-08T00:00Z"
-    },
-    {
-     "namn": "KHAE HA1",
-     "kraftslag": "pumpkraft",
-     "mw": 214,
-     "t": "2026-12-08T00:00Z"
+     "mw": 221,
+     "t": "2026-12-08T01:45Z"
     },
     {
      "namn": "KHAE HA2",
      "kraftslag": "pumpkraft",
-     "mw": 0,
-     "t": "2026-12-08T00:00Z"
+     "mw": 213,
+     "t": "2026-12-08T02:30Z"
+    },
+    {
+     "namn": "KHAE HA1",
+     "kraftslag": "pumpkraft",
+     "mw": 6,
+     "t": "2026-12-08T03:00Z"
     },
     {
      "namn": "KHAE HA4",
