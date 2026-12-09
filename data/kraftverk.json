@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T09:29Z",
+ "uppdaterad": "2026-12-09T09:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1115,6 +1115,17 @@
      "produktion_mw": 270
     },
     {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T11:15Z",
+     "typ": "oplanerat",
+     "orsak": null,
+     "produktion_mw": 210
+    },
+    {
      "namn": "Blåfal.V",
      "kraftslag": "vattenkraft",
      "mw": 235,
@@ -1178,14 +1189,6 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 233
-    },
-    {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 275,
-     "status": "drift",
-     "produktion_mw": 210
     },
     {
      "namn": "Tysso 2",
@@ -2714,7 +2717,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-07T21:00Z",
+   "produktion_tid": "2026-12-08T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -4574,6 +4577,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 869.0,
+     "status": "begransad",
+     "slut": "2026-12-09T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4585,13 +4598,6 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
-     "status": "drift"
-    },
-    {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
