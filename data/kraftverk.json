@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-09T01:29Z",
+ "uppdaterad": "2026-12-09T01:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3955,6 +3955,16 @@
      "orsak": "Long-term planned overhaul"
     },
     {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
+    },
+    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -3995,14 +4005,14 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
+     "namn": "EC Żerań",
      "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-09T01:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-09T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
     },
     {
      "namn": "Płock",
@@ -4014,17 +4024,6 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 404
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-09T01:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 760
     },
     {
      "namn": "Kozienice 1",
@@ -4057,6 +4056,13 @@
      "produktion_mw": 523
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
+    },
+    {
      "namn": "Żarnowiec",
      "kraftslag": "pumpkraft",
      "mw": 714,
@@ -4068,13 +4074,6 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4265,6 +4264,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 760
     },
     {
      "namn": "Blachownia",
@@ -4480,13 +4487,6 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
