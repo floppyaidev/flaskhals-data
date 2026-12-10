@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-10T12:44Z",
+ "uppdaterad": "2026-12-10T13:08Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-05T10:00Z",
+   "produktion_tid": "2026-12-05T13:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 284
+     "produktion_mw": 299
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 371
+     "produktion_mw": 428
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 432
+     "produktion_mw": 229
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 199
+     "produktion_mw": 201
     },
     {
      "namn": "Djupdal",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 109
+     "produktion_mw": 107
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 113
+     "produktion_mw": 142
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 56
+     "produktion_mw": 57
     },
     {
      "namn": "Gråberget",
@@ -131,7 +131,7 @@
      "tillganglig_mw": 201,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 183
+     "produktion_mw": 12
     },
     {
      "namn": "Laxede",
@@ -207,7 +207,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 82
+     "produktion_mw": 79
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-05T10:00Z",
+   "produktion_tid": "2026-12-05T13:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -605,6 +605,13 @@
      "status": "drift"
     },
     {
+     "namn": "Glötesvålen wind farm",
+     "kraftslag": "vind_land",
+     "mw": 90,
+     "tillganglig_mw": 90,
+     "status": "drift"
+    },
+    {
      "namn": "Umluspen",
      "kraftslag": "vattenkraft",
      "mw": 85,
@@ -615,7 +622,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-05T10:00Z",
+   "produktion_tid": "2026-12-05T13:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -630,7 +637,7 @@
     {
      "namn": "Ringhals 3",
      "kraftslag": "karnkraft",
-     "mw": 1063,
+     "mw": 1081,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-28T22:59Z",
@@ -682,7 +689,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 108
+     "produktion_mw": 162
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +711,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 38
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +838,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-05T10:00Z",
+   "produktion_tid": "2026-12-05T13:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
@@ -842,7 +849,7 @@
      "slut": "2026-12-11T11:30Z",
      "typ": "planerat",
      "orsak": "Cleaning of air preheaters.",
-     "produktion_mw": 314
+     "produktion_mw": 256
     },
     {
      "namn": "Öresundsverket CHP",
@@ -2266,17 +2273,6 @@
    "produktion_tid": "2026-12-05T09:30Z",
    "verk": [
     {
-     "namn": "Vuosaari",
-     "kraftslag": "gas",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T13:00Z",
-     "typ": "planerat",
-     "orsak": "VuBKT4 maintenance limits VuB6 to the half power",
-     "produktion_mw": 1
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2326,6 +2322,14 @@
      "tillganglig_mw": 496,
      "status": "drift",
      "produktion_mw": 513
+    },
+    {
+     "namn": "Vuosaari",
+     "kraftslag": "gas",
+     "mw": 480,
+     "tillganglig_mw": 480,
+     "status": "drift",
+     "produktion_mw": 1
     },
     {
      "namn": "Kristiina",
@@ -2665,16 +2669,6 @@
    "produktion_tid": "2026-12-10T08:45Z",
    "verk": [
     {
-     "namn": "Auvere kondensatsioonielektrijaam",
-     "kraftslag": "oljeskiffer",
-     "mw": 270,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T18:00Z",
-     "typ": "oplanerat",
-     "orsak": "Leakage in the boiler Auvere primary superheater"
-    },
-    {
      "namn": "Eesti Elektrijaam",
      "kraftslag": "oljeskiffer",
      "mw": 1369,
@@ -2689,6 +2683,13 @@
      "tillganglig_mw": 472,
      "status": "drift",
      "produktion_mw": 111
+    },
+    {
+     "namn": "Auvere kondensatsioonielektrijaam",
+     "kraftslag": "oljeskiffer",
+     "mw": 270,
+     "tillganglig_mw": 270,
+     "status": "drift"
     },
     {
      "namn": "IRU Elektrijaam",
@@ -2761,7 +2762,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-09T10:00Z",
+   "produktion_tid": "2026-12-09T13:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3020,7 +3021,7 @@
      "mw": 120,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-10T13:00Z",
+     "slut": "2026-12-10T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3920,7 +3921,7 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T23:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 677
@@ -4013,7 +4014,7 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T23:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
@@ -4031,9 +4032,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 490.0,
+     "tillganglig_mw": 485.0,
      "status": "begransad",
-     "slut": "2026-12-10T13:00Z",
+     "slut": "2026-12-10T17:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 385
@@ -4590,6 +4591,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 869.0,
+     "status": "begransad",
+     "slut": "2026-12-10T15:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4601,13 +4612,6 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
-     "status": "drift"
-    },
-    {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
