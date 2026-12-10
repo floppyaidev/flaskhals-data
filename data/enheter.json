@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T23:29Z",
+ "uppdaterad": "2026-12-10T23:44Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -14,7 +14,7 @@
  },
  "land_tid": {
   "SE": "2026-12-10T22:29Z",
-  "NO": "2026-12-10T20:44Z",
+  "NO": "2026-12-10T23:44Z",
   "DK": "2026-12-10T21:44Z",
   "FI": "2026-12-10T22:04Z",
   "EE": "2026-12-10T22:04Z",
@@ -290,37 +290,31 @@
   },
   "NO4": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-05T20:30Z",
+   "data_tid": "2026-12-05T23:30Z",
    "enheter": [
     {
      "namn": "RANA    G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 99,
-     "t": "2026-12-05T20:30Z"
+     "mw": 101,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "SISO    G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 97,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "RANA    G2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 74,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "RANA    G3      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 72,
-     "t": "2026-12-05T20:30Z"
+     "mw": 98,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "SKJOMEN G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 27,
-     "t": "2026-12-05T20:30Z"
+     "mw": 61,
+     "t": "2026-12-05T23:30Z"
+    },
+    {
+     "namn": "SKJOMEN G1      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 14,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "KOBBELV G2      HYDRO",
@@ -341,6 +335,18 @@
      "t": "2026-12-05T00:00Z"
     },
     {
+     "namn": "RANA    G2      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T23:15Z"
+    },
+    {
+     "namn": "RANA    G3      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T23:15Z"
+    },
+    {
      "namn": "RANA    G4      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 0,
@@ -351,102 +357,90 @@
      "kraftslag": "vattenkraft",
      "mw": 0,
      "t": "2026-12-05T00:00Z"
-    },
-    {
-     "namn": "SKJOMEN G1      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 0,
-     "t": "2026-12-05T16:15Z"
     }
    ]
   },
   "NO5": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-05T20:30Z",
+   "data_tid": "2026-12-05T23:30Z",
    "enheter": [
     {
      "namn": "JOSTEDALG1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 274,
-     "t": "2026-12-05T20:30Z"
+     "mw": 269,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "AURLAND1G3      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 230,
-     "t": "2026-12-05T20:30Z"
+     "mw": 209,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TYIN    G1      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 187,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TYIN    G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 186,
-     "t": "2026-12-05T20:30Z"
+     "mw": 187,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "AURLAND3G1      HYDRO",
      "kraftslag": "pumpkraft",
-     "mw": 109,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "USTA    G2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 100,
-     "t": "2026-12-05T20:30Z"
+     "mw": 110,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "MYSTER  G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 95,
-     "t": "2026-12-05T20:30Z"
+     "mw": 105,
+     "t": "2026-12-05T23:30Z"
     },
     {
-     "namn": "USTA    G1      HYDRO",
+     "namn": "USTA    G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 87,
-     "t": "2026-12-05T20:30Z"
+     "mw": 90,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "EVANGER G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 86,
-     "t": "2026-12-05T20:30Z"
+     "mw": 89,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "EVANGER G2      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 85,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
+    },
+    {
+     "namn": "USTA    G1      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 85,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "EVANGER G3      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 83,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "BORGUND G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 80,
-     "t": "2026-12-05T20:30Z"
+     "mw": 81,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "BORGUND G1      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 80,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "NADDVIK G1      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 39,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "AURLAND1G1      HYDRO",
@@ -477,156 +471,120 @@
      "kraftslag": "gas",
      "mw": 0,
      "t": "2026-12-05T00:00Z"
+    },
+    {
+     "namn": "NADDVIK G1      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T22:15Z"
     }
    ]
   },
   "NO2": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-05T20:30Z",
+   "data_tid": "2026-12-05T23:30Z",
    "enheter": [
     {
      "namn": "KVILLDALG3      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 302,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "KVILLDALG1      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 301,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "KVILLDALG2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 290,
-     "t": "2026-12-05T20:30Z"
+     "mw": 306,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TONSTAD G5      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 252,
-     "t": "2026-12-05T20:30Z"
+     "mw": 296,
+     "t": "2026-12-05T23:30Z"
+    },
+    {
+     "namn": "KVILLDALG2      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 294,
+     "t": "2026-12-05T23:30Z"
+    },
+    {
+     "namn": "KVILLDALG1      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 294,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "OKSLA   G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 202,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "TONSTAD G4      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 142,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "TONSTAD G2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 133,
-     "t": "2026-12-05T20:30Z"
+     "mw": 203,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "SONGA   G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 127,
-     "t": "2026-12-05T20:30Z"
+     "mw": 124,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "HOLEN   G2      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 113,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TYSSO_2 G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 104,
-     "t": "2026-12-05T20:30Z"
+     "mw": 103,
+     "t": "2026-12-05T23:30Z"
     },
     {
-     "namn": "TOKKE   G4      HYDRO",
+     "namn": "TOKKE   G2      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 103,
-     "t": "2026-12-05T20:30Z"
+     "mw": 101,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TYSSO_2 G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 103,
-     "t": "2026-12-05T20:30Z"
+     "mw": 101,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "TOKKE   G3      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 101,
-     "t": "2026-12-05T20:30Z"
+     "mw": 100,
+     "t": "2026-12-05T23:30Z"
     },
     {
-     "namn": "VEMORK  G1      HYDRO",
+     "namn": "TOKKE   G4      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 99,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "VEMORK  G2      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 98,
-     "t": "2026-12-05T20:30Z"
+     "t": "2026-12-05T23:30Z"
     },
     {
-     "namn": "TOKKE   G2      HYDRO",
+     "namn": "VEMORK  G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 92,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "TOKKE   G1      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 82,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "VINJE   G3      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 80,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "VINJE   G2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 79,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "HOLEN   G3      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 71,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "SOLHOM  G2      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 70,
-     "t": "2026-12-05T20:30Z"
+     "mw": 98,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "SOLHOM  G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 70,
-     "t": "2026-12-05T20:30Z"
+     "mw": 89,
+     "t": "2026-12-05T23:30Z"
+    },
+    {
+     "namn": "TOKKE   G1      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 88,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "VINJE   G1      HYDRO",
      "kraftslag": "vattenkraft",
-     "mw": 60,
-     "t": "2026-12-05T20:30Z"
-    },
-    {
-     "namn": "TONSTAD G3      HYDRO",
-     "kraftslag": "vattenkraft",
-     "mw": 2,
-     "t": "2026-12-05T20:30Z"
+     "mw": 83,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "DUGE    G1      HYDRO",
@@ -639,6 +597,12 @@
      "kraftslag": "vattenkraft",
      "mw": 0,
      "t": "2026-12-05T00:00Z"
+    },
+    {
+     "namn": "HOLEN   G3      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T23:15Z"
     },
     {
      "namn": "HOLEN   G1      HYDRO",
@@ -657,6 +621,12 @@
      "kraftslag": "vattenkraft",
      "mw": 0,
      "t": "2026-12-05T20:15Z"
+    },
+    {
+     "namn": "SOLHOM  G2      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T22:15Z"
     },
     {
      "namn": "SONNA   G2      HYDRO",
@@ -683,6 +653,36 @@
      "t": "2026-12-05T00:00Z"
     },
     {
+     "namn": "TONSTAD G4      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T21:30Z"
+    },
+    {
+     "namn": "TONSTAD G2      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T21:00Z"
+    },
+    {
+     "namn": "TONSTAD G3      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T20:45Z"
+    },
+    {
+     "namn": "VINJE   G3      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T22:00Z"
+    },
+    {
+     "namn": "VINJE   G2      HYDRO",
+     "kraftslag": "vattenkraft",
+     "mw": 0,
+     "t": "2026-12-05T22:15Z"
+    },
+    {
      "namn": "SKJERKA G2      HYDRO",
      "kraftslag": "vattenkraft",
      "mw": 0,
@@ -698,25 +698,25 @@
   },
   "NO1": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-05T20:30Z",
+   "data_tid": "2026-12-05T23:30Z",
    "enheter": [
     {
      "namn": "VAMMA   G12     HYDRO",
      "kraftslag": "stromkraft",
-     "mw": 104,
-     "t": "2026-12-05T20:30Z"
+     "mw": 106,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "RENDAL_2G1      HYDRO",
      "kraftslag": "stromkraft",
-     "mw": 92,
-     "t": "2026-12-05T20:30Z"
+     "mw": 93,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "SOLBERG2G1      HYDRO",
      "kraftslag": "stromkraft",
-     "mw": 73,
-     "t": "2026-12-05T15:15Z"
+     "mw": 74,
+     "t": "2026-12-05T23:30Z"
     },
     {
      "namn": "VAMMA   G11     HYDRO",
