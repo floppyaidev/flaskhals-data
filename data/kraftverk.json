@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T01:03Z",
+ "uppdaterad": "2026-12-10T01:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3857,7 +3857,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-09T21:00Z",
+   "produktion_tid": "2026-12-10T00:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3868,7 +3868,7 @@
      "slut": "2026-12-19T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3343
+     "produktion_mw": 3374
     },
     {
      "namn": "Opole",
@@ -3879,7 +3879,7 @@
      "slut": "2026-12-11T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1968
+     "produktion_mw": 1809
     },
     {
      "namn": "Kozienice 2",
@@ -3890,7 +3890,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 1500
+     "produktion_mw": 897
     },
     {
      "namn": "Turów",
@@ -3901,7 +3901,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 791
+     "produktion_mw": 787
     },
     {
      "namn": "Kozienice 1",
@@ -3912,7 +3912,7 @@
      "slut": "2026-12-11T21:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1578
+     "produktion_mw": 1071
     },
     {
      "namn": "Połaniec",
@@ -3923,7 +3923,7 @@
      "slut": "2026-12-10T07:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 970
+     "produktion_mw": 601
     },
     {
      "namn": "Jaworzno 3",
@@ -3934,7 +3934,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 601
+     "produktion_mw": 393
     },
     {
      "namn": "Ostrołęka B",
@@ -3945,7 +3945,7 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 216
+     "produktion_mw": 356
     },
     {
      "namn": "Porąbka Żar",
@@ -4026,7 +4026,7 @@
      "slut": "2026-12-10T07:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 484
+     "produktion_mw": 476
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4048,7 +4048,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 577
+     "produktion_mw": 565
     },
     {
      "namn": "Rybnik",
@@ -4056,7 +4056,7 @@
      "mw": 835,
      "tillganglig_mw": 835,
      "status": "drift",
-     "produktion_mw": 480
+     "produktion_mw": 374
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4099,7 +4099,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 386
+     "produktion_mw": 363
     },
     {
      "namn": "Kraków Łęg",
@@ -4107,7 +4107,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 138
     },
     {
      "namn": "PKN Orlen",
@@ -4164,7 +4164,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 213
+     "produktion_mw": 215
     },
     {
      "namn": "Wrocław",
@@ -4178,7 +4178,8 @@
      "kraftslag": "kol",
      "mw": 208,
      "tillganglig_mw": 208,
-     "status": "drift"
+     "status": "drift",
+     "produktion_mw": 135
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4207,7 +4208,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 190
+     "produktion_mw": 188
     },
     {
      "namn": "Mondi Świecie",
@@ -4265,7 +4266,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 83
+     "produktion_mw": 52
     },
     {
      "namn": "Jaworzno 2",
@@ -4273,7 +4274,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 754
+     "produktion_mw": 781
     },
     {
      "namn": "Blachownia",
