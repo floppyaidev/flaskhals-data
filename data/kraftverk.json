@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T11:45Z",
+ "uppdaterad": "2026-12-10T12:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2277,16 +2277,6 @@
      "produktion_mw": 1
     },
     {
-     "namn": "Kosolankankaan tuulivoimapuisto",
-     "kraftslag": "vind_land",
-     "mw": 430,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T23:00Z",
-     "typ": "oplanerat",
-     "orsak": "Icing"
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2342,6 +2332,13 @@
      "kraftslag": "kol",
      "mw": 450,
      "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "Kosolankankaan tuulivoimapuisto",
+     "kraftslag": "vind_land",
+     "mw": 430,
+     "tillganglig_mw": 430,
      "status": "drift"
     },
     {
@@ -2858,16 +2855,6 @@
      "orsak": null
     },
     {
-     "namn": "Vorarlberger Illwerke AG",
-     "kraftslag": "pumpkraft",
-     "mw": 2142,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T12:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3034,6 +3021,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-10T13:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Vorarlberger Illwerke AG",
+     "kraftslag": "pumpkraft",
+     "mw": 2142,
+     "tillganglig_mw": 1846.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
