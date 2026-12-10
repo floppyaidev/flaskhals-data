@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T21:44Z",
+ "uppdaterad": "2026-12-10T22:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 5663,
+     "tillganglig_mw": 6434,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -183,27 +183,6 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Lysebotn 2",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 372,
-       "slut": "2026-12-10T22:00Z",
-       "orsak": "Change of reservoir"
-      },
-      {
-       "namn": "Sønnå",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 275,
-       "slut": "2026-12-10T22:00Z",
-       "orsak": "Stans pga DIRIS inspeksjon."
-      },
-      {
-       "namn": "Lysebotn",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 124,
-       "slut": "2026-12-10T22:00Z",
-       "orsak": "Change of reservoir"
       }
      ],
      "produktion_mw": 3077,
@@ -291,7 +270,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-05T18:30Z",
+   "produktion_tid": "2026-12-05T22:00Z",
    "alvar": [
     {
      "alv": "Kemijoki",

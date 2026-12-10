@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T21:44Z",
+ "uppdaterad": "2026-12-10T22:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1122,27 +1122,6 @@
      "produktion_mw": 184
     },
     {
-     "namn": "Lysebotn 2",
-     "kraftslag": "vattenkraft",
-     "mw": 372,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T22:00Z",
-     "typ": "planerat",
-     "orsak": "Change of reservoir"
-    },
-    {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T22:00Z",
-     "typ": "planerat",
-     "orsak": "Stans pga DIRIS inspeksjon.",
-     "produktion_mw": 0
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1151,16 +1130,6 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
-    },
-    {
-     "namn": "Lysebotn",
-     "kraftslag": "vattenkraft",
-     "mw": 124,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T22:00Z",
-     "typ": "planerat",
-     "orsak": "Change of reservoir"
     },
     {
      "namn": "Tokke",
@@ -1177,6 +1146,13 @@
      "tillganglig_mw": 379,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Lysebotn 2",
+     "kraftslag": "vattenkraft",
+     "mw": 372,
+     "tillganglig_mw": 372,
+     "status": "drift"
     },
     {
      "namn": "Saurdal Magasin",
@@ -1199,6 +1175,14 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 219
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Blåfal.V",
@@ -1339,6 +1323,13 @@
      "tillganglig_mw": 136,
      "status": "drift",
      "produktion_mw": 127
+    },
+    {
+     "namn": "Lysebotn",
+     "kraftslag": "vattenkraft",
+     "mw": 124,
+     "tillganglig_mw": 124,
+     "status": "drift"
     },
     {
      "namn": "Tjørhom",
@@ -2276,7 +2267,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-05T18:30Z",
+   "produktion_tid": "2026-12-05T22:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2303,7 +2294,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 892
     },
     {
      "namn": "Meri-Pori",
@@ -2388,7 +2379,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 160
+     "produktion_mw": 159
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2396,7 +2387,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 84
+     "produktion_mw": 83
     },
     {
      "namn": "Tahkoluoto",
@@ -2476,7 +2467,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 46
+     "produktion_mw": 47
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2594,7 +2585,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 93
     },
     {
      "namn": "Olkiluoto kt",
@@ -2609,7 +2600,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 22
+     "produktion_mw": 15
     },
     {
      "namn": "Paskoonharju",
@@ -2672,7 +2663,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-10T17:45Z",
+   "produktion_tid": "2026-12-10T20:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2688,7 +2679,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 119
+     "produktion_mw": 123
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2990,16 +2981,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "External Factors; Other"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
-     "mw": 400,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T22:00Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Voelklingen",
@@ -3362,6 +3343,13 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
+     "mw": 400,
+     "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -4048,9 +4036,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 485.0,
+     "tillganglig_mw": 490.0,
      "status": "begransad",
-     "slut": "2026-12-10T22:00Z",
+     "slut": "2026-12-10T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 451
