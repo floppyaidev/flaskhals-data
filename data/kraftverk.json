@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T05:44Z",
+ "uppdaterad": "2026-12-10T06:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2673,7 +2673,7 @@
      "mw": 270,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T23:00Z",
+     "slut": "2026-12-10T18:00Z",
      "typ": "oplanerat",
      "orsak": "Leakage in the boiler Auvere primary superheater"
     },
@@ -3008,12 +3008,42 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Koepchenwerk",
+     "kraftslag": "pumpkraft",
+     "mw": 162,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T09:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
      "tillganglig_mw": 1846.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "KW Schwarze Pumpe",
+     "kraftslag": "brunkol",
+     "mw": 1510,
+     "tillganglig_mw": 604.0,
+     "status": "begransad",
+     "slut": "2026-12-10T09:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3069,13 +3099,6 @@
      "kraftslag": "brunkol",
      "mw": 1782,
      "tillganglig_mw": 1782,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Schwarze Pumpe",
-     "kraftslag": "brunkol",
-     "mw": 1510,
-     "tillganglig_mw": 1510,
      "status": "drift"
     },
     {
@@ -3387,13 +3410,6 @@
      "status": "drift"
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift"
-    },
-    {
      "namn": "PSW Hohenwarte II",
      "kraftslag": "pumpkraft",
      "mw": 320,
@@ -3655,13 +3671,6 @@
     {
      "namn": "HKW Halle Dieselstraße",
      "kraftslag": "gas",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift"
-    },
-    {
-     "namn": "Koepchenwerk",
-     "kraftslag": "pumpkraft",
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
