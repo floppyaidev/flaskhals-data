@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-10T00:44Z",
+ "uppdaterad": "2026-12-10T01:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-04T22:00Z",
+   "produktion_tid": "2026-12-05T01:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 91
+     "produktion_mw": 82
     },
     {
      "namn": "Harsprånget",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 168
+     "produktion_mw": 161
     },
     {
      "namn": "MarkbygdenETT",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 142
+     "produktion_mw": 136
     },
     {
      "namn": "Djupdal",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 70
+     "produktion_mw": 53
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 100
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 38
+     "produktion_mw": 36
     },
     {
      "namn": "Gråberget",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 50
+     "produktion_mw": 0
     },
     {
      "namn": "Seitevare",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-04T22:00Z",
+   "produktion_tid": "2026-12-05T01:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 208
+     "produktion_mw": 91
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -615,7 +615,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-04T22:00Z",
+   "produktion_tid": "2026-12-05T01:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -658,7 +658,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 403
+     "produktion_mw": 395
     },
     {
      "namn": "Forsmark block 1",
@@ -666,7 +666,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1107
+     "produktion_mw": 1108
     },
     {
      "namn": "Värtaverket",
@@ -682,7 +682,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 7
+     "produktion_mw": 80
     },
     {
      "namn": "Stenungsund B3",
@@ -704,7 +704,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 35
+     "produktion_mw": 36
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -831,7 +831,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-04T22:00Z",
+   "produktion_tid": "2026-12-05T01:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
@@ -842,7 +842,7 @@
      "slut": "2026-12-11T11:30Z",
      "typ": "planerat",
      "orsak": "Cleaning of air preheaters.",
-     "produktion_mw": 244
+     "produktion_mw": 46
     },
     {
      "namn": "Öresundsverket CHP",
@@ -3920,9 +3920,9 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "slut": "2026-12-10T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
      "produktion_mw": 970
     },
     {
@@ -4003,9 +4003,9 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
+     "slut": "2026-12-10T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
     },
     {
      "namn": "EC Żerań",
