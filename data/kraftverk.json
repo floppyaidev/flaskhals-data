@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T15:45Z",
+ "uppdaterad": "2026-12-10T16:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2856,16 +2856,6 @@
      "orsak": null
     },
     {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T18:23Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3080,6 +3070,13 @@
      "kraftslag": "brunkol",
      "mw": 2470,
      "tillganglig_mw": 2470,
+     "status": "drift"
+    },
+    {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 2011,
      "status": "drift"
     },
     {
