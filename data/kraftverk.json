@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T19:45Z",
+ "uppdaterad": "2026-12-10T20:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3012,6 +3012,16 @@
      "orsak": null
     },
     {
+     "namn": "GuD 50",
+     "kraftslag": "gas",
+     "mw": 150,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-11T17:41Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3028,6 +3038,16 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-13T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3178,13 +3198,6 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
@@ -3675,13 +3688,6 @@
     },
     {
      "namn": "GuD 40",
-     "kraftslag": "gas",
-     "mw": 150,
-     "tillganglig_mw": 150,
-     "status": "drift"
-    },
-    {
-     "namn": "GuD 50",
      "kraftslag": "gas",
      "mw": 150,
      "tillganglig_mw": 150,
@@ -4508,7 +4514,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-08T22:45Z",
+   "produktion_tid": "2026-12-09T22:30Z",
    "verk": [
     {
      "namn": "Velsen",
@@ -4626,7 +4632,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 908
+     "produktion_mw": 598
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4685,7 +4691,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 471
+     "produktion_mw": 463
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4700,7 +4706,7 @@
      "mw": 443,
      "tillganglig_mw": 443,
      "status": "drift",
-     "produktion_mw": 436
+     "produktion_mw": 409
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4743,7 +4749,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 362
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 5",
@@ -4751,7 +4757,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 368
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 4",
@@ -4759,7 +4765,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 365
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 3",
@@ -4767,7 +4773,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 365
+     "produktion_mw": 0
     },
     {
      "namn": "Delesto 2",
@@ -4783,7 +4789,7 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift",
-     "produktion_mw": 209
+     "produktion_mw": 190
     },
     {
      "namn": "Merwedekanaal 12",
@@ -4791,7 +4797,7 @@
      "mw": 225,
      "tillganglig_mw": 225,
      "status": "drift",
-     "produktion_mw": 146
+     "produktion_mw": 0
     },
     {
      "namn": "RoCa",
@@ -4842,7 +4848,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 102
     },
     {
      "namn": "PERGEN 2",
@@ -4850,7 +4856,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 110
     },
     {
      "namn": "Prinses Alexia Windpark",
