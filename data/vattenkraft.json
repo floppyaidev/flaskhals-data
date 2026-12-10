@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-10T06:44Z",
+ "uppdaterad": "2026-12-10T07:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-05T04:00Z",
+   "produktion_tid": "2026-12-05T07:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 1279,
+     "produktion_mw": 1482,
      "med_produktion": 9
     },
     {
@@ -34,7 +34,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-05T04:00Z",
+   "produktion_tid": "2026-12-05T07:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -50,7 +50,7 @@
        "orsak": "Grid maintenance"
       }
      ],
-     "produktion_mw": 92,
+     "produktion_mw": 269,
      "med_produktion": 1
     },
     {
@@ -101,7 +101,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-05T04:00Z",
+   "produktion_tid": "2026-12-05T07:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -109,7 +109,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 54,
+     "produktion_mw": 0,
      "med_produktion": 1
     },
     {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6159,
+     "tillganglig_mw": 5957,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -190,6 +190,13 @@
        "nominell_mw": 275,
        "slut": "2026-12-10T22:00Z",
        "orsak": "Stans pga DIRIS inspeksjon."
+      },
+      {
+       "namn": "Duge",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 202,
+       "slut": "2026-12-10T11:00Z",
+       "orsak": "Refilling transformator oil"
       }
      ],
      "produktion_mw": 2510,
@@ -342,7 +349,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4966.0,
+     "tillganglig_mw": 4846.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -391,6 +398,13 @@
        "tillganglig_mw": 0.0,
        "nominell_mw": 162,
        "slut": "2026-12-10T09:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Geesthacht",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 120,
+       "slut": "2026-12-10T13:00Z",
        "orsak": null
       }
      ],
