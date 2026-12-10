@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T14:44Z",
+ "uppdaterad": "2026-12-10T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4589,16 +4589,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 869.0,
-     "status": "begransad",
-     "slut": "2026-12-10T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4610,6 +4600,13 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
+     "status": "drift"
+    },
+    {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
