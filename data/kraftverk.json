@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T04:44Z",
+ "uppdaterad": "2026-12-10T05:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3008,32 +3008,12 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-10T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
      "tillganglig_mw": 1846.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Datteln",
-     "kraftslag": "kol",
-     "mw": 1052,
-     "tillganglig_mw": 930.0,
-     "status": "begransad",
-     "slut": "2026-12-10T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3103,6 +3083,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Datteln",
+     "kraftslag": "kol",
+     "mw": 1052,
+     "tillganglig_mw": 1052,
      "status": "drift"
     },
     {
@@ -3785,6 +3772,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -3998,6 +3992,17 @@
      "orsak": "Short-term planned outage"
     },
     {
+     "namn": "EC Wrotków",
+     "kraftslag": "gas",
+     "mw": 226,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T11:00Z",
+     "typ": "planerat",
+     "orsak": "Unplanned outage",
+     "produktion_mw": 214
+    },
+    {
      "namn": "Połaniec 2-Pasywna",
      "kraftslag": "biobransle",
      "mw": 208,
@@ -4157,14 +4162,6 @@
      "mw": 239,
      "tillganglig_mw": 239,
      "status": "drift"
-    },
-    {
-     "namn": "EC Wrotków",
-     "kraftslag": "gas",
-     "mw": 226,
-     "tillganglig_mw": 226,
-     "status": "drift",
-     "produktion_mw": 214
     },
     {
      "namn": "Wrocław",
