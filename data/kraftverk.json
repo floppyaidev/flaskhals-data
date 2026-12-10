@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T07:43Z",
+ "uppdaterad": "2026-12-10T08:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1853,7 +1853,7 @@
      "mw": 630,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-10T15:00Z",
+     "slut": "2026-12-10T20:00Z",
      "typ": "oplanerat",
      "orsak": "Failed start"
     },
@@ -2720,7 +2720,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-08T21:00Z",
+   "produktion_tid": "2026-12-09T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -2861,6 +2861,16 @@
      "orsak": null
     },
     {
+     "namn": "Vorarlberger Illwerke AG",
+     "kraftslag": "pumpkraft",
+     "mw": 2142,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T11:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -2886,7 +2896,7 @@
      "mw": 1753,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-10T10:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3041,16 +3051,6 @@
      "orsak": null
     },
     {
-     "namn": "Vorarlberger Illwerke AG",
-     "kraftslag": "pumpkraft",
-     "mw": 2142,
-     "tillganglig_mw": 1846.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Schwarze Pumpe",
      "kraftslag": "brunkol",
      "mw": 1510,
@@ -3094,10 +3094,10 @@
      "namn": "Amrumbank West",
      "kraftslag": "vind_hav",
      "mw": 301,
-     "tillganglig_mw": 145.14,
+     "tillganglig_mw": 147.03,
      "status": "begransad",
      "slut": "2026-12-16T19:00Z",
-     "typ": "planerat",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -4568,6 +4568,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Maastroom Energie CV",
+     "kraftslag": "gas",
+     "mw": 426,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-10T22:59Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 6",
      "kraftslag": "gas",
      "mw": 360,
@@ -4588,6 +4598,16 @@
      "typ": "planerat",
      "orsak": null,
      "produktion_mw": 0
+    },
+    {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 414.0,
+     "status": "begransad",
+     "slut": "2026-12-15T16:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Eemshaven",
@@ -4662,13 +4682,6 @@
      "status": "drift"
     },
     {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 600,
-     "status": "drift"
-    },
-    {
      "namn": "Borssele 30",
      "kraftslag": "karnkraft",
      "mw": 485,
@@ -4711,13 +4724,6 @@
      "kraftslag": "gas",
      "mw": 435,
      "tillganglig_mw": 435,
-     "status": "drift"
-    },
-    {
-     "namn": "Maastroom Energie CV",
-     "kraftslag": "gas",
-     "mw": 426,
-     "tillganglig_mw": 426,
      "status": "drift"
     },
     {
