@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T14:45Z",
+ "uppdaterad": "2026-12-11T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1648,16 +1648,6 @@
    "produktion_tid": "2026-12-06T14:45Z",
    "verk": [
     {
-     "namn": "Svartisen",
-     "kraftslag": "vattenkraft",
-     "mw": 628,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T23:00Z",
-     "typ": "oplanerat",
-     "orsak": "Earth fault on 22kV side"
-    },
-    {
      "namn": "Rana",
      "kraftslag": "vattenkraft",
      "mw": 527,
@@ -1678,6 +1668,13 @@
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
      "produktion_mw": 3
+    },
+    {
+     "namn": "Svartisen",
+     "kraftslag": "vattenkraft",
+     "mw": 628,
+     "tillganglig_mw": 628,
+     "status": "drift"
     },
     {
      "namn": "Øyfjellet Vindkraftverk",
@@ -1849,11 +1846,8 @@
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T17:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failed start"
+     "tillganglig_mw": 630,
+     "status": "drift"
     },
     {
      "namn": "Lang Sima",
@@ -2920,16 +2914,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Kraftwerk Lausward",
-     "kraftslag": "gas",
-     "mw": 845,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3157,6 +3141,13 @@
      "kraftslag": "gas",
      "mw": 850,
      "tillganglig_mw": 850,
+     "status": "drift"
+    },
+    {
+     "namn": "Kraftwerk Lausward",
+     "kraftslag": "gas",
+     "mw": 845,
+     "tillganglig_mw": 845,
      "status": "drift"
     },
     {

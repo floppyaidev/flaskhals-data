@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T14:45Z",
+ "uppdaterad": "2026-12-11T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -211,15 +211,8 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2257,
+     "tillganglig_mw": 2885,
      "avbrott": [
-      {
-       "namn": "Svartisen",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 628,
-       "slut": "2026-12-12T23:00Z",
-       "orsak": "Earth fault on 22kV side"
-      },
       {
        "namn": "Rana",
        "tillganglig_mw": 0.0,
@@ -247,7 +240,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5052,
+     "tillganglig_mw": 5682,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -255,13 +248,6 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
-      },
-      {
-       "namn": "Sy Sima",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 630,
-       "slut": "2026-12-11T17:00Z",
-       "orsak": "Failed start"
       }
      ],
      "produktion_mw": 1830,
