@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T02:14Z",
+ "uppdaterad": "2026-12-11T02:28Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3003,6 +3003,16 @@
      "orsak": "External Factors"
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-11T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "GuD 50",
      "kraftslag": "gas",
      "mw": 150,
@@ -3402,13 +3412,6 @@
      "kraftslag": "vind_hav",
      "mw": 332,
      "tillganglig_mw": 332,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
