@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T22:43Z",
+ "uppdaterad": "2026-12-11T23:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,16 +234,6 @@
      "produktion_mw": 132
     },
     {
-     "namn": "Åndberg",
-     "kraftslag": "vind_land",
-     "mw": 286,
-     "tillganglig_mw": 186.0,
-     "status": "begransad",
-     "slut": "2026-12-12T09:00Z",
-     "typ": "oplanerat",
-     "orsak": "Technical unavailability due to weather"
-    },
-    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -262,6 +252,13 @@
      "kraftslag": "vind_land",
      "mw": 288,
      "tillganglig_mw": 288,
+     "status": "drift"
+    },
+    {
+     "namn": "Åndberg",
+     "kraftslag": "vind_land",
+     "mw": 286,
+     "tillganglig_mw": 286,
      "status": "drift"
     },
     {
@@ -2047,7 +2044,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-10T19:15Z",
+   "produktion_tid": "2026-12-10T22:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2058,7 +2055,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 177
+     "produktion_mw": 178
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2084,7 +2081,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 262
+     "produktion_mw": 263
     },
     {
      "namn": "Fynsvaerket",
@@ -2092,7 +2089,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 176
     },
     {
      "namn": "Horns Rev C",
@@ -2122,7 +2119,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 195
+     "produktion_mw": 191
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2138,7 +2135,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 181
     },
     {
      "namn": "Solar Park Holsted",
@@ -2154,7 +2151,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 166
+     "produktion_mw": 164
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2170,7 +2167,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 152
+     "produktion_mw": 124
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2183,7 +2180,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-10T19:15Z",
+   "produktion_tid": "2026-12-10T22:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2202,7 +2199,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 483
+     "produktion_mw": 478
     },
     {
      "namn": "Asnaesvaerket",
@@ -2232,7 +2229,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 42
+     "produktion_mw": 81
     },
     {
      "namn": "Roedsand 1",
@@ -2240,7 +2237,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 25
+     "produktion_mw": 19
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2261,7 +2258,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-06T19:30Z",
+   "produktion_tid": "2026-12-06T23:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2304,7 +2301,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 503
+     "produktion_mw": 504
     },
     {
      "namn": "Loviisa 2",
@@ -2373,7 +2370,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 168
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2381,7 +2378,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 119
+     "produktion_mw": 127
     },
     {
      "namn": "Tahkoluoto",
@@ -2461,7 +2458,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 46
+     "produktion_mw": 47
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2579,7 +2576,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 87
     },
     {
      "namn": "Olkiluoto kt",
@@ -2594,7 +2591,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 20
+     "produktion_mw": 27
     },
     {
      "namn": "Paskoonharju",
@@ -2617,7 +2614,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 35
     },
     {
      "namn": "Metsälä",
@@ -2657,7 +2654,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-11T18:45Z",
+   "produktion_tid": "2026-12-11T21:30Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2665,7 +2662,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 154
+     "produktion_mw": 145
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2673,7 +2670,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 164
+     "produktion_mw": 152
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2927,6 +2924,16 @@
      "orsak": "External Factors"
     },
     {
+     "namn": "Huckingen (HKM)",
+     "kraftslag": "kolgas",
+     "mw": 600,
+     "tillganglig_mw": 3.0,
+     "status": "still",
+     "slut": "2026-12-30T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -2964,26 +2971,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3251,13 +3238,6 @@
      "status": "drift"
     },
     {
-     "namn": "Huckingen (HKM)",
-     "kraftslag": "kolgas",
-     "mw": 600,
-     "tillganglig_mw": 600,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3370,6 +3350,13 @@
      "status": "drift"
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
+     "status": "drift"
+    },
+    {
      "namn": "Arkona",
      "kraftslag": "vind_hav",
      "mw": 378,
@@ -3423,6 +3410,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3924,6 +3918,16 @@
      "produktion_mw": 530
     },
     {
+     "namn": "Elektrownia Gryfino",
+     "kraftslag": "gas",
+     "mw": 1340,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-13T11:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
      "namn": "Jaworzno 3",
      "kraftslag": "kol",
      "mw": 1258,
@@ -3933,6 +3937,17 @@
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
      "produktion_mw": 334
+    },
+    {
+     "namn": "Łaziska 3",
+     "kraftslag": "kol",
+     "mw": 849,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-13T23:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage",
+     "produktion_mw": 568
     },
     {
      "namn": "Rybnik",
@@ -4030,19 +4045,12 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 490.0,
+     "tillganglig_mw": 495.0,
      "status": "begransad",
-     "slut": "2026-12-11T23:00Z",
+     "slut": "2026-12-12T08:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 466
-    },
-    {
-     "namn": "Elektrownia Gryfino",
-     "kraftslag": "gas",
-     "mw": 1340,
-     "tillganglig_mw": 1340,
-     "status": "drift"
     },
     {
      "namn": "Baltic Power",
@@ -4050,14 +4058,6 @@
      "mw": 1140,
      "tillganglig_mw": 1140,
      "status": "drift"
-    },
-    {
-     "namn": "Łaziska 3",
-     "kraftslag": "kol",
-     "mw": 849,
-     "tillganglig_mw": 849,
-     "status": "drift",
-     "produktion_mw": 568
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4581,6 +4581,16 @@
      "produktion_mw": 162
     },
     {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4793,13 +4803,6 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 220,
-     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
