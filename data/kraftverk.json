@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T15:44Z",
+ "uppdaterad": "2026-12-11T16:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3074,6 +3074,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-14T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3568,13 +3578,6 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
