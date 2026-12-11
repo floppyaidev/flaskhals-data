@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-11T01:14Z",
+ "uppdaterad": "2026-12-11T01:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-05T22:00Z",
+   "produktion_tid": "2026-12-06T01:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 40
+     "produktion_mw": 0
     },
     {
      "namn": "Porjus",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 85
+     "produktion_mw": 6
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 83
+     "produktion_mw": 85
     },
     {
      "namn": "Gråberget",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-05T22:00Z",
+   "produktion_tid": "2026-12-06T01:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 182
+     "produktion_mw": 104
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -622,7 +622,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-05T22:00Z",
+   "produktion_tid": "2026-12-06T01:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -673,7 +673,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1110
+     "produktion_mw": 1109
     },
     {
      "namn": "Värtaverket",
@@ -689,7 +689,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 161
+     "produktion_mw": 166
     },
     {
      "namn": "Stenungsund B3",
@@ -711,7 +711,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 37
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -838,7 +838,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-05T22:00Z",
+   "produktion_tid": "2026-12-06T01:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
@@ -849,7 +849,7 @@
      "slut": "2026-12-11T11:30Z",
      "typ": "planerat",
      "orsak": "Cleaning of air preheaters.",
-     "produktion_mw": 314
+     "produktion_mw": 309
     },
     {
      "namn": "Öresundsverket CHP",
@@ -2913,16 +2913,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T01:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Kraftwerk Lausward",
      "kraftslag": "gas",
      "mw": 845,
@@ -3127,6 +3117,13 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
+     "mw": 900,
+     "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
