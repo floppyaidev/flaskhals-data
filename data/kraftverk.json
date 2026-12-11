@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-11T10:29Z",
+ "uppdaterad": "2026-12-11T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-06T07:00Z",
+   "produktion_tid": "2026-12-06T10:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 116
+     "produktion_mw": 121
     },
     {
      "namn": "Harsprånget",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 94
+     "produktion_mw": 101
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 83
+     "produktion_mw": 55
     },
     {
      "namn": "Gråberget",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-06T07:00Z",
+   "produktion_tid": "2026-12-06T10:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 105
+     "produktion_mw": 116
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -622,7 +622,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-06T07:00Z",
+   "produktion_tid": "2026-12-06T10:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -657,7 +657,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1227
+     "produktion_mw": 1226
     },
     {
      "namn": "Forsmark block 2",
@@ -673,7 +673,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1109
+     "produktion_mw": 1108
     },
     {
      "namn": "Värtaverket",
@@ -689,7 +689,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 95
+     "produktion_mw": 73
     },
     {
      "namn": "Stenungsund B3",
@@ -838,7 +838,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-06T07:00Z",
+   "produktion_tid": "2026-12-06T10:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
