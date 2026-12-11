@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T03:29Z",
+ "uppdaterad": "2026-12-11T03:43Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2993,16 +2993,6 @@
      "orsak": null
     },
     {
-     "namn": "Huntorf",
-     "kraftslag": "gas",
-     "mw": 321,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T03:30Z",
-     "typ": "oplanerat",
-     "orsak": "External Factors"
-    },
-    {
      "namn": "RUHRORT-KW",
      "kraftslag": "kolgas",
      "mw": 320,
@@ -3412,6 +3402,13 @@
      "kraftslag": "vind_hav",
      "mw": 332,
      "tillganglig_mw": 332,
+     "status": "drift"
+    },
+    {
+     "namn": "Huntorf",
+     "kraftslag": "gas",
+     "mw": 321,
+     "tillganglig_mw": 321,
      "status": "drift"
     },
     {
