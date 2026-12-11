@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T10:03Z",
+ "uppdaterad": "2026-12-11T10:18Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -15,9 +15,9 @@
  "land_tid": {
   "SE": "2026-12-11T07:44Z",
   "NO": "2026-12-11T08:44Z",
-  "DK": "2026-12-11T07:04Z",
-  "FI": "2026-12-11T07:14Z",
-  "EE": "2026-12-11T07:14Z",
+  "DK": "2026-12-11T10:17Z",
+  "FI": "2026-12-11T10:18Z",
+  "EE": "2026-12-11T10:18Z",
   "LV": "2026-12-11T08:44Z",
   "LT": "2026-12-11T08:04Z",
   "PL": "2026-12-11T08:14Z",
@@ -728,53 +728,53 @@
   },
   "DK2": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-10T06:45Z",
+   "data_tid": "2026-12-10T09:45Z",
    "enheter": [
-    {
-     "namn": "Avedoerevaerket 2",
-     "kraftslag": "gas",
-     "mw": 220,
-     "t": "2026-12-10T06:45Z"
-    },
     {
      "namn": "Avedoerevaerket 1",
      "kraftslag": "gas",
-     "mw": 215,
-     "t": "2026-12-10T06:45Z"
+     "mw": 206,
+     "t": "2026-12-10T09:45Z"
     },
     {
-     "namn": "Roedsand 2",
-     "kraftslag": "vind_hav",
-     "mw": 151,
-     "t": "2026-12-10T06:45Z"
+     "namn": "Avedoerevaerket 2",
+     "kraftslag": "gas",
+     "mw": 166,
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Amagervaerket 4",
      "kraftslag": "biobransle",
      "mw": 147,
-     "t": "2026-12-10T06:45Z"
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Roedsand 2",
+     "kraftslag": "vind_hav",
+     "mw": 71,
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Roedsand 1",
      "kraftslag": "vind_hav",
-     "mw": 134,
-     "t": "2026-12-10T06:45Z"
+     "mw": 36,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Solar Park Vedde",
+     "kraftslag": "sol",
+     "mw": 4,
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Kyndbyvaerket 21",
      "kraftslag": "olja",
      "mw": 1,
-     "t": "2026-12-10T06:00Z"
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Kyndbyvaerket 22",
      "kraftslag": "olja",
-     "mw": 0,
-     "t": "2026-12-10T00:00Z"
-    },
-    {
-     "namn": "Solar Park Vedde",
-     "kraftslag": "sol",
      "mw": 0,
      "t": "2026-12-10T00:00Z"
     },
@@ -788,83 +788,83 @@
   },
   "DK1": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-10T06:45Z",
+   "data_tid": "2026-12-10T09:45Z",
    "enheter": [
     {
      "namn": "Studstrupvaerket 3",
      "kraftslag": "kol",
-     "mw": 268,
-     "t": "2026-12-10T06:45Z"
+     "mw": 267,
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Nordjyllandsvaerket 3",
      "kraftslag": "kol",
      "mw": 178,
-     "t": "2026-12-10T06:45Z"
-    },
-    {
-     "namn": "Vesterhav Nord",
-     "kraftslag": "vind_hav",
-     "mw": 135,
-     "t": "2026-12-10T06:45Z"
-    },
-    {
-     "namn": "Vesterhav Syd",
-     "kraftslag": "vind_hav",
-     "mw": 85,
-     "t": "2026-12-10T06:45Z"
-    },
-    {
-     "namn": "Horns Rev B",
-     "kraftslag": "vind_hav",
-     "mw": 80,
-     "t": "2026-12-10T06:45Z"
-    },
-    {
-     "namn": "Horns Rev A",
-     "kraftslag": "vind_hav",
-     "mw": 60,
-     "t": "2026-12-10T06:45Z"
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Skaerbaekvaerket 3",
      "kraftslag": "gas",
      "mw": 57,
-     "t": "2026-12-10T06:45Z"
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Vesterhav Syd",
+     "kraftslag": "vind_hav",
+     "mw": 23,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Vesterhav Nord",
+     "kraftslag": "vind_hav",
+     "mw": 20,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Solar Park Viuf and Håstrup",
+     "kraftslag": "sol",
+     "mw": 9,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Solar Park Kassoe",
+     "kraftslag": "sol",
+     "mw": 6,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Solar Park Gedmosen",
+     "kraftslag": "sol",
+     "mw": 6,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Solar Park Holsted",
+     "kraftslag": "sol",
+     "mw": 2,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Horns Rev A",
+     "kraftslag": "vind_hav",
+     "mw": 1,
+     "t": "2026-12-10T09:45Z"
+    },
+    {
+     "namn": "Horns Rev B",
+     "kraftslag": "vind_hav",
+     "mw": 1,
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Fynsvaerket 7",
      "kraftslag": "kol",
      "mw": 0,
-     "t": "2026-12-10T06:45Z"
+     "t": "2026-12-10T09:45Z"
     },
     {
      "namn": "Silkeborgvaerket",
      "kraftslag": "gas",
-     "mw": 0,
-     "t": "2026-12-10T00:00Z"
-    },
-    {
-     "namn": "Solar Park Kassoe",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-10T00:00Z"
-    },
-    {
-     "namn": "Solar Park Gedmosen",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-10T00:00Z"
-    },
-    {
-     "namn": "Solar Park Holsted",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-10T00:00Z"
-    },
-    {
-     "namn": "Solar Park Viuf and Håstrup",
-     "kraftslag": "sol",
      "mw": 0,
      "t": "2026-12-10T00:00Z"
     }
@@ -872,91 +872,91 @@
   },
   "FI": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-06T07:00Z",
+   "data_tid": "2026-12-06T10:15Z",
    "enheter": [
     {
      "namn": "Olkiluoto 1 B1",
      "kraftslag": "karnkraft",
      "mw": 893,
-     "t": "2026-12-06T06:45Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Olkiluoto 2 B2",
      "kraftslag": "karnkraft",
      "mw": 741,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Loviisa 2 G21",
      "kraftslag": "karnkraft",
      "mw": 258,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Loviisa 2 G22",
      "kraftslag": "karnkraft",
      "mw": 255,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:00Z"
     },
     {
      "namn": "Loviisa 1 G11",
      "kraftslag": "karnkraft",
-     "mw": 252,
-     "t": "2026-12-06T07:00Z"
+     "mw": 253,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Loviisa 1 G12",
      "kraftslag": "karnkraft",
      "mw": 251,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Äänekoski G1",
      "kraftslag": "biobransle",
-     "mw": 174,
-     "t": "2026-12-06T07:00Z"
+     "mw": 169,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Alholmens B2",
      "kraftslag": "torv",
      "mw": 101,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Raahen Voima",
      "kraftslag": "ovrigt",
-     "mw": 91,
-     "t": "2026-12-06T07:00Z"
+     "mw": 94,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Metsä Fibre Kemi G1",
      "kraftslag": "biobransle",
-     "mw": 81,
-     "t": "2026-12-06T07:00Z"
+     "mw": 83,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Keljonlahti B1",
      "kraftslag": "torv",
-     "mw": 45,
-     "t": "2026-12-06T07:00Z"
+     "mw": 46,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Toppila B2",
      "kraftslag": "torv",
      "mw": 36,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Kaukaan Voima G10",
      "kraftslag": "biobransle",
-     "mw": 26,
-     "t": "2026-12-06T07:00Z"
+     "mw": 23,
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Kymijärvi B1",
      "kraftslag": "kol",
      "mw": 4,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Meri-Pori B1",
@@ -968,7 +968,7 @@
      "namn": "Vuosaari VuB6",
      "kraftslag": "gas",
      "mw": 1,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Naantali B4",
@@ -980,7 +980,7 @@
      "namn": "Forssa GT1",
      "kraftslag": "olja",
      "mw": 0,
-     "t": "2026-12-06T00:00Z"
+     "t": "2026-12-06T07:45Z"
     },
     {
      "namn": "Forssa GT2",
@@ -1040,7 +1040,7 @@
      "namn": "Vuosaari VuB5",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-06T07:00Z"
+     "t": "2026-12-06T10:15Z"
     },
     {
      "namn": "Olkiluoto 3 B3",
@@ -1052,25 +1052,25 @@
   },
   "EE": {
    "lag_dagar": 0,
-   "data_tid": "2026-12-11T06:45Z",
+   "data_tid": "2026-12-11T09:45Z",
    "enheter": [
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
-     "mw": 238,
-     "t": "2026-12-11T06:45Z"
+     "mw": 259,
+     "t": "2026-12-11T09:45Z"
     },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 157,
-     "t": "2026-12-11T06:45Z"
+     "mw": 170,
+     "t": "2026-12-11T09:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG8",
      "kraftslag": "oljeskiffer",
-     "mw": 149,
-     "t": "2026-12-11T06:45Z"
+     "mw": 158,
+     "t": "2026-12-11T09:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG3",
