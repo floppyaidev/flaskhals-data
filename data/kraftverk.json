@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-11T07:28Z",
+ "uppdaterad": "2026-12-11T07:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-06T04:00Z",
+   "produktion_tid": "2026-12-06T07:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 116
     },
     {
      "namn": "Harsprånget",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 89
+     "produktion_mw": 94
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 66
+     "produktion_mw": 83
     },
     {
      "namn": "Gråberget",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-06T04:00Z",
+   "produktion_tid": "2026-12-06T07:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 104
+     "produktion_mw": 105
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -622,7 +622,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-06T04:00Z",
+   "produktion_tid": "2026-12-06T07:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -689,7 +689,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 3
+     "produktion_mw": 95
     },
     {
      "namn": "Stenungsund B3",
@@ -711,7 +711,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 37
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -838,7 +838,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-06T04:00Z",
+   "produktion_tid": "2026-12-06T07:00Z",
    "verk": [
     {
      "namn": "Karlshamn",
