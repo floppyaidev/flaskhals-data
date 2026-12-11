@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-11T13:44Z",
+ "uppdaterad": "2026-12-11T14:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-06T10:00Z",
+   "produktion_tid": "2026-12-06T14:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 277,
+     "produktion_mw": 243,
      "med_produktion": 9
     },
     {
@@ -34,7 +34,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-06T10:00Z",
+   "produktion_tid": "2026-12-06T14:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -50,7 +50,7 @@
        "orsak": "Grid maintenance"
       }
      ],
-     "produktion_mw": 116,
+     "produktion_mw": 170,
      "med_produktion": 1
     },
     {
@@ -101,7 +101,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-06T10:00Z",
+   "produktion_tid": "2026-12-06T14:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -109,7 +109,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 73,
+     "produktion_mw": 286,
      "med_produktion": 1
     },
     {
@@ -161,13 +161,13 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6331.0,
+     "tillganglig_mw": 6434,
      "avbrott": [
       {
        "namn": "Kvilldal",
        "tillganglig_mw": 0.0,
        "nominell_mw": 1240,
-       "slut": "2026-12-18T14:00Z",
+       "slut": "2026-12-17T14:00Z",
        "orsak": "Repair fine water leak"
       },
       {
@@ -183,13 +183,6 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Skjerka",
-       "tillganglig_mw": 104.0,
-       "nominell_mw": 207,
-       "slut": "2026-12-11T14:00Z",
-       "orsak": "Fault turbinregulator"
       }
      ],
      "produktion_mw": 3160,
