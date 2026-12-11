@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T09:45Z",
+ "uppdaterad": "2026-12-11T10:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1659,7 +1659,7 @@
      "mw": 628,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-11T22:59Z",
+     "slut": "2026-12-12T23:00Z",
      "typ": "oplanerat",
      "orsak": "Earth fault on 22kV side"
     },
@@ -3016,6 +3016,16 @@
      "orsak": null
     },
     {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3032,6 +3042,16 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-13T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 75.0,
+     "status": "begransad",
+     "slut": "2026-12-14T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3062,6 +3082,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 50.0,
+     "status": "begransad",
+     "slut": "2026-12-14T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3237,13 +3267,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 607,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3311,13 +3334,6 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -3794,13 +3810,6 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 111,
      "status": "drift"
     },
     {
@@ -4584,6 +4593,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 450.0,
+     "status": "begransad",
+     "slut": "2026-12-15T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4653,13 +4672,6 @@
      "kraftslag": "biobransle",
      "mw": 631,
      "tillganglig_mw": 631,
-     "status": "drift"
-    },
-    {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
