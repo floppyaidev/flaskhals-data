@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T08:29Z",
+ "uppdaterad": "2026-12-11T08:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -942,7 +942,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-06T05:30Z",
+   "produktion_tid": "2026-12-06T08:30Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -953,7 +953,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 93
+     "produktion_mw": 94
     },
     {
      "namn": "Nedre Vinstra",
@@ -1024,7 +1024,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 90
+     "produktion_mw": 87
     },
     {
      "namn": "Solberg2",
@@ -1086,7 +1086,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-06T05:30Z",
+   "produktion_tid": "2026-12-06T08:30Z",
    "verk": [
     {
      "namn": "Kvilldal",
@@ -1097,7 +1097,7 @@
      "slut": "2026-12-18T14:00Z",
      "typ": "planerat",
      "orsak": "Repair fine water leak",
-     "produktion_mw": 596
+     "produktion_mw": 852
     },
     {
      "namn": "Tonstad",
@@ -1108,7 +1108,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 244
+     "produktion_mw": 256
     },
     {
      "namn": "Holen",
@@ -1119,7 +1119,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 113
+     "produktion_mw": 185
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1137,7 +1137,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 375
+     "produktion_mw": 272
     },
     {
      "namn": "Brokke",
@@ -1174,7 +1174,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 10
+     "produktion_mw": 248
     },
     {
      "namn": "Sønnå",
@@ -1197,7 +1197,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 194
+     "produktion_mw": 195
     },
     {
      "namn": "Oksla",
@@ -1205,7 +1205,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 202
+     "produktion_mw": 203
     },
     {
      "namn": "Solhom",
@@ -1213,7 +1213,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 75
+     "produktion_mw": 76
     },
     {
      "namn": "Skjerka",
@@ -1229,7 +1229,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 197
+     "produktion_mw": 196
     },
     {
      "namn": "Duge",
@@ -1322,7 +1322,7 @@
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift",
-     "produktion_mw": 118
+     "produktion_mw": 120
     },
     {
      "namn": "Lysebotn",
@@ -1648,7 +1648,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-06T05:30Z",
+   "produktion_tid": "2026-12-06T08:30Z",
    "verk": [
     {
      "namn": "Svartisen",
@@ -1669,7 +1669,7 @@
      "slut": "2027-01-18T22:59Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 101
+     "produktion_mw": 102
     },
     {
      "namn": "Kobbelv",
@@ -1702,7 +1702,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 29
+     "produktion_mw": 70
     },
     {
      "namn": "Melkøya",
@@ -1717,7 +1717,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 96
     },
     {
      "namn": "Øvre Røssåga",
@@ -1835,7 +1835,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-06T05:30Z",
+   "produktion_tid": "2026-12-06T08:30Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1846,7 +1846,7 @@
      "slut": "2027-03-08T14:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 57
+     "produktion_mw": 99
     },
     {
      "namn": "Sy Sima",
@@ -1871,7 +1871,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 373
+     "produktion_mw": 374
     },
     {
      "namn": "Evanger",
@@ -1879,7 +1879,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 219
+     "produktion_mw": 255
     },
     {
      "namn": "Jostedal",
@@ -1887,7 +1887,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 235
+     "produktion_mw": 246
     },
     {
      "namn": "Aurland3",
@@ -1895,7 +1895,7 @@
      "mw": 270,
      "tillganglig_mw": 270,
      "status": "drift",
-     "produktion_mw": 99
+     "produktion_mw": 100
     },
     {
      "namn": "Fortun",
@@ -1931,7 +1931,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 167
     },
     {
      "namn": "Borgund",
@@ -1939,7 +1939,7 @@
      "mw": 213,
      "tillganglig_mw": 213,
      "status": "drift",
-     "produktion_mw": 159
+     "produktion_mw": 161
     },
     {
      "namn": "Nore 1",
@@ -2005,7 +2005,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 38
     },
     {
      "namn": "Myster",
@@ -2013,7 +2013,7 @@
      "mw": 110,
      "tillganglig_mw": 110,
      "status": "drift",
-     "produktion_mw": 96
+     "produktion_mw": 107
     },
     {
      "namn": "Bjølvo",
@@ -2712,7 +2712,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-09T21:00Z",
+   "produktion_tid": "2026-12-10T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
