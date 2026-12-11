@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T17:29Z",
+ "uppdaterad": "2026-12-11T17:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2984,16 +2984,6 @@
      "orsak": null
     },
     {
-     "namn": "GuD 50",
-     "kraftslag": "gas",
-     "mw": 150,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-11T17:41Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "GKM AG DBEnergie",
      "kraftslag": "kol",
      "mw": 111,
@@ -3680,6 +3670,13 @@
     },
     {
      "namn": "GuD 40",
+     "kraftslag": "gas",
+     "mw": 150,
+     "tillganglig_mw": 150,
+     "status": "drift"
+    },
+    {
+     "namn": "GuD 50",
      "kraftslag": "gas",
      "mw": 150,
      "tillganglig_mw": 150,
@@ -4500,7 +4497,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-09T22:30Z",
+   "produktion_tid": "2026-12-10T22:00Z",
    "verk": [
     {
      "namn": "Velsen",
@@ -4561,7 +4558,7 @@
      "slut": "2026-12-14T07:00Z",
      "typ": "planerat",
      "orsak": null,
-     "produktion_mw": 0
+     "produktion_mw": 2
     },
     {
      "namn": "NAM Schoonebeek",
@@ -4618,7 +4615,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 598
+     "produktion_mw": 0
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4640,7 +4637,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 717
+     "produktion_mw": 719
     },
     {
      "namn": "Diemen",
@@ -4662,7 +4659,7 @@
      "mw": 485,
      "tillganglig_mw": 485,
      "status": "drift",
-     "produktion_mw": 485
+     "produktion_mw": 484
     },
     {
      "namn": "FLEVO 5",
@@ -4670,7 +4667,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 463
+     "produktion_mw": 0
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4685,7 +4682,7 @@
      "mw": 443,
      "tillganglig_mw": 443,
      "status": "drift",
-     "produktion_mw": 409
+     "produktion_mw": 111
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4743,7 +4740,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 1
     },
     {
      "namn": "Eems 4",
@@ -4751,7 +4748,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 3
     },
     {
      "namn": "Eems 3",
@@ -4775,7 +4772,7 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift",
-     "produktion_mw": 190
+     "produktion_mw": 162
     },
     {
      "namn": "Merwedekanaal 12",
@@ -4834,7 +4831,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 102
+     "produktion_mw": 66
     },
     {
      "namn": "PERGEN 2",
@@ -4842,7 +4839,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 110
+     "produktion_mw": 67
     },
     {
      "namn": "Prinses Alexia Windpark",
