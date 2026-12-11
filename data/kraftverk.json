@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T07:44Z",
+ "uppdaterad": "2026-12-11T08:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4583,6 +4583,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Windpark Gemini",
+     "kraftslag": "vind_hav",
+     "mw": 600,
+     "tillganglig_mw": 450.0,
+     "status": "begransad",
+     "slut": "2026-12-15T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4652,13 +4662,6 @@
      "kraftslag": "biobransle",
      "mw": 631,
      "tillganglig_mw": 631,
-     "status": "drift"
-    },
-    {
-     "namn": "Windpark Gemini",
-     "kraftslag": "vind_hav",
-     "mw": 600,
-     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
