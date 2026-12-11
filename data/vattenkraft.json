@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T09:14Z",
+ "uppdaterad": "2026-12-11T09:30Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6434,
+     "tillganglig_mw": 6331.0,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -183,6 +183,13 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
+      },
+      {
+       "namn": "Skjerka",
+       "tillganglig_mw": 104.0,
+       "nominell_mw": 207,
+       "slut": "2026-12-11T14:00Z",
+       "orsak": "Fault turbinregulator"
       }
      ],
      "produktion_mw": 2604,

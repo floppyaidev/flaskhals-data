@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T09:14Z",
+ "uppdaterad": "2026-12-11T09:30Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1132,6 +1132,17 @@
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
     },
     {
+     "namn": "Skjerka",
+     "kraftslag": "vattenkraft",
+     "mw": 207,
+     "tillganglig_mw": 104.0,
+     "status": "begransad",
+     "slut": "2026-12-11T14:00Z",
+     "typ": "planerat",
+     "orsak": "Fault turbinregulator",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Tokke",
      "kraftslag": "vattenkraft",
      "mw": 440,
@@ -1214,14 +1225,6 @@
      "tillganglig_mw": 214,
      "status": "drift",
      "produktion_mw": 76
-    },
-    {
-     "namn": "Skjerka",
-     "kraftslag": "vattenkraft",
-     "mw": 207,
-     "tillganglig_mw": 207,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Vemork",
