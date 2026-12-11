@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T00:29Z",
+ "uppdaterad": "2026-12-11T01:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2053,7 +2053,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-09T21:15Z",
+   "produktion_tid": "2026-12-10T00:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2090,7 +2090,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 266
+     "produktion_mw": 244
     },
     {
      "namn": "Fynsvaerket",
@@ -2098,7 +2098,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 57
+     "produktion_mw": 66
     },
     {
      "namn": "Horns Rev C",
@@ -2128,7 +2128,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 192
+     "produktion_mw": 195
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2160,7 +2160,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 158
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2176,7 +2176,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 145
+     "produktion_mw": 151
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2189,7 +2189,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-09T21:15Z",
+   "produktion_tid": "2026-12-10T00:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2208,7 +2208,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 342
+     "produktion_mw": 366
     },
     {
      "namn": "Asnaesvaerket",
@@ -2238,7 +2238,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 142
     },
     {
      "namn": "Roedsand 1",
@@ -2246,7 +2246,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 90
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2993,6 +2993,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-11T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "GuD 50",
      "kraftslag": "gas",
      "mw": 150,
@@ -3336,13 +3346,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
