@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T06:14Z",
+ "uppdaterad": "2026-12-11T06:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3023,16 +3023,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 37.0,
-     "status": "begransad",
-     "slut": "2026-12-11T06:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3127,6 +3117,13 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
+     "mw": 900,
+     "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
