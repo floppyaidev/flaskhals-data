@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T03:43Z",
+ "uppdaterad": "2026-12-11T04:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2053,7 +2053,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-10T00:45Z",
+   "produktion_tid": "2026-12-10T03:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2090,7 +2090,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 244
+     "produktion_mw": 224
     },
     {
      "namn": "Fynsvaerket",
@@ -2098,7 +2098,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 66
+     "produktion_mw": 64
     },
     {
      "namn": "Horns Rev C",
@@ -2128,7 +2128,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 195
+     "produktion_mw": 184
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2160,7 +2160,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 158
+     "produktion_mw": 157
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2176,7 +2176,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 151
+     "produktion_mw": 134
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2189,7 +2189,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-10T00:45Z",
+   "produktion_tid": "2026-12-10T03:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2208,7 +2208,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 366
+     "produktion_mw": 262
     },
     {
      "namn": "Asnaesvaerket",
@@ -2238,7 +2238,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 142
+     "produktion_mw": 192
     },
     {
      "namn": "Roedsand 1",
@@ -2246,7 +2246,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 90
+     "produktion_mw": 147
     },
     {
      "namn": "Solar Park Lidsø",
@@ -4037,36 +4037,15 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-11T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 475.0,
+     "tillganglig_mw": 470.0,
      "status": "begransad",
-     "slut": "2026-12-11T04:00Z",
+     "slut": "2026-12-11T06:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 290
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-11T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 785
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4089,6 +4068,13 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 527
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4285,6 +4271,14 @@
      "tillganglig_mw": 162,
      "status": "drift",
      "produktion_mw": 47
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 785
     },
     {
      "namn": "Blachownia",
