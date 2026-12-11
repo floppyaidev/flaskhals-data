@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T18:44Z",
+ "uppdaterad": "2026-12-11T19:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,6 +234,16 @@
      "produktion_mw": 164
     },
     {
+     "namn": "Åndberg",
+     "kraftslag": "vind_land",
+     "mw": 286,
+     "tillganglig_mw": 186.0,
+     "status": "begransad",
+     "slut": "2026-12-12T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Technical unavailability due to weather"
+    },
+    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -252,13 +262,6 @@
      "kraftslag": "vind_land",
      "mw": 288,
      "tillganglig_mw": 288,
-     "status": "drift"
-    },
-    {
-     "namn": "Åndberg",
-     "kraftslag": "vind_land",
-     "mw": 286,
-     "tillganglig_mw": 286,
      "status": "drift"
     },
     {
