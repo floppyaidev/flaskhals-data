@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T23:44Z",
+ "uppdaterad": "2026-12-11T00:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3033,16 +3033,6 @@
      "orsak": null
     },
     {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3189,6 +3179,13 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
