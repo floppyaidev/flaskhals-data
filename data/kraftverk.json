@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T06:44Z",
+ "uppdaterad": "2026-12-11T07:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2053,7 +2053,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-10T03:45Z",
+   "produktion_tid": "2026-12-10T06:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2090,7 +2090,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 224
+     "produktion_mw": 268
     },
     {
      "namn": "Fynsvaerket",
@@ -2098,7 +2098,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 64
+     "produktion_mw": 0
     },
     {
      "namn": "Horns Rev C",
@@ -2128,7 +2128,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 80
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2144,7 +2144,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 135
     },
     {
      "namn": "Solar Park Holsted",
@@ -2160,7 +2160,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 85
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2176,7 +2176,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 134
+     "produktion_mw": 60
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2189,7 +2189,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-10T03:45Z",
+   "produktion_tid": "2026-12-10T06:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2200,7 +2200,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 146
+     "produktion_mw": 147
     },
     {
      "namn": "Avedoerevaerket",
@@ -2208,7 +2208,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 262
+     "produktion_mw": 435
     },
     {
      "namn": "Asnaesvaerket",
@@ -2238,7 +2238,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 192
+     "produktion_mw": 151
     },
     {
      "namn": "Roedsand 1",
@@ -2246,7 +2246,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 134
     },
     {
      "namn": "Solar Park Lidsø",
@@ -3043,6 +3043,16 @@
      "orsak": null
     },
     {
+     "namn": "GuD Dormagen",
+     "kraftslag": "gas",
+     "mw": 562,
+     "tillganglig_mw": 378.0,
+     "status": "begransad",
+     "slut": "2026-12-11T17:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3238,13 +3248,6 @@
      "kraftslag": "kol",
      "mw": 595,
      "tillganglig_mw": 595,
-     "status": "drift"
-    },
-    {
-     "namn": "GuD Dormagen",
-     "kraftslag": "gas",
-     "mw": 562,
-     "tillganglig_mw": 562,
      "status": "drift"
     },
     {
@@ -4009,7 +4012,7 @@
      "mw": 226,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-11T22:45Z",
+     "slut": "2026-12-12T22:45Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage"
     },
@@ -4037,9 +4040,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 480.0,
+     "tillganglig_mw": 485.0,
      "status": "begransad",
-     "slut": "2026-12-11T07:00Z",
+     "slut": "2026-12-11T17:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 332
