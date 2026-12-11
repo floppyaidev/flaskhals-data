@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T21:43Z",
+ "uppdaterad": "2026-12-11T22:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2987,6 +2987,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW Tiefstack",
+     "kraftslag": "kol",
+     "mw": 316,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "PSW Geesthacht",
      "kraftslag": "pumpkraft",
      "mw": 120,
@@ -3427,13 +3437,6 @@
      "kraftslag": "vind_hav",
      "mw": 319,
      "tillganglig_mw": 319,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Tiefstack",
-     "kraftslag": "kol",
-     "mw": 316,
-     "tillganglig_mw": 316,
      "status": "drift"
     },
     {
@@ -4567,6 +4570,17 @@
      "produktion_mw": 2
     },
     {
+     "namn": "Lage Weide 6",
+     "kraftslag": "gas",
+     "mw": 248,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T15:00Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 162
+    },
+    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4771,14 +4785,6 @@
      "tillganglig_mw": 343,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Lage Weide 6",
-     "kraftslag": "gas",
-     "mw": 248,
-     "tillganglig_mw": 248,
-     "status": "drift",
-     "produktion_mw": 162
     },
     {
      "namn": "Merwedekanaal 12",
