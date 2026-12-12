@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T04:44Z",
+ "uppdaterad": "2026-12-12T05:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -240,7 +240,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5682,
+     "tillganglig_mw": 5426,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -248,6 +248,13 @@
        "nominell_mw": 840,
        "slut": "2027-03-08T14:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Mauranger",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 256,
+       "slut": "2026-12-12T11:00Z",
+       "orsak": "Trip"
       }
      ],
      "produktion_mw": 1690,
@@ -321,19 +328,12 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4898.0,
+     "tillganglig_mw": 6302.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
        "tillganglig_mw": 1846.0,
        "nominell_mw": 2142,
-       "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "Vianden",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 1294,
        "slut": "2026-12-31T23:00Z",
        "orsak": null
       },
@@ -363,13 +363,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-13T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Erzhausen",
-       "tillganglig_mw": 110.0,
-       "nominell_mw": 220,
-       "slut": "2026-12-14T11:00Z",
        "orsak": null
       },
       {

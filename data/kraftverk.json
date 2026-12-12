@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T04:44Z",
+ "uppdaterad": "2026-12-12T05:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1843,6 +1843,16 @@
      "produktion_mw": 252
     },
     {
+     "namn": "Mauranger",
+     "kraftslag": "vattenkraft",
+     "mw": 256,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-12T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "Trip"
+    },
+    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1900,13 +1910,6 @@
      "kraftslag": "vattenkraft",
      "mw": 260,
      "tillganglig_mw": 260,
-     "status": "drift"
-    },
-    {
-     "namn": "Mauranger",
-     "kraftslag": "vattenkraft",
-     "mw": 256,
-     "tillganglig_mw": 256,
      "status": "drift"
     },
     {
@@ -2884,16 +2887,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2954,16 +2947,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
-    },
-    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3010,16 +2993,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-12T07:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3094,16 +3067,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 110.0,
-     "status": "begransad",
-     "slut": "2026-12-14T11:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3129,6 +3092,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3311,6 +3281,13 @@
      "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
@@ -3587,6 +3564,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
+    },
+    {
      "namn": "Trianel Windpark Borkum II",
      "kraftslag": "vind_hav",
      "mw": 200,
@@ -3801,6 +3785,13 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 111,
      "status": "drift"
     },
     {
@@ -4049,16 +4040,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 477.0,
-     "status": "begransad",
-     "slut": "2026-12-12T04:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -4070,21 +4051,17 @@
      "produktion_mw": 380
     },
     {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-12T04:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 735
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4289,6 +4266,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 735
     },
     {
      "namn": "Blachownia",
