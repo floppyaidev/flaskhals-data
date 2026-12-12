@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T06:44Z",
+ "uppdaterad": "2026-12-12T07:06Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2706,7 +2706,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-10T21:00Z",
+   "produktion_tid": "2026-12-11T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -2987,12 +2987,12 @@
      "orsak": "Other"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T07:00Z",
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 305.0,
+     "status": "begransad",
+     "slut": "2026-12-12T11:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3065,13 +3065,6 @@
      "slut": "2026-12-16T19:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 2470,
-     "status": "drift"
     },
     {
      "namn": "Neurath",
@@ -3769,6 +3762,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
