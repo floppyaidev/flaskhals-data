@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T20:59Z",
+ "uppdaterad": "2026-12-12T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2944,6 +2944,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T11:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3288,13 +3298,6 @@
      "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
