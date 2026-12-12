@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-11T23:45Z",
+ "uppdaterad": "2026-12-12T00:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2854,6 +2854,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Lippendorf",
+     "kraftslag": "brunkol",
+     "mw": 1782,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T04:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Weisweiler",
      "kraftslag": "brunkol",
      "mw": 1753,
@@ -3095,13 +3105,6 @@
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Lippendorf",
-     "kraftslag": "brunkol",
-     "mw": 1782,
-     "tillganglig_mw": 1782,
      "status": "drift"
     },
     {
