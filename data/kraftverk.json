@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T13:58Z",
+ "uppdaterad": "2026-12-12T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3014,16 +3014,6 @@
      "orsak": null
     },
     {
-     "namn": "Rheinhafen-Dampfkraftwerk Karlsruhe",
-     "kraftslag": "kol",
-     "mw": 842,
-     "tillganglig_mw": 550.0,
-     "status": "begransad",
-     "slut": "2026-12-12T14:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "GKM AG TNG",
      "kraftslag": "kol",
      "mw": 607,
@@ -3148,6 +3138,13 @@
      "kraftslag": "gas",
      "mw": 845,
      "tillganglig_mw": 845,
+     "status": "drift"
+    },
+    {
+     "namn": "Rheinhafen-Dampfkraftwerk Karlsruhe",
+     "kraftslag": "kol",
+     "mw": 842,
+     "tillganglig_mw": 842,
      "status": "drift"
     },
     {
@@ -3979,16 +3976,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4029,16 +4016,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -4075,6 +4052,13 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4488,6 +4472,13 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
