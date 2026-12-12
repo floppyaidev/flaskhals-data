@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-12T23:44Z",
+ "uppdaterad": "2026-12-12T23:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-07T22:00Z",
+   "produktion_tid": "2026-12-07T23:00Z",
    "verk": [
     {
      "namn": "Letsi",
@@ -27,7 +27,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 103
+     "produktion_mw": 127
     },
     {
      "namn": "Harsprånget",
@@ -84,7 +84,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 1
+     "produktion_mw": 0
     },
     {
      "namn": "Vietas",
@@ -102,7 +102,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 61
+     "produktion_mw": 67
     },
     {
      "namn": "Gråberget",
@@ -125,7 +125,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 33
+     "produktion_mw": 37
     },
     {
      "namn": "Seitevare",
@@ -210,7 +210,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 2
+     "produktion_mw": 0
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -222,7 +222,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-07T22:00Z",
+   "produktion_tid": "2026-12-07T23:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -234,7 +234,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 116
+     "produktion_mw": 77
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -625,7 +625,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-07T22:00Z",
+   "produktion_tid": "2026-12-07T23:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -676,7 +676,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1110
+     "produktion_mw": 1111
     },
     {
      "namn": "Värtaverket",
@@ -714,7 +714,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 36
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -841,7 +841,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-07T21:00Z",
+   "produktion_tid": "2026-12-07T23:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -2261,7 +2261,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-07T20:45Z",
+   "produktion_tid": "2026-12-07T23:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2373,7 +2373,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 185
+     "produktion_mw": 193
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2579,7 +2579,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 107
+     "produktion_mw": 103
     },
     {
      "namn": "Olkiluoto kt",
@@ -2594,7 +2594,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 26
+     "produktion_mw": 23
     },
     {
      "namn": "Paskoonharju",
@@ -2617,7 +2617,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 35
     },
     {
      "namn": "Metsälä",
@@ -2657,7 +2657,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-12T19:45Z",
+   "produktion_tid": "2026-12-12T22:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2665,7 +2665,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 145
+     "produktion_mw": 140
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2673,7 +2673,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 144
+     "produktion_mw": 139
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
