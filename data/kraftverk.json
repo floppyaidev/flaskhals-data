@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T15:14Z",
+ "uppdaterad": "2026-12-12T15:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2750,7 +2750,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-11T12:30Z",
+   "produktion_tid": "2026-12-11T14:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2994,16 +2994,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3067,7 +3057,7 @@
      "namn": "Amrumbank West",
      "kraftslag": "vind_hav",
      "mw": 301,
-     "tillganglig_mw": 145.14,
+     "tillganglig_mw": 143.25,
      "status": "begransad",
      "slut": "2026-12-16T19:00Z",
      "typ": "oplanerat",
@@ -3792,6 +3782,13 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 111,
      "status": "drift"
     },
     {
