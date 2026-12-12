@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T08:44Z",
+ "uppdaterad": "2026-12-12T09:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1843,16 +1843,6 @@
      "produktion_mw": 261
     },
     {
-     "namn": "Mauranger",
-     "kraftslag": "vattenkraft",
-     "mw": 256,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "Trip"
-    },
-    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1910,6 +1900,13 @@
      "kraftslag": "vattenkraft",
      "mw": 260,
      "tillganglig_mw": 260,
+     "status": "drift"
+    },
+    {
+     "namn": "Mauranger",
+     "kraftslag": "vattenkraft",
+     "mw": 256,
+     "tillganglig_mw": 256,
      "status": "drift"
     },
     {
@@ -2987,16 +2984,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 305.0,
-     "status": "begransad",
-     "slut": "2026-12-12T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3065,6 +3052,13 @@
      "slut": "2026-12-16T19:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "Neurath",
