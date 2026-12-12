@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T17:14Z",
+ "uppdaterad": "2026-12-12T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2044,7 +2044,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-11T14:15Z",
+   "produktion_tid": "2026-12-11T17:15Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2055,7 +2055,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 179
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2081,7 +2081,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 269
+     "produktion_mw": 267
     },
     {
      "namn": "Fynsvaerket",
@@ -2089,7 +2089,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 180
     },
     {
      "namn": "Horns Rev C",
@@ -2111,7 +2111,7 @@
      "mw": 303,
      "tillganglig_mw": 303,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 0
     },
     {
      "namn": "Horns Rev B",
@@ -2119,7 +2119,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 172
+     "produktion_mw": 57
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2127,7 +2127,7 @@
      "mw": 200,
      "tillganglig_mw": 200,
      "status": "drift",
-     "produktion_mw": 6
+     "produktion_mw": 0
     },
     {
      "namn": "Vesterhav Nord",
@@ -2135,7 +2135,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 101
+     "produktion_mw": 45
     },
     {
      "namn": "Solar Park Holsted",
@@ -2143,7 +2143,7 @@
      "mw": 175,
      "tillganglig_mw": 175,
      "status": "drift",
-     "produktion_mw": 3
+     "produktion_mw": 0
     },
     {
      "namn": "Vesterhav Syd",
@@ -2151,7 +2151,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 154
+     "produktion_mw": 20
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2159,7 +2159,7 @@
      "mw": 165,
      "tillganglig_mw": 165,
      "status": "drift",
-     "produktion_mw": 3
+     "produktion_mw": 0
     },
     {
      "namn": "Horns Rev A",
@@ -2167,7 +2167,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 114
+     "produktion_mw": 66
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2180,7 +2180,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-11T14:15Z",
+   "produktion_tid": "2026-12-11T17:15Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2199,7 +2199,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 460
+     "produktion_mw": 464
     },
     {
      "namn": "Asnaesvaerket",
@@ -2229,7 +2229,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 71
+     "produktion_mw": 150
     },
     {
      "namn": "Roedsand 1",
@@ -2237,7 +2237,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 24
+     "produktion_mw": 112
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2253,7 +2253,7 @@
      "mw": 90,
      "tillganglig_mw": 90,
      "status": "drift",
-     "produktion_mw": 1
+     "produktion_mw": 0
     }
    ]
   },
@@ -3884,7 +3884,7 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-14T23:00Z",
+     "slut": "2026-12-12T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
      "produktion_mw": 789
@@ -3906,7 +3906,7 @@
      "mw": 1350,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-16T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 440
@@ -3977,6 +3977,16 @@
      "produktion_mw": 195
     },
     {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-12T18:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
+    },
+    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4012,9 +4022,30 @@
      "mw": 208,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-16T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-12T18:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 500.0,
+     "status": "begransad",
+     "slut": "2026-12-12T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 449
     },
     {
      "namn": "Baltic Power",
@@ -4038,25 +4069,10 @@
      "status": "drift"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 449
-    },
-    {
      "namn": "EC Siekierki",
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4470,13 +4486,6 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
