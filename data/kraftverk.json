@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T21:58Z",
+ "uppdaterad": "2026-12-12T22:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2984,16 +2984,6 @@
      "orsak": null
     },
     {
-     "namn": "Nord 2",
-     "kraftslag": "kol",
-     "mw": 373,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-12T22:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Tiefstack",
      "kraftslag": "kol",
      "mw": 316,
@@ -3020,6 +3010,16 @@
      "tillganglig_mw": 1846.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "KMW_GENERATION",
+     "kraftslag": "gas",
+     "mw": 870,
+     "tillganglig_mw": 11.0,
+     "status": "begransad",
+     "slut": "2026-12-13T16:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3137,13 +3137,6 @@
      "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "KMW_GENERATION",
-     "kraftslag": "gas",
-     "mw": 870,
-     "tillganglig_mw": 870,
      "status": "drift"
     },
     {
@@ -3354,6 +3347,13 @@
      "kraftslag": "vind_hav",
      "mw": 378,
      "tillganglig_mw": 378,
+     "status": "drift"
+    },
+    {
+     "namn": "Nord 2",
+     "kraftslag": "kol",
+     "mw": 373,
+     "tillganglig_mw": 373,
      "status": "drift"
     },
     {
