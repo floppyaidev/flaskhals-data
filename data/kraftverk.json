@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T01:44Z",
+ "uppdaterad": "2026-12-12T02:06Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2044,7 +2044,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-10T22:45Z",
+   "produktion_tid": "2026-12-10T23:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2055,7 +2055,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 176
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2081,7 +2081,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 263
+     "produktion_mw": 245
     },
     {
      "namn": "Fynsvaerket",
@@ -2089,7 +2089,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 212
     },
     {
      "namn": "Horns Rev C",
@@ -2119,7 +2119,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 191
+     "produktion_mw": 195
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2135,7 +2135,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 181
+     "produktion_mw": 182
     },
     {
      "namn": "Solar Park Holsted",
@@ -2167,7 +2167,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 124
+     "produktion_mw": 148
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2180,7 +2180,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-10T22:45Z",
+   "produktion_tid": "2026-12-10T23:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2191,7 +2191,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 147
+     "produktion_mw": 148
     },
     {
      "namn": "Avedoerevaerket",
@@ -2199,7 +2199,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 478
+     "produktion_mw": 457
     },
     {
      "namn": "Asnaesvaerket",
@@ -2229,7 +2229,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 126
     },
     {
      "namn": "Roedsand 1",
@@ -2237,7 +2237,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 19
+     "produktion_mw": 74
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2984,6 +2984,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-12T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "HKW Tiefstack",
      "kraftslag": "kol",
      "mw": 316,
@@ -3350,13 +3360,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
