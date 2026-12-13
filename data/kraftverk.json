@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T05:14Z",
+ "uppdaterad": "2026-12-13T05:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4061,6 +4061,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 500.0,
+     "status": "begransad",
+     "slut": "2026-12-13T06:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 292
+    },
+    {
      "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
@@ -4084,14 +4095,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 292
     },
     {
      "namn": "EC Siekierki",
