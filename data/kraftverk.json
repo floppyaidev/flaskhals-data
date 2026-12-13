@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T11:13Z",
+ "uppdaterad": "2026-12-13T11:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2849,7 +2849,7 @@
      "mw": 1820,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-13T14:00Z",
+     "slut": "2026-12-13T12:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2877,6 +2877,16 @@
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-31T23:00Z",
@@ -3084,16 +3094,6 @@
      "orsak": null
     },
     {
-     "namn": "Amrumbank West",
-     "kraftslag": "vind_hav",
-     "mw": 301,
-     "tillganglig_mw": 71.43,
-     "status": "begransad",
-     "slut": "2026-12-16T19:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Erzhausen",
      "kraftslag": "pumpkraft",
      "mw": 220,
@@ -3122,13 +3122,6 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3444,6 +3437,13 @@
      "kraftslag": "vind_hav",
      "mw": 312,
      "tillganglig_mw": 312,
+     "status": "drift"
+    },
+    {
+     "namn": "Amrumbank West",
+     "kraftslag": "vind_hav",
+     "mw": 301,
+     "tillganglig_mw": 301,
      "status": "drift"
     },
     {
