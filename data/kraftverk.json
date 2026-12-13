@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T01:59Z",
+ "uppdaterad": "2026-12-13T02:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3027,6 +3027,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Schwarze Pumpe",
+     "kraftslag": "brunkol",
+     "mw": 1510,
+     "tillganglig_mw": 280.0,
+     "status": "begransad",
+     "slut": "2026-12-13T08:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3101,13 +3111,6 @@
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Schwarze Pumpe",
-     "kraftslag": "brunkol",
-     "mw": 1510,
-     "tillganglig_mw": 1510,
      "status": "drift"
     },
     {
