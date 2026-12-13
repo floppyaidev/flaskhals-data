@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T06:16Z",
+ "uppdaterad": "2026-12-13T06:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2264,6 +2264,17 @@
    "produktion_tid": "2026-12-08T06:15Z",
    "verk": [
     {
+     "namn": "Vaskiluoto",
+     "kraftslag": "kol",
+     "mw": 383,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-13T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Delay in power ramp-up.",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2335,14 +2346,6 @@
      "mw": 430,
      "tillganglig_mw": 430,
      "status": "drift"
-    },
-    {
-     "namn": "Vaskiluoto",
-     "kraftslag": "kol",
-     "mw": 383,
-     "tillganglig_mw": 383,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2852,7 +2855,7 @@
      "mw": 1820,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-13T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3102,7 +3105,7 @@
      "mw": 301,
      "tillganglig_mw": 143.25,
      "status": "begransad",
-     "slut": "2026-12-13T07:00Z",
+     "slut": "2026-12-13T07:30Z",
      "typ": "oplanerat",
      "orsak": null
     },
