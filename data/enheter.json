@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T00:14Z",
+ "uppdaterad": "2026-12-13T00:34Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -19,7 +19,7 @@
   "FI": "2026-12-12T23:59Z",
   "EE": "2026-12-12T23:59Z",
   "LV": "2026-12-12T22:44Z",
-  "LT": "2026-12-12T21:33Z",
+  "LT": "2026-12-13T00:34Z",
   "PL": "2026-12-12T22:33Z",
   "NL": "2026-12-12T22:33Z"
  },
@@ -1136,55 +1136,55 @@
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-11T14:45Z",
+   "data_tid": "2026-12-12T00:00Z",
    "enheter": [
+    {
+     "namn": "KHAE HA3",
+     "kraftslag": "pumpkraft",
+     "mw": 225,
+     "t": "2026-12-12T00:00Z"
+    },
     {
      "namn": "KHAE HA1",
      "kraftslag": "pumpkraft",
-     "mw": 0,
-     "t": "2026-12-11T09:45Z"
+     "mw": 219,
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "KHAE HA2",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-12-11T14:45Z"
-    },
-    {
-     "namn": "KHAE HA3",
-     "kraftslag": "pumpkraft",
-     "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "KHAE HA4",
      "kraftslag": "pumpkraft",
      "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "KTE",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "LE TG-7",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "LE TG-8",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     },
     {
      "namn": "LE TG-9",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-11T00:00Z"
+     "t": "2026-12-12T00:00Z"
     }
    ]
   },
