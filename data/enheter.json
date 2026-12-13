@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T08:33Z",
+ "uppdaterad": "2026-12-13T08:44Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -15,7 +15,7 @@
  "land_tid": {
   "SE": "2026-12-13T06:14Z",
   "NO": "2026-12-13T07:44Z",
-  "DK": "2026-12-13T05:44Z",
+  "DK": "2026-12-13T08:44Z",
   "FI": "2026-12-13T06:15Z",
   "EE": "2026-12-13T06:16Z",
   "LV": "2026-12-13T07:44Z",
@@ -728,43 +728,43 @@
   },
   "DK2": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-12T05:15Z",
+   "data_tid": "2026-12-12T08:15Z",
    "enheter": [
     {
      "namn": "Avedoerevaerket 2",
      "kraftslag": "gas",
-     "mw": 340,
-     "t": "2026-12-12T05:15Z"
+     "mw": 339,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Avedoerevaerket 1",
      "kraftslag": "gas",
-     "mw": 191,
-     "t": "2026-12-12T05:15Z"
+     "mw": 188,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Amagervaerket 4",
      "kraftslag": "biobransle",
      "mw": 148,
-     "t": "2026-12-12T05:15Z"
-    },
-    {
-     "namn": "Roedsand 1",
-     "kraftslag": "vind_hav",
-     "mw": 37,
-     "t": "2026-12-12T05:15Z"
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Roedsand 2",
      "kraftslag": "vind_hav",
-     "mw": 22,
-     "t": "2026-12-12T05:15Z"
+     "mw": 34,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Kyndbyvaerket 21",
      "kraftslag": "olja",
      "mw": 1,
-     "t": "2026-12-12T05:00Z"
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Roedsand 1",
+     "kraftslag": "vind_hav",
+     "mw": 1,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Kyndbyvaerket 22",
@@ -788,83 +788,83 @@
   },
   "DK1": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-12T05:15Z",
+   "data_tid": "2026-12-12T08:15Z",
    "enheter": [
     {
      "namn": "Studstrupvaerket 3",
      "kraftslag": "kol",
      "mw": 267,
-     "t": "2026-12-12T05:15Z"
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Nordjyllandsvaerket 3",
      "kraftslag": "kol",
-     "mw": 177,
-     "t": "2026-12-12T05:15Z"
+     "mw": 178,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Horns Rev B",
      "kraftslag": "vind_hav",
-     "mw": 171,
-     "t": "2026-12-12T05:15Z"
+     "mw": 72,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Vesterhav Syd",
      "kraftslag": "vind_hav",
-     "mw": 123,
-     "t": "2026-12-12T05:15Z"
-    },
-    {
-     "namn": "Vesterhav Nord",
-     "kraftslag": "vind_hav",
-     "mw": 66,
-     "t": "2026-12-12T05:15Z"
+     "mw": 65,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Skaerbaekvaerket 3",
      "kraftslag": "gas",
      "mw": 57,
-     "t": "2026-12-12T05:15Z"
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Horns Rev A",
      "kraftslag": "vind_hav",
-     "mw": 54,
-     "t": "2026-12-12T05:15Z"
+     "mw": 47,
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Vesterhav Nord",
+     "kraftslag": "vind_hav",
+     "mw": 11,
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Solar Park Gedmosen",
+     "kraftslag": "sol",
+     "mw": 4,
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Solar Park Viuf and Håstrup",
+     "kraftslag": "sol",
+     "mw": 3,
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Solar Park Holsted",
+     "kraftslag": "sol",
+     "mw": 2,
+     "t": "2026-12-12T08:15Z"
+    },
+    {
+     "namn": "Solar Park Kassoe",
+     "kraftslag": "sol",
+     "mw": 1,
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Fynsvaerket 7",
      "kraftslag": "kol",
      "mw": 0,
-     "t": "2026-12-12T05:15Z"
+     "t": "2026-12-12T08:15Z"
     },
     {
      "namn": "Silkeborgvaerket",
      "kraftslag": "gas",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
-    },
-    {
-     "namn": "Solar Park Kassoe",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
-    },
-    {
-     "namn": "Solar Park Gedmosen",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
-    },
-    {
-     "namn": "Solar Park Holsted",
-     "kraftslag": "sol",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
-    },
-    {
-     "namn": "Solar Park Viuf and Håstrup",
-     "kraftslag": "sol",
      "mw": 0,
      "t": "2026-12-12T00:00Z"
     }
