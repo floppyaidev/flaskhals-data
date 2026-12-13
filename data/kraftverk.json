@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-13T09:58Z",
+ "uppdaterad": "2026-12-13T10:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-08T09:00Z",
    "verk": [
-    {
-     "namn": "Letsi",
-     "kraftslag": "vattenkraft",
-     "mw": 474,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-13T10:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unknown",
-     "alv": "Luleälven",
-     "produktion_mw": 342
-    },
     {
      "namn": "Messaure",
      "kraftslag": "vattenkraft",
@@ -44,6 +32,15 @@
      "mw": 645,
      "tillganglig_mw": 645,
      "status": "drift"
+    },
+    {
+     "namn": "Letsi",
+     "kraftslag": "vattenkraft",
+     "mw": 474,
+     "tillganglig_mw": 474,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 342
     },
     {
      "namn": "Porjus",
@@ -2997,16 +2994,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Amrumbank West",
-     "kraftslag": "vind_hav",
-     "mw": 301,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-13T10:00Z",
-     "typ": "oplanerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "GKM AG DBEnergie",
      "kraftslag": "kol",
      "mw": 111,
@@ -3093,6 +3080,16 @@
      "tillganglig_mw": 50.0,
      "status": "begransad",
      "slut": "2026-12-14T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Amrumbank West",
+     "kraftslag": "vind_hav",
+     "mw": 301,
+     "tillganglig_mw": 71.43,
+     "status": "begransad",
+     "slut": "2026-12-16T19:00Z",
      "typ": "planerat",
      "orsak": null
     },
