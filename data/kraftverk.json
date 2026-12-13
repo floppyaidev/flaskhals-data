@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T23:13Z",
+ "uppdaterad": "2026-12-13T23:35Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3024,6 +3024,16 @@
      "orsak": null
     },
     {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 640.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "GKM AG TNG",
      "kraftslag": "kol",
      "mw": 607,
@@ -3197,13 +3207,6 @@
      "kraftslag": "kol",
      "mw": 725,
      "tillganglig_mw": 725,
-     "status": "drift"
-    },
-    {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 717,
      "status": "drift"
     },
     {
