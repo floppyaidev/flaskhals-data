@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T07:14Z",
+ "uppdaterad": "2026-12-13T07:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3093,10 +3093,10 @@
      "namn": "Amrumbank West",
      "kraftslag": "vind_hav",
      "mw": 301,
-     "tillganglig_mw": 143.25,
+     "tillganglig_mw": 139.47,
      "status": "begransad",
-     "slut": "2026-12-13T07:30Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-16T19:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3858,7 +3858,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-13T03:30Z",
+   "produktion_tid": "2026-12-13T06:30Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3869,7 +3869,7 @@
      "slut": "2026-12-19T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3288
+     "produktion_mw": 3493
     },
     {
      "namn": "Opole",
@@ -3880,7 +3880,7 @@
      "slut": "2026-12-13T11:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 747
+     "produktion_mw": 960
     },
     {
      "namn": "Kozienice 2",
@@ -3891,7 +3891,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 534
+     "produktion_mw": 673
     },
     {
      "namn": "Turów",
@@ -3913,7 +3913,7 @@
      "slut": "2026-12-15T21:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 933
+     "produktion_mw": 1059
     },
     {
      "namn": "Połaniec",
@@ -3924,7 +3924,7 @@
      "slut": "2026-12-16T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 400
+     "produktion_mw": 459
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -3945,7 +3945,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 262
+     "produktion_mw": 332
     },
     {
      "namn": "Łaziska 3",
@@ -3956,7 +3956,7 @@
      "slut": "2026-12-13T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 259
+     "produktion_mw": 365
     },
     {
      "namn": "Rybnik",
@@ -3967,7 +3967,7 @@
      "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 123
+     "produktion_mw": 124
     },
     {
      "namn": "Ostrołęka B",
@@ -3978,7 +3978,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 147
+     "produktion_mw": 192
     },
     {
      "namn": "Porąbka Żar",
@@ -4069,7 +4069,7 @@
      "slut": "2026-12-13T09:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 419
+     "produktion_mw": 511
     },
     {
      "namn": "Baltic Power",
@@ -4091,7 +4091,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 292
+     "produktion_mw": 415
     },
     {
      "namn": "EC Siekierki",
@@ -4128,7 +4128,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 83
+     "produktion_mw": 80
     },
     {
      "namn": "PKN Orlen",
@@ -4143,7 +4143,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 50
+     "produktion_mw": 72
     },
     {
      "namn": "Karolin 2",
@@ -4186,7 +4186,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 214
+     "produktion_mw": 213
     },
     {
      "namn": "Wrocław",
@@ -4201,7 +4201,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 96
+     "produktion_mw": 97
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4287,7 +4287,8 @@
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
-     "status": "drift"
+     "status": "drift",
+     "produktion_mw": 32
     },
     {
      "namn": "Blachownia",
