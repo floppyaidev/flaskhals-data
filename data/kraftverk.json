@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-13T14:59Z",
+ "uppdaterad": "2026-12-13T15:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3014,6 +3014,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "GKM AG DBEnergie",
      "kraftslag": "kol",
      "mw": 111,
@@ -3786,13 +3796,6 @@
      "status": "drift"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -3992,16 +3995,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Pątnów 2",
-     "kraftslag": "brunkol",
-     "mw": 441,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-13T15:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Łagisza",
      "kraftslag": "kol",
      "mw": 430,
@@ -4119,6 +4112,13 @@
      "tillganglig_mw": 444,
      "status": "drift",
      "produktion_mw": 337
+    },
+    {
+     "namn": "Pątnów 2",
+     "kraftslag": "brunkol",
+     "mw": 441,
+     "tillganglig_mw": 441,
+     "status": "drift"
     },
     {
      "namn": "Kraków Łęg",
