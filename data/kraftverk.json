@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-12T23:59Z",
+ "uppdaterad": "2026-12-13T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2977,16 +2977,6 @@
      "orsak": null
     },
     {
-     "namn": "Nord 2",
-     "kraftslag": "kol",
-     "mw": 373,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-13T00:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Tiefstack",
      "kraftslag": "kol",
      "mw": 316,
@@ -3360,6 +3350,13 @@
      "kraftslag": "vind_hav",
      "mw": 378,
      "tillganglig_mw": 378,
+     "status": "drift"
+    },
+    {
+     "namn": "Nord 2",
+     "kraftslag": "kol",
+     "mw": 373,
+     "tillganglig_mw": 373,
      "status": "drift"
     },
     {
@@ -4552,6 +4549,17 @@
      "orsak": null
     },
     {
+     "namn": "FLEVO 4",
+     "kraftslag": "gas",
+     "mw": 443,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T23:00Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 429
+    },
+    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4708,14 +4716,6 @@
      "mw": 455,
      "tillganglig_mw": 455,
      "status": "drift"
-    },
-    {
-     "namn": "FLEVO 4",
-     "kraftslag": "gas",
-     "mw": 443,
-     "tillganglig_mw": 443,
-     "status": "drift",
-     "produktion_mw": 429
     },
     {
      "namn": "Sloe Centrale 20",
