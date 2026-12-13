@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-13T05:58Z",
+ "uppdaterad": "2026-12-13T06:16Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-08T02:00Z",
+   "produktion_tid": "2026-12-08T06:00Z",
    "verk": [
     {
      "namn": "Letsi",
@@ -15,7 +15,7 @@
      "typ": "oplanerat",
      "orsak": "Unknown",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 389
     },
     {
      "namn": "Messaure",
@@ -27,7 +27,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 129
+     "produktion_mw": 0
     },
     {
      "namn": "Harsprånget",
@@ -102,7 +102,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 81
+     "produktion_mw": 52
     },
     {
      "namn": "Gråberget",
@@ -125,7 +125,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 38
+     "produktion_mw": 92
     },
     {
      "namn": "Seitevare",
@@ -210,7 +210,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 0
+     "produktion_mw": 82
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -222,7 +222,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-08T02:00Z",
+   "produktion_tid": "2026-12-08T06:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -234,7 +234,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 76
+     "produktion_mw": 106
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -625,7 +625,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-08T02:00Z",
+   "produktion_tid": "2026-12-08T06:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -660,7 +660,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1227
+     "produktion_mw": 1224
     },
     {
      "namn": "Forsmark block 2",
@@ -668,7 +668,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 474
+     "produktion_mw": 451
     },
     {
      "namn": "Forsmark block 1",
@@ -692,7 +692,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 0
+     "produktion_mw": 57
     },
     {
      "namn": "Stenungsund B3",
@@ -714,7 +714,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 35
+     "produktion_mw": 37
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -841,7 +841,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-08T02:00Z",
+   "produktion_tid": "2026-12-08T06:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -860,7 +860,7 @@
      "mw": 670,
      "tillganglig_mw": 670,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 204
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -2261,7 +2261,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-08T02:45Z",
+   "produktion_tid": "2026-12-08T06:15Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2272,7 +2272,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 741
     },
     {
      "namn": "Olkiluoto 3",
@@ -2280,7 +2280,7 @@
      "mw": 1600,
      "tillganglig_mw": 1600,
      "status": "drift",
-     "produktion_mw": 444
+     "produktion_mw": 443
     },
     {
      "namn": "Olkiluoto 1",
@@ -2373,7 +2373,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 163
+     "produktion_mw": 170
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2381,7 +2381,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 129
+     "produktion_mw": 145
     },
     {
      "namn": "Tahkoluoto",
@@ -2579,7 +2579,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 103
+     "produktion_mw": 48
     },
     {
      "namn": "Olkiluoto kt",
@@ -2594,7 +2594,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 25
+     "produktion_mw": 22
     },
     {
      "namn": "Paskoonharju",
@@ -2657,7 +2657,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-13T01:45Z",
+   "produktion_tid": "2026-12-13T05:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2665,7 +2665,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 144
+     "produktion_mw": 145
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2673,7 +2673,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 138
+     "produktion_mw": 146
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -4061,17 +4061,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 500.0,
-     "status": "begransad",
-     "slut": "2026-12-13T06:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 292
-    },
-    {
      "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
@@ -4095,6 +4084,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 292
     },
     {
      "namn": "EC Siekierki",
