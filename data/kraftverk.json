@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T22:59Z",
+ "uppdaterad": "2026-12-14T23:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2712,6 +2712,16 @@
    "produktion_tid": "2026-12-13T21:00Z",
    "verk": [
     {
+     "namn": "RTEC2-2",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T23:00Z",
+     "typ": "planerat",
+     "orsak": "Planned maintenance."
+    },
+    {
      "namn": "Plavinas HPP",
      "kraftslag": "stromkraft",
      "mw": 894,
@@ -2723,13 +2733,6 @@
      "kraftslag": "gas",
      "mw": 441,
      "tillganglig_mw": 441,
-     "status": "drift"
-    },
-    {
-     "namn": "RTEC2-2",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 440,
      "status": "drift"
     },
     {
@@ -2957,16 +2960,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3340,6 +3333,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -4011,17 +4011,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
-     "status": "begransad",
-     "slut": "2026-12-14T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 485
-    },
-    {
      "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
@@ -4068,6 +4057,14 @@
      "tillganglig_mw": 651,
      "status": "drift",
      "produktion_mw": 481
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 485
     },
     {
      "namn": "EC Siekierki",
