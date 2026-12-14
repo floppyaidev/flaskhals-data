@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T11:14Z",
+ "uppdaterad": "2026-12-14T11:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -625,6 +625,16 @@
    "produktion_tid": "2026-12-09T09:00Z",
    "verk": [
     {
+     "namn": "Ringhals 4",
+     "kraftslag": "karnkraft",
+     "mw": 1134,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T12:00Z",
+     "typ": "oplanerat",
+     "orsak": "Start up sequence are taking longer than expected."
+    },
+    {
      "namn": "Ringhals 3",
      "kraftslag": "karnkraft",
      "mw": 1081,
@@ -648,13 +658,6 @@
      "tillganglig_mw": 1172,
      "status": "drift",
      "produktion_mw": 1224
-    },
-    {
-     "namn": "Ringhals 4",
-     "kraftslag": "karnkraft",
-     "mw": 1134,
-     "tillganglig_mw": 1134,
-     "status": "drift"
     },
     {
      "namn": "Forsmark block 2",
