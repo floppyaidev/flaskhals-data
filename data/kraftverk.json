@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T21:44Z",
+ "uppdaterad": "2026-12-14T21:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4579,6 +4579,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Sloe Centrale 10",
+     "kraftslag": "gas",
+     "mw": 435,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 6",
      "kraftslag": "gas",
      "mw": 360,
@@ -4718,13 +4728,6 @@
     },
     {
      "namn": "Sloe Centrale 20",
-     "kraftslag": "gas",
-     "mw": 435,
-     "tillganglig_mw": 435,
-     "status": "drift"
-    },
-    {
-     "namn": "Sloe Centrale 10",
      "kraftslag": "gas",
      "mw": 435,
      "tillganglig_mw": 435,
