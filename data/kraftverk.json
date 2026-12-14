@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T05:59Z",
+ "uppdaterad": "2026-12-14T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2200,8 +2200,11 @@
      "namn": "Avedoerevaerket",
      "kraftslag": "biobransle",
      "mw": 815,
-     "tillganglig_mw": 815,
-     "status": "drift",
+     "tillganglig_mw": 268.0,
+     "status": "begransad",
+     "slut": "2026-12-23T14:00Z",
+     "typ": "planerat",
+     "orsak": "Condenser maintenance",
      "produktion_mw": 495
     },
     {
@@ -4010,9 +4013,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 500.0,
+     "tillganglig_mw": 505.0,
      "status": "begransad",
-     "slut": "2026-12-14T06:00Z",
+     "slut": "2026-12-14T08:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 297
