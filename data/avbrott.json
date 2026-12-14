@@ -1,57 +1,177 @@
 {
- "uppdaterad": "2026-12-14T00:33Z",
+ "uppdaterad": "2026-12-14T01:32Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-12-14T00:15Z",
-  "SE2": "2026-12-14T00:15Z",
-  "SE3": "2026-12-14T00:15Z",
-  "SE4": "2026-12-14T00:15Z",
-  "NO1": "2026-12-14T00:15Z",
-  "NO2": "2026-12-14T00:15Z",
-  "NO3": "2026-12-14T00:15Z",
-  "NO4": "2026-12-14T00:15Z",
-  "NO5": "2026-12-14T00:15Z",
-  "DK1": "2026-12-14T00:15Z",
-  "DK2": "2026-12-14T00:15Z",
-  "FI": "2026-12-14T00:15Z",
-  "EE": "2026-12-14T00:15Z",
-  "LV": "2026-12-14T00:15Z",
-  "LT": "2026-12-14T00:15Z",
-  "DE": "2026-12-14T00:15Z",
-  "PL": "2026-12-14T00:15Z",
-  "NL": "2026-12-13T23:15Z"
+  "SE1": "2026-12-14T01:15Z",
+  "SE2": "2026-12-14T01:15Z",
+  "SE3": "2026-12-14T01:15Z",
+  "SE4": "2026-12-14T01:15Z",
+  "NO1": "2026-12-14T01:15Z",
+  "NO2": "2026-12-14T01:15Z",
+  "NO3": "2026-12-14T01:15Z",
+  "NO4": "2026-12-14T01:15Z",
+  "NO5": "2026-12-14T01:15Z",
+  "DK1": "2026-12-14T01:15Z",
+  "DK2": "2026-12-14T01:15Z",
+  "FI": "2026-12-14T01:15Z",
+  "EE": "2026-12-14T01:15Z",
+  "LV": "2026-12-14T01:15Z",
+  "LT": "2026-12-14T01:15Z",
+  "DE": "2026-12-14T01:15Z",
+  "PL": "2026-12-14T01:15Z",
+  "NL": "2026-12-14T01:15Z"
  },
  "zoner": {
-  "LT": [
+  "NL": [
    {
-    "namn": "Lietuvos elektrine",
+    "namn": "Hollandse Kust West VI",
     "typ": "planerat",
-    "start": "2026-10-22T22:00Z",
-    "slut": "2026-12-17T22:59Z",
-    "nominell_mw": 445.0,
+    "start": "2026-11-20T07:30Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 760.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Technical maintenance.",
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "FLEVO 4",
+    "typ": "planerat",
+    "start": "2026-12-13T00:00Z",
+    "slut": "2026-12-16T23:00Z",
+    "nominell_mw": 443.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
     "kraftslag": "gas"
    },
    {
-    "namn": "Lietuvos elektrine",
+    "namn": "Hemweg",
     "typ": "planerat",
-    "start": "2025-08-11T05:00Z",
-    "slut": "2027-02-07T22:59Z",
-    "nominell_mw": 300.0,
+    "start": "2026-08-28T08:00Z",
+    "slut": "2026-12-18T23:00Z",
+    "nominell_mw": 440.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance.",
+    "orsak": "Other",
     "kraftslag": "gas"
    },
    {
-    "namn": "KruonioHAE",
+    "namn": "Eems 6",
     "typ": "planerat",
-    "start": "2026-05-26T05:00Z",
-    "slut": "2027-04-02T21:59Z",
-    "nominell_mw": 225.0,
+    "start": "2026-10-08T05:00Z",
+    "slut": "2026-12-14T07:00Z",
+    "nominell_mw": 360.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance",
-    "kraftslag": "pumpkraft"
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 6",
+    "typ": "planerat",
+    "start": "2026-12-14T18:15Z",
+    "slut": "2026-12-15T07:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-12-05T00:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2025-12-31T23:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Rijnmond 1",
+    "typ": "oplanerat",
+    "start": "2026-12-09T12:15Z",
+    "slut": "2026-12-14T22:59Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Lage Weide 6",
+    "typ": "planerat",
+    "start": "2026-12-11T22:00Z",
+    "slut": "2026-12-15T15:00Z",
+    "nominell_mw": 247.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "RoCa",
+    "typ": "planerat",
+    "start": "2026-12-11T23:00Z",
+    "slut": "2026-12-14T16:00Z",
+    "nominell_mw": 220.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 6",
+    "typ": "planerat",
+    "start": "2026-12-14T07:00Z",
+    "slut": "2026-12-14T18:15Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 140.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Windpark Gemini",
+    "typ": "planerat",
+    "start": "2026-12-11T10:45Z",
+    "slut": "2026-12-16T16:00Z",
+    "nominell_mw": 600.0,
+    "tillganglig_mw": 450.0,
+    "orsak": null,
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2028-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Rijnmond 1",
+    "typ": "oplanerat",
+    "start": "2026-12-09T12:42Z",
+    "slut": "2026-12-14T22:59Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 125.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Hollandse Kust Zuid",
+    "typ": "planerat",
+    "start": "2026-12-14T07:30Z",
+    "slut": "2026-12-14T15:30Z",
+    "nominell_mw": 1420.0,
+    "tillganglig_mw": 1420.0,
+    "orsak": null,
+    "kraftslag": "vind_hav"
    }
   ],
   "SE1": [
@@ -328,6 +448,38 @@
     "tillganglig_mw": 0.0,
     "orsak": "Planned maintenance.",
     "kraftslag": "gas"
+   }
+  ],
+  "LT": [
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2026-10-22T22:00Z",
+    "slut": "2026-12-17T22:59Z",
+    "nominell_mw": 445.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Technical maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2025-08-11T05:00Z",
+    "slut": "2027-02-07T22:59Z",
+    "nominell_mw": 300.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "KruonioHAE",
+    "typ": "planerat",
+    "start": "2026-05-26T05:00Z",
+    "slut": "2027-04-02T21:59Z",
+    "nominell_mw": 225.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance",
+    "kraftslag": "pumpkraft"
    }
   ],
   "DE": [
@@ -754,6 +906,16 @@
     "kraftslag": "kol"
    },
    {
+    "namn": "Opole",
+    "typ": "planerat",
+    "start": "2026-12-14T01:15Z",
+    "slut": "2026-12-14T02:00Z",
+    "nominell_mw": 829.0,
+    "tillganglig_mw": 332.0,
+    "orsak": "Non-usable capacity due to power plant equipment failure",
+    "kraftslag": "kol"
+   },
+   {
     "namn": "EC Żerań 2",
     "typ": "oplanerat",
     "start": "2026-12-09T00:18Z",
@@ -1122,168 +1284,6 @@
     "tillganglig_mw": 510.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "gas"
-   },
-   {
-    "namn": "Turów",
-    "typ": "planerat",
-    "start": "2026-12-13T23:00Z",
-    "slut": "2026-12-14T03:45Z",
-    "nominell_mw": 444.0,
-    "tillganglig_mw": 341.0,
-    "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "brunkol"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-11-20T07:30Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "FLEVO 4",
-    "typ": "planerat",
-    "start": "2026-12-13T00:00Z",
-    "slut": "2026-12-16T23:00Z",
-    "nominell_mw": 443.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hemweg",
-    "typ": "planerat",
-    "start": "2026-08-28T08:00Z",
-    "slut": "2026-12-18T23:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-10-08T05:00Z",
-    "slut": "2026-12-14T07:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-12-14T18:15Z",
-    "slut": "2026-12-15T07:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-12-05T00:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Rijnmond 1",
-    "typ": "oplanerat",
-    "start": "2026-12-09T12:15Z",
-    "slut": "2026-12-14T22:59Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Lage Weide 6",
-    "typ": "planerat",
-    "start": "2026-12-11T22:00Z",
-    "slut": "2026-12-15T15:00Z",
-    "nominell_mw": 247.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "RoCa",
-    "typ": "planerat",
-    "start": "2026-12-11T23:00Z",
-    "slut": "2026-12-14T16:00Z",
-    "nominell_mw": 220.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 6",
-    "typ": "planerat",
-    "start": "2026-12-14T07:00Z",
-    "slut": "2026-12-14T18:15Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 140.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Windpark Gemini",
-    "typ": "planerat",
-    "start": "2026-12-11T10:45Z",
-    "slut": "2026-12-16T16:00Z",
-    "nominell_mw": 600.0,
-    "tillganglig_mw": 450.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2028-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Rijnmond 1",
-    "typ": "oplanerat",
-    "start": "2026-12-09T12:42Z",
-    "slut": "2026-12-14T22:59Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 125.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust Zuid",
-    "typ": "planerat",
-    "start": "2026-12-14T07:30Z",
-    "slut": "2026-12-14T15:30Z",
-    "nominell_mw": 1420.0,
-    "tillganglig_mw": 1420.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
    }
   ]
  }
