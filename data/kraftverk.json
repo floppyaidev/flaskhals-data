@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T04:59Z",
+ "uppdaterad": "2026-12-14T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1664,9 +1664,9 @@
      "mw": 309,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-14T08:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure due to vibrations",
+     "slut": "2026-12-14T14:00Z",
+     "typ": "planerat",
+     "orsak": "Refilling oil in generator bearing",
      "produktion_mw": 56
     },
     {
@@ -2987,16 +2987,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3774,6 +3764,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -3937,17 +3934,6 @@
      "produktion_mw": 123
     },
     {
-     "namn": "Ostrołęka B",
-     "kraftslag": "kol",
-     "mw": 651,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T05:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 287
-    },
-    {
      "namn": "Porąbka Żar",
      "kraftslag": "pumpkraft",
      "mw": 582,
@@ -4067,6 +4053,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Ostrołęka B",
+     "kraftslag": "kol",
+     "mw": 651,
+     "tillganglig_mw": 651,
+     "status": "drift",
+     "produktion_mw": 287
     },
     {
      "namn": "EC Siekierki",
