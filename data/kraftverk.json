@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T17:14Z",
+ "uppdaterad": "2026-12-14T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,6 +234,26 @@
      "produktion_mw": 229
     },
     {
+     "namn": "Åndberg",
+     "kraftslag": "vind_land",
+     "mw": 286,
+     "tillganglig_mw": 186.0,
+     "status": "begransad",
+     "slut": "2026-12-15T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Technical unavailability due to weather"
+    },
+    {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 131.0,
+     "status": "begransad",
+     "slut": "2026-12-14T19:24Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -252,13 +272,6 @@
      "kraftslag": "vind_land",
      "mw": 288,
      "tillganglig_mw": 288,
-     "status": "drift"
-    },
-    {
-     "namn": "Åndberg",
-     "kraftslag": "vind_land",
-     "mw": 286,
-     "tillganglig_mw": 286,
      "status": "drift"
     },
     {
@@ -296,13 +309,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -4496,7 +4502,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-12T22:00Z",
+   "produktion_tid": "2026-12-13T22:15Z",
    "verk": [
     {
      "namn": "Velsen",
@@ -4636,7 +4642,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 896
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4658,7 +4664,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 718
+     "produktion_mw": 719
     },
     {
      "namn": "Diemen",
@@ -4688,7 +4694,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 434
+     "produktion_mw": 405
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4753,7 +4759,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 199
     },
     {
      "namn": "Eems 4",
@@ -4761,7 +4767,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 257
     },
     {
      "namn": "Eems 3",
@@ -4769,7 +4775,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 173
     },
     {
      "namn": "Delesto 2",
@@ -4785,7 +4791,7 @@
      "mw": 225,
      "tillganglig_mw": 225,
      "status": "drift",
-     "produktion_mw": 143
+     "produktion_mw": 187
     },
     {
      "namn": "RoCa",
@@ -4836,7 +4842,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 66
+     "produktion_mw": 70
     },
     {
      "namn": "PERGEN 2",
@@ -4844,7 +4850,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 68
+     "produktion_mw": 73
     },
     {
      "namn": "Prinses Alexia Windpark",
