@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T09:59Z",
+ "uppdaterad": "2026-12-14T10:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3003,6 +3003,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Windanker",
+     "kraftslag": "vind_hav",
+     "mw": 315,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T13:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3413,13 +3423,6 @@
      "kraftslag": "vind_hav",
      "mw": 319,
      "tillganglig_mw": 319,
-     "status": "drift"
-    },
-    {
-     "namn": "Windanker",
-     "kraftslag": "vind_hav",
-     "mw": 315,
-     "tillganglig_mw": 315,
      "status": "drift"
     },
     {
