@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T20:59Z",
+ "uppdaterad": "2026-12-14T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,16 +234,6 @@
      "produktion_mw": 224
     },
     {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 124.0,
-     "status": "begransad",
-     "slut": "2026-12-14T21:05Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -269,6 +259,13 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
+     "status": "drift"
+    },
+    {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -2047,7 +2044,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-13T17:30Z",
+   "produktion_tid": "2026-12-13T20:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2069,7 +2066,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 57
+     "produktion_mw": 56
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2084,7 +2081,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 267
+     "produktion_mw": 271
     },
     {
      "namn": "Fynsvaerket",
@@ -2092,7 +2089,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 252
+     "produktion_mw": 165
     },
     {
      "namn": "Horns Rev C",
@@ -2122,7 +2119,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 12
+     "produktion_mw": 8
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2154,7 +2151,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 14
+     "produktion_mw": 13
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2170,7 +2167,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 9
+     "produktion_mw": 2
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2183,7 +2180,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-13T17:30Z",
+   "produktion_tid": "2026-12-13T20:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2194,7 +2191,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 149
+     "produktion_mw": 148
     },
     {
      "namn": "Avedoerevaerket",
@@ -2205,7 +2202,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 544
+     "produktion_mw": 546
     },
     {
      "namn": "Asnaesvaerket",
@@ -2235,7 +2232,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 16
+     "produktion_mw": 33
     },
     {
      "namn": "Roedsand 1",
@@ -2243,7 +2240,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 8
+     "produktion_mw": 23
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2998,6 +2995,16 @@
      "slut": "2026-12-21T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T05:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "KW Boxberg",
@@ -3773,13 +3780,6 @@
      "status": "drift"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -4017,9 +4017,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 510.0,
+     "tillganglig_mw": 505.0,
      "status": "begransad",
-     "slut": "2026-12-14T21:00Z",
+     "slut": "2026-12-14T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 485
