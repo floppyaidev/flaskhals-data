@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T06:59Z",
+ "uppdaterad": "2026-12-14T07:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4565,28 +4565,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Eems 6",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T07:00Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
-     "namn": "Eems 5",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T07:02Z",
-     "typ": "oplanerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "Lage Weide 6",
      "kraftslag": "gas",
      "mw": 248,
@@ -4627,6 +4605,17 @@
      "slut": "2026-12-17T16:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Eems 6",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 140.0,
+     "status": "begransad",
+     "slut": "2026-12-14T18:15Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 0
     },
     {
      "namn": "Eemshaven",
@@ -4767,6 +4756,14 @@
     },
     {
      "namn": "Eems 7",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 360,
+     "status": "drift",
+     "produktion_mw": 0
+    },
+    {
+     "namn": "Eems 5",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
