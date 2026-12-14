@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T04:44Z",
+ "uppdaterad": "2026-12-14T04:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -939,7 +939,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-09T01:45Z",
+   "produktion_tid": "2026-12-09T04:45Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -950,7 +950,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 105
+     "produktion_mw": 106
     },
     {
      "namn": "Nedre Vinstra",
@@ -1021,7 +1021,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 90
     },
     {
      "namn": "Solberg2",
@@ -1083,7 +1083,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-09T01:45Z",
+   "produktion_tid": "2026-12-09T04:45Z",
    "verk": [
     {
      "namn": "Kvilldal",
@@ -1094,7 +1094,7 @@
      "slut": "2026-12-17T14:00Z",
      "typ": "planerat",
      "orsak": "Repair fine water leak",
-     "produktion_mw": 213
+     "produktion_mw": 0
     },
     {
      "namn": "Tonstad",
@@ -1116,7 +1116,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 93
+     "produktion_mw": 111
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1134,7 +1134,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 102
     },
     {
      "namn": "Brokke",
@@ -1194,7 +1194,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 109
+     "produktion_mw": 76
     },
     {
      "namn": "Oksla",
@@ -1202,7 +1202,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 199
+     "produktion_mw": 203
     },
     {
      "namn": "Solhom",
@@ -1319,7 +1319,7 @@
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift",
-     "produktion_mw": 88
+     "produktion_mw": 105
     },
     {
      "namn": "Lysebotn",
@@ -1645,7 +1645,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-09T01:45Z",
+   "produktion_tid": "2026-12-09T04:45Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1656,7 +1656,7 @@
      "slut": "2027-01-18T22:59Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 318
+     "produktion_mw": 302
     },
     {
      "namn": "Skjomen",
@@ -1667,7 +1667,7 @@
      "slut": "2026-12-14T08:00Z",
      "typ": "oplanerat",
      "orsak": "Failure due to vibrations",
-     "produktion_mw": 57
+     "produktion_mw": 56
     },
     {
      "namn": "Kobbelv",
@@ -1678,7 +1678,7 @@
      "slut": "2027-03-31T13:00Z",
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
-     "produktion_mw": 117
+     "produktion_mw": 111
     },
     {
      "namn": "Svartisen",
@@ -1714,7 +1714,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 96
+     "produktion_mw": 97
     },
     {
      "namn": "Øvre Røssåga",
@@ -1832,7 +1832,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-09T01:45Z",
+   "produktion_tid": "2026-12-09T04:45Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1843,7 +1843,7 @@
      "slut": "2027-03-08T14:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 257
+     "produktion_mw": 256
     },
     {
      "namn": "Sy Sima",
@@ -1873,7 +1873,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 247
+     "produktion_mw": 318
     },
     {
      "namn": "Jostedal",
@@ -1881,7 +1881,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 270
     },
     {
      "namn": "Aurland3",
@@ -1889,7 +1889,7 @@
      "mw": 270,
      "tillganglig_mw": 270,
      "status": "drift",
-     "produktion_mw": 13
+     "produktion_mw": 0
     },
     {
      "namn": "Fortun",
@@ -1925,7 +1925,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 195
+     "produktion_mw": 206
     },
     {
      "namn": "Borgund",
@@ -1977,7 +1977,7 @@
      "mw": 144,
      "tillganglig_mw": 144,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 4
     },
     {
      "namn": "Aurland2",
@@ -2007,7 +2007,7 @@
      "mw": 110,
      "tillganglig_mw": 110,
      "status": "drift",
-     "produktion_mw": 11
+     "produktion_mw": 0
     },
     {
      "namn": "Bjølvo",
