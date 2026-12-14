@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T01:59Z",
+ "uppdaterad": "2026-12-14T02:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2977,6 +2977,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-14T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "HKW Tiefstack",
      "kraftslag": "kol",
      "mw": 316,
@@ -2993,16 +3003,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-14T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-14T02:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3037,16 +3037,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 75.0,
-     "status": "begransad",
-     "slut": "2026-12-14T02:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3063,16 +3053,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 50.0,
-     "status": "begransad",
-     "slut": "2026-12-14T02:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3241,6 +3221,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3325,6 +3312,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
+     "status": "drift"
+    },
+    {
      "namn": "Offshore-Windpark Veja Mate",
      "kraftslag": "vind_hav",
      "mw": 402,
@@ -3406,13 +3400,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3798,6 +3785,13 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 111,
      "status": "drift"
     },
     {
