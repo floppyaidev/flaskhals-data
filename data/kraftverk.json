@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-14T21:14Z",
+ "uppdaterad": "2026-12-14T21:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,6 +234,36 @@
      "produktion_mw": 224
     },
     {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 67.0,
+     "status": "begransad",
+     "slut": "2026-12-14T22:45Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 84.0,
+     "status": "begransad",
+     "slut": "2026-12-14T22:45Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
+     "namn": "Skaftåsen",
+     "kraftslag": "vind_land",
+     "mw": 231,
+     "tillganglig_mw": 121.0,
+     "status": "begransad",
+     "slut": "2026-12-14T22:45Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -259,13 +289,6 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
-     "status": "drift"
-    },
-    {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -299,24 +322,10 @@
      "status": "drift"
     },
     {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
-     "status": "drift"
-    },
-    {
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
      "tillganglig_mw": 237,
-     "status": "drift"
-    },
-    {
-     "namn": "Skaftåsen",
-     "kraftslag": "vind_land",
-     "mw": 231,
-     "tillganglig_mw": 231,
      "status": "drift"
     },
     {
@@ -1670,6 +1679,16 @@
      "produktion_mw": 116
     },
     {
+     "namn": "Nedre Røssåga",
+     "kraftslag": "vattenkraft",
+     "mw": 369,
+     "tillganglig_mw": 130.0,
+     "status": "begransad",
+     "slut": "2026-12-15T14:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing on intake."
+    },
+    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1681,13 +1700,6 @@
      "kraftslag": "vind_land",
      "mw": 400,
      "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
-     "namn": "Nedre Røssåga",
-     "kraftslag": "vattenkraft",
-     "mw": 369,
-     "tillganglig_mw": 369,
      "status": "drift"
     },
     {
