@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T01:15Z",
+ "uppdaterad": "2026-12-15T01:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,26 +234,6 @@
      "produktion_mw": 223
     },
     {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 67.0,
-     "status": "begransad",
-     "slut": "2026-12-15T01:17Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 100.0,
-     "status": "begransad",
-     "slut": "2026-12-15T01:17Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -279,6 +259,13 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
+     "status": "drift"
+    },
+    {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -309,6 +296,13 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
+     "status": "drift"
+    },
+    {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -2954,9 +2948,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
+     "slut": "2026-12-15T07:00Z",
+     "typ": "oplanerat",
+     "orsak": null
     },
     {
      "namn": "Gersteinwerk",
@@ -2976,6 +2970,16 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T23:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3007,6 +3011,16 @@
      "slut": "2026-12-17T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 200.0,
+     "status": "begransad",
+     "slut": "2026-12-15T05:15Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Schluchsee",
@@ -3059,16 +3073,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 110.0,
-     "status": "begransad",
-     "slut": "2026-12-19T11:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3113,13 +3117,6 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
-     "mw": 900,
-     "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
@@ -3339,13 +3336,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3577,6 +3567,13 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
