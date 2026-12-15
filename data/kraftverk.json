@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T12:59Z",
+ "uppdaterad": "2026-12-15T13:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3011,6 +3011,16 @@
      "orsak": null
     },
     {
+     "namn": "Kraftwerk Walheim",
+     "kraftslag": "olja",
+     "mw": 136,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T13:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3737,13 +3747,6 @@
     {
      "namn": "GuD Sued",
      "kraftslag": "gas",
-     "mw": 136,
-     "tillganglig_mw": 136,
-     "status": "drift"
-    },
-    {
-     "namn": "Kraftwerk Walheim",
-     "kraftslag": "olja",
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift"
