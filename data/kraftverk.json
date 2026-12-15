@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T09:59Z",
+ "uppdaterad": "2026-12-15T10:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2727,7 +2727,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-13T21:00Z",
+   "produktion_tid": "2026-12-14T21:00Z",
    "verk": [
     {
      "namn": "RTEC2-2",
@@ -4025,6 +4025,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 505.0,
+     "status": "begransad",
+     "slut": "2026-12-15T20:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 481
+    },
+    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4067,14 +4078,6 @@
      "tillganglig_mw": 651,
      "status": "drift",
      "produktion_mw": 587
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 481
     },
     {
      "namn": "EC Siekierki",
