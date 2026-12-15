@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T18:14Z",
+ "uppdaterad": "2026-12-15T18:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3852,7 +3852,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-15T14:30Z",
+   "produktion_tid": "2026-12-15T17:30Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3863,7 +3863,7 @@
      "slut": "2026-12-19T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3857
+     "produktion_mw": 3906
     },
     {
      "namn": "Opole",
@@ -3874,7 +3874,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1955
+     "produktion_mw": 2051
     },
     {
      "namn": "Kozienice 2",
@@ -3885,7 +3885,7 @@
      "slut": "2026-12-20T21:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 534
+     "produktion_mw": 512
     },
     {
      "namn": "Turów",
@@ -3896,7 +3896,7 @@
      "slut": "2026-12-16T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1307
+     "produktion_mw": 1270
     },
     {
      "namn": "Połaniec",
@@ -3907,7 +3907,7 @@
      "slut": "2026-12-16T13:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 581
+     "produktion_mw": 564
     },
     {
      "namn": "Jaworzno 3",
@@ -3918,7 +3918,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 331
+     "produktion_mw": 277
     },
     {
      "namn": "Rybnik",
@@ -3940,7 +3940,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 566
+     "produktion_mw": 345
     },
     {
      "namn": "Porąbka Żar",
@@ -3951,7 +3951,7 @@
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 136
+     "produktion_mw": 135
     },
     {
      "namn": "EC Żerań 2",
@@ -4022,7 +4022,7 @@
      "slut": "2026-12-15T20:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 480
+     "produktion_mw": 276
     },
     {
      "namn": "Jaworzno 2",
@@ -4041,7 +4041,7 @@
      "mw": 1674,
      "tillganglig_mw": 1674,
      "status": "drift",
-     "produktion_mw": 1448
+     "produktion_mw": 1328
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4063,7 +4063,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 630
+     "produktion_mw": 541
     },
     {
      "namn": "Żarnowiec",
@@ -4099,7 +4099,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 394
+     "produktion_mw": 300
     },
     {
      "namn": "Pątnów 2",
@@ -4107,7 +4107,7 @@
      "mw": 441,
      "tillganglig_mw": 441,
      "status": "drift",
-     "produktion_mw": 393
+     "produktion_mw": 170
     },
     {
      "namn": "Kraków Łęg",
@@ -4115,7 +4115,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 88
+     "produktion_mw": 91
     },
     {
      "namn": "PKN Orlen",
@@ -4172,7 +4172,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 215
+     "produktion_mw": 213
     },
     {
      "namn": "Wrocław",
@@ -4337,7 +4337,7 @@
      "mw": 117,
      "tillganglig_mw": 117,
      "status": "drift",
-     "produktion_mw": 92
+     "produktion_mw": 91
     },
     {
      "namn": "Azoty Tarnów",
@@ -4503,7 +4503,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-13T22:15Z",
+   "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
      "namn": "Maasvlakte",
@@ -4587,6 +4587,17 @@
      "orsak": null
     },
     {
+     "namn": "Eems 6",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T23:00Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 0
+    },
+    {
      "namn": "Lage Weide 6",
      "kraftslag": "gas",
      "mw": 248,
@@ -4629,17 +4640,6 @@
      "orsak": null
     },
     {
-     "namn": "Eems 6",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 300.0,
-     "status": "begransad",
-     "slut": "2026-12-15T18:15Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "Eemshaven",
      "kraftslag": "kol",
      "mw": 1580,
@@ -4666,7 +4666,7 @@
      "mw": 928,
      "tillganglig_mw": 928,
      "status": "drift",
-     "produktion_mw": 896
+     "produktion_mw": 0
     },
     {
      "namn": "OWF Hollandse Kust Noord",
@@ -4688,7 +4688,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 719
+     "produktion_mw": 716
     },
     {
      "namn": "Diemen",
@@ -4718,7 +4718,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 405
+     "produktion_mw": 197
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4769,7 +4769,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 199
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 4",
@@ -4777,7 +4777,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 257
+     "produktion_mw": 0
     },
     {
      "namn": "Eems 3",
@@ -4785,7 +4785,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 173
+     "produktion_mw": 0
     },
     {
      "namn": "Delesto 2",
@@ -4801,7 +4801,7 @@
      "mw": 225,
      "tillganglig_mw": 225,
      "status": "drift",
-     "produktion_mw": 187
+     "produktion_mw": 136
     },
     {
      "namn": "RoCa",
@@ -4852,7 +4852,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 70
+     "produktion_mw": 67
     },
     {
      "namn": "PERGEN 2",
@@ -4860,7 +4860,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 73
+     "produktion_mw": 69
     },
     {
      "namn": "Prinses Alexia Windpark",
