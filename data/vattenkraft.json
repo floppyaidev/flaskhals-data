@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T11:14Z",
+ "uppdaterad": "2026-12-15T11:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -169,7 +169,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6434,
+     "tillganglig_mw": 6114,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -191,6 +191,13 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
+      },
+      {
+       "namn": "Saurdal Magasin",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 320,
+       "slut": "2026-12-16T14:00Z",
+       "orsak": "Pump function in Saurdal unavailable. Generators available as normal in periode one. In periode two test of pumps, generators unavailable."
       }
      ],
      "produktion_mw": 3204,
@@ -232,7 +239,7 @@
        "namn": "Nedre Røssåga",
        "tillganglig_mw": 0.0,
        "nominell_mw": 369,
-       "slut": "2026-12-15T14:00Z",
+       "slut": "2026-12-16T14:00Z",
        "orsak": "Icing on intake."
       },
       {
@@ -342,7 +349,7 @@
        "namn": "Vorarlberger Illwerke AG",
        "tillganglig_mw": 0.0,
        "nominell_mw": 2142,
-       "slut": "2026-12-16T11:00Z",
+       "slut": "2026-12-16T15:00Z",
        "orsak": null
       },
       {
