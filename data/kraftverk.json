@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T20:15Z",
+ "uppdaterad": "2026-12-15T20:34Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1843,7 +1843,7 @@
      "mw": 840,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-03-08T14:00Z",
+     "slut": "2027-04-19T13:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
      "produktion_mw": 243
@@ -2762,7 +2762,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-14T16:45Z",
+   "produktion_tid": "2026-12-14T18:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2944,16 +2944,6 @@
      "slut": "2026-12-26T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
     },
     {
      "namn": "Gersteinwerk",
@@ -3290,6 +3280,13 @@
      "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
