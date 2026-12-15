@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T02:14Z",
+ "uppdaterad": "2026-12-15T02:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -234,6 +234,16 @@
      "produktion_mw": 223
     },
     {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 67.0,
+     "status": "begransad",
+     "slut": "2026-12-15T03:48Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -259,13 +269,6 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
-     "status": "drift"
-    },
-    {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
