@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T08:59Z",
+ "uppdaterad": "2026-12-15T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3873,7 +3873,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-15T05:15Z",
+   "produktion_tid": "2026-12-15T08:15Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3884,7 +3884,7 @@
      "slut": "2026-12-19T17:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3910
+     "produktion_mw": 3841
     },
     {
      "namn": "Opole",
@@ -3895,7 +3895,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1917
+     "produktion_mw": 2279
     },
     {
      "namn": "Kozienice 2",
@@ -3906,7 +3906,7 @@
      "slut": "2026-12-20T21:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1060
+     "produktion_mw": 531
     },
     {
      "namn": "Turów",
@@ -3917,7 +3917,7 @@
      "slut": "2026-12-16T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1102
+     "produktion_mw": 1141
     },
     {
      "namn": "Kozienice 1",
@@ -3928,7 +3928,7 @@
      "slut": "2026-12-15T11:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1149
+     "produktion_mw": 1446
     },
     {
      "namn": "Połaniec",
@@ -3939,7 +3939,7 @@
      "slut": "2026-12-16T16:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 480
+     "produktion_mw": 610
     },
     {
      "namn": "Jaworzno 3",
@@ -3950,7 +3950,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 313
+     "produktion_mw": 373
     },
     {
      "namn": "Rybnik",
@@ -3961,7 +3961,7 @@
      "slut": "2026-12-21T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 122
+     "produktion_mw": 123
     },
     {
      "namn": "Porąbka Żar",
@@ -3971,7 +3971,8 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul"
+     "orsak": "Long-term planned overhaul",
+     "produktion_mw": 80
     },
     {
      "namn": "EC Żerań 2",
@@ -4024,27 +4025,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 554.0,
-     "status": "begransad",
-     "slut": "2026-12-15T09:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-15T09:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 415
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4064,7 +4044,14 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 596
+     "produktion_mw": 765
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4079,7 +4066,7 @@
      "mw": 651,
      "tillganglig_mw": 651,
      "status": "drift",
-     "produktion_mw": 564
+     "produktion_mw": 587
     },
     {
      "namn": "Płock",
@@ -4087,7 +4074,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 279
+     "produktion_mw": 481
     },
     {
      "namn": "EC Siekierki",
@@ -4116,7 +4103,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 367
+     "produktion_mw": 434
     },
     {
      "namn": "Pątnów 2",
@@ -4124,7 +4111,7 @@
      "mw": 441,
      "tillganglig_mw": 441,
      "status": "drift",
-     "produktion_mw": 314
+     "produktion_mw": 417
     },
     {
      "namn": "Kraków Łęg",
@@ -4132,7 +4119,7 @@
      "mw": 393,
      "tillganglig_mw": 393,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 176
     },
     {
      "namn": "PKN Orlen",
@@ -4146,8 +4133,7 @@
      "kraftslag": "kol",
      "mw": 300,
      "tillganglig_mw": 300,
-     "status": "drift",
-     "produktion_mw": 64
+     "status": "drift"
     },
     {
      "namn": "Karolin 2",
@@ -4190,7 +4176,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 213
+     "produktion_mw": 217
     },
     {
      "namn": "Wrocław",
@@ -4204,8 +4190,7 @@
      "kraftslag": "kol",
      "mw": 208,
      "tillganglig_mw": 208,
-     "status": "drift",
-     "produktion_mw": 55
+     "status": "drift"
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4234,7 +4219,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 189
+     "produktion_mw": 192
     },
     {
      "namn": "Mondi Świecie",
@@ -4263,7 +4248,7 @@
      "mw": 171,
      "tillganglig_mw": 171,
      "status": "drift",
-     "produktion_mw": 172
+     "produktion_mw": 173
     },
     {
      "namn": "Żydowo",
@@ -4292,7 +4277,15 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 122
+     "produktion_mw": 126
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 556
     },
     {
      "namn": "Blachownia",
@@ -4525,6 +4518,16 @@
    "produktion_tid": "2026-12-13T22:15Z",
    "verk": [
     {
+     "namn": "Maasvlakte",
+     "kraftslag": "kol",
+     "mw": 1070,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T11:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Velsen",
      "kraftslag": "gas",
      "mw": 869,
@@ -4657,13 +4660,6 @@
      "kraftslag": "gas",
      "mw": 1304,
      "tillganglig_mw": 1304,
-     "status": "drift"
-    },
-    {
-     "namn": "Maasvlakte",
-     "kraftslag": "kol",
-     "mw": 1070,
-     "tillganglig_mw": 1070,
      "status": "drift"
     },
     {
