@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T10:59Z",
+ "uppdaterad": "2026-12-15T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -243,16 +243,6 @@
      "produktion_mw": 273
     },
     {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 67.0,
-     "status": "begransad",
-     "slut": "2026-12-15T11:01Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Krångede",
      "kraftslag": "vattenkraft",
      "mw": 266,
@@ -289,6 +279,13 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
+     "status": "drift"
+    },
+    {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -2971,16 +2968,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3280,6 +3267,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -3920,17 +3914,6 @@
      "produktion_mw": 1141
     },
     {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T11:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage",
-     "produktion_mw": 1446
-    },
-    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4034,6 +4017,14 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 481
+    },
+    {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 1674,
+     "status": "drift",
+     "produktion_mw": 1446
     },
     {
      "namn": "Elektrownia Gryfino",
