@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T14:15Z",
+ "uppdaterad": "2026-12-15T14:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2936,7 +2936,7 @@
      "mw": 960,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-23T15:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3048,16 +3048,6 @@
      "status": "begransad",
      "slut": "2026-12-15T21:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 466.9,
-     "status": "begransad",
-     "slut": "2026-12-16T15:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3245,6 +3235,13 @@
      "kraftslag": "gas",
      "mw": 608,
      "tillganglig_mw": 608,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
      "status": "drift"
     },
     {
