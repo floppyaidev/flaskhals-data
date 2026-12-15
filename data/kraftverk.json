@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T04:59Z",
+ "uppdaterad": "2026-12-15T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2993,16 +2993,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3775,6 +3765,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
@@ -4565,16 +4562,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Sloe Centrale 10",
-     "kraftslag": "gas",
-     "mw": 435,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eems 6",
      "kraftslag": "gas",
      "mw": 360,
@@ -4714,6 +4701,13 @@
     },
     {
      "namn": "Sloe Centrale 20",
+     "kraftslag": "gas",
+     "mw": 435,
+     "tillganglig_mw": 435,
+     "status": "drift"
+    },
+    {
+     "namn": "Sloe Centrale 10",
      "kraftslag": "gas",
      "mw": 435,
      "tillganglig_mw": 435,
