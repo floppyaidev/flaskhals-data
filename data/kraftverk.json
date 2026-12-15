@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T09:14Z",
+ "uppdaterad": "2026-12-15T09:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -243,6 +243,16 @@
      "produktion_mw": 338
     },
     {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 67.0,
+     "status": "begransad",
+     "slut": "2026-12-15T11:01Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Krångede",
      "kraftslag": "vattenkraft",
      "mw": 266,
@@ -279,13 +289,6 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
-     "status": "drift"
-    },
-    {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -3038,16 +3041,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 200.0,
-     "status": "begransad",
-     "slut": "2026-12-15T09:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3145,6 +3138,13 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
+     "mw": 900,
+     "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
