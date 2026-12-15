@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T00:59Z",
+ "uppdaterad": "2026-12-15T01:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2270,7 +2270,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-09T22:00Z",
+   "produktion_tid": "2026-12-10T01:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2281,7 +2281,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 741
+     "produktion_mw": 740
     },
     {
      "namn": "Olkiluoto 3",
@@ -2313,7 +2313,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 502
+     "produktion_mw": 503
     },
     {
      "namn": "Loviisa 2",
@@ -2382,7 +2382,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 169
+     "produktion_mw": 174
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2390,7 +2390,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 191
+     "produktion_mw": 198
     },
     {
      "namn": "Tahkoluoto",
@@ -2470,7 +2470,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 74
+     "produktion_mw": 55
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2529,7 +2529,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 78
+     "produktion_mw": 42
     },
     {
      "namn": "Haapaniemi",
@@ -2588,7 +2588,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 74
     },
     {
      "namn": "Olkiluoto kt",
@@ -2603,7 +2603,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 39
+     "produktion_mw": 34
     },
     {
      "namn": "Paskoonharju",
@@ -2626,7 +2626,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 49
+     "produktion_mw": 53
     },
     {
      "namn": "Metsälä",
@@ -2666,7 +2666,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-14T21:45Z",
+   "produktion_tid": "2026-12-15T00:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2674,7 +2674,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 499
+     "produktion_mw": 375
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2682,7 +2682,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 156
+     "produktion_mw": 162
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2919,6 +2919,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Hamm-Uentrop",
+     "kraftslag": "gas",
+     "mw": 850,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T17:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3126,13 +3136,6 @@
      "kraftslag": "gas",
      "mw": 866,
      "tillganglig_mw": 866,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Hamm-Uentrop",
-     "kraftslag": "gas",
-     "mw": 850,
-     "tillganglig_mw": 850,
      "status": "drift"
     },
     {
