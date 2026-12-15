@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T17:14Z",
+ "uppdaterad": "2026-12-15T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2896,16 +2896,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -3101,6 +3091,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -4546,7 +4543,7 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-16T22:59Z",
-     "typ": "oplanerat",
+     "typ": "planerat",
      "orsak": null
     },
     {
