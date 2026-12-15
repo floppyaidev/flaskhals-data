@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T22:58Z",
+ "uppdaterad": "2026-12-15T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2267,7 +2267,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-10T20:00Z",
+   "produktion_tid": "2026-12-10T23:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2278,7 +2278,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 742
+     "produktion_mw": 740
     },
     {
      "namn": "Olkiluoto 3",
@@ -2318,7 +2318,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 512
+     "produktion_mw": 513
     },
     {
      "namn": "Vuosaari",
@@ -2379,7 +2379,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 167
+     "produktion_mw": 163
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2387,7 +2387,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 177
+     "produktion_mw": 181
     },
     {
      "namn": "Tahkoluoto",
@@ -2467,7 +2467,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 84
+     "produktion_mw": 86
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2526,7 +2526,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 87
     },
     {
      "namn": "Haapaniemi",
@@ -2585,7 +2585,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 88
     },
     {
      "namn": "Olkiluoto kt",
@@ -2600,7 +2600,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 34
+     "produktion_mw": 50
     },
     {
      "namn": "Paskoonharju",
@@ -2623,7 +2623,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 62
+     "produktion_mw": 59
     },
     {
      "namn": "Metsälä",
@@ -2963,16 +2963,6 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T23:00Z",
-     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3353,6 +3343,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3935,17 +3932,6 @@
      "produktion_mw": 271
     },
     {
-     "namn": "Rybnik",
-     "kraftslag": "kol",
-     "mw": 835,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-15T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 123
-    },
-    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -4058,6 +4044,14 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 536
+    },
+    {
+     "namn": "Rybnik",
+     "kraftslag": "kol",
+     "mw": 835,
+     "tillganglig_mw": 835,
+     "status": "drift",
+     "produktion_mw": 123
     },
     {
      "namn": "Żarnowiec",
