@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T00:13Z",
+ "uppdaterad": "2026-12-15T00:35Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1665,6 +1665,16 @@
      "produktion_mw": 118
     },
     {
+     "namn": "Nedre Røssåga",
+     "kraftslag": "vattenkraft",
+     "mw": 369,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T14:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing on intake."
+    },
+    {
      "namn": "Kobbelv",
      "kraftslag": "vattenkraft",
      "mw": 300,
@@ -1674,16 +1684,6 @@
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
      "produktion_mw": 104
-    },
-    {
-     "namn": "Nedre Røssåga",
-     "kraftslag": "vattenkraft",
-     "mw": 369,
-     "tillganglig_mw": 130.0,
-     "status": "begransad",
-     "slut": "2026-12-15T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Icing on intake."
     },
     {
      "namn": "Svartisen",
@@ -2053,7 +2053,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-13T20:45Z",
+   "produktion_tid": "2026-12-14T00:15Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2075,7 +2075,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 56
+     "produktion_mw": 57
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2090,7 +2090,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 271
+     "produktion_mw": 269
     },
     {
      "namn": "Fynsvaerket",
@@ -2098,7 +2098,7 @@
      "mw": 407,
      "tillganglig_mw": 407,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 122
     },
     {
      "namn": "Horns Rev C",
@@ -2128,7 +2128,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 8
+     "produktion_mw": 51
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2144,7 +2144,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 24
+     "produktion_mw": 49
     },
     {
      "namn": "Solar Park Holsted",
@@ -2160,7 +2160,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 13
+     "produktion_mw": 37
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2176,7 +2176,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 2
+     "produktion_mw": 25
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2189,7 +2189,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-13T20:45Z",
+   "produktion_tid": "2026-12-14T00:15Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2211,7 +2211,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 546
+     "produktion_mw": 545
     },
     {
      "namn": "Asnaesvaerket",
@@ -2241,7 +2241,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 33
+     "produktion_mw": 1
     },
     {
      "namn": "Roedsand 1",
@@ -2249,7 +2249,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 23
+     "produktion_mw": 0
     },
     {
      "namn": "Solar Park Lidsø",
