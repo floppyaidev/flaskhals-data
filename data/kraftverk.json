@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T14:44Z",
+ "uppdaterad": "2026-12-15T15:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -243,16 +243,6 @@
      "produktion_mw": 299
     },
     {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 67.0,
-     "status": "begransad",
-     "slut": "2026-12-15T14:57Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Krångede",
      "kraftslag": "vattenkraft",
      "mw": 266,
@@ -289,6 +279,13 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
+     "status": "drift"
+    },
+    {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -954,7 +951,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-10T11:45Z",
+   "produktion_tid": "2026-12-10T15:00Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -965,7 +962,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 91
+     "produktion_mw": 93
     },
     {
      "namn": "Nedre Vinstra",
@@ -1098,7 +1095,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-10T11:45Z",
+   "produktion_tid": "2026-12-10T15:00Z",
    "verk": [
     {
      "namn": "Kvilldal",
@@ -1120,7 +1117,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 0
+     "produktion_mw": 286
     },
     {
      "namn": "Holen",
@@ -1131,7 +1128,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 114
+     "produktion_mw": 113
     },
     {
      "namn": "Saurdal Magasin",
@@ -1159,7 +1156,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 188
+     "produktion_mw": 302
     },
     {
      "namn": "Brokke",
@@ -1189,7 +1186,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 87
     },
     {
      "namn": "Sønnå",
@@ -1212,7 +1209,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 196
     },
     {
      "namn": "Oksla",
@@ -1220,7 +1217,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 204
     },
     {
      "namn": "Solhom",
@@ -1236,7 +1233,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 41
+     "produktion_mw": 100
     },
     {
      "namn": "Vemork",
@@ -1337,7 +1334,7 @@
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift",
-     "produktion_mw": 127
+     "produktion_mw": 128
     },
     {
      "namn": "Lysebotn",
@@ -1663,7 +1660,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-10T11:45Z",
+   "produktion_tid": "2026-12-10T15:00Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1674,7 +1671,7 @@
      "slut": "2027-01-25T23:00Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 386
+     "produktion_mw": 385
     },
     {
      "namn": "Nedre Røssåga",
@@ -1717,7 +1714,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 278
+     "produktion_mw": 246
     },
     {
      "namn": "Melkøya",
@@ -1732,7 +1729,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 99
     },
     {
      "namn": "Øvre Røssåga",
@@ -1850,7 +1847,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-10T11:45Z",
+   "produktion_tid": "2026-12-10T15:00Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1861,7 +1858,7 @@
      "slut": "2027-03-08T14:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 214
+     "produktion_mw": 250
     },
     {
      "namn": "Sy Sima",
@@ -1883,7 +1880,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 375
+     "produktion_mw": 374
     },
     {
      "namn": "Evanger",
@@ -1891,7 +1888,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 248
+     "produktion_mw": 262
     },
     {
      "namn": "Jostedal",
@@ -1899,7 +1896,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 74
+     "produktion_mw": 222
     },
     {
      "namn": "Aurland3",
@@ -1943,7 +1940,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 191
+     "produktion_mw": 193
     },
     {
      "namn": "Borgund",
@@ -1951,7 +1948,7 @@
      "mw": 213,
      "tillganglig_mw": 213,
      "status": "drift",
-     "produktion_mw": 151
+     "produktion_mw": 150
     },
     {
      "namn": "Nore 1",
@@ -2025,7 +2022,7 @@
      "mw": 110,
      "tillganglig_mw": 110,
      "status": "drift",
-     "produktion_mw": 19
+     "produktion_mw": 0
     },
     {
      "namn": "Bjølvo",
@@ -4628,6 +4625,16 @@
      "orsak": null
     },
     {
+     "namn": "TNZ150 ELSTA",
+     "kraftslag": "gas",
+     "mw": 455,
+     "tillganglig_mw": 332.0,
+     "status": "begransad",
+     "slut": "2026-12-24T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 6",
      "kraftslag": "gas",
      "mw": 360,
@@ -4718,13 +4725,6 @@
      "tillganglig_mw": 464,
      "status": "drift",
      "produktion_mw": 405
-    },
-    {
-     "namn": "TNZ150 ELSTA",
-     "kraftslag": "gas",
-     "mw": 455,
-     "tillganglig_mw": 455,
-     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
