@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T05:14Z",
+ "uppdaterad": "2026-12-15T05:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,36 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 295
+    },
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 175.0,
+     "status": "begransad",
+     "slut": "2026-12-15T17:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 178.0,
+     "status": "begransad",
+     "slut": "2026-12-15T17:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 113.0,
+     "status": "begransad",
+     "slut": "2026-12-15T17:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
     },
     {
      "namn": "Harsprånget",
@@ -52,20 +82,6 @@
      "produktion_mw": 197
     },
     {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 374,
-     "status": "drift"
-    },
-    {
      "namn": "Ritsem",
      "kraftslag": "vattenkraft",
      "mw": 334,
@@ -100,13 +116,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 57
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 270,
-     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -234,6 +243,16 @@
      "produktion_mw": 228
     },
     {
+     "namn": "Kölvallen Vindpark",
+     "kraftslag": "vind_land",
+     "mw": 277,
+     "tillganglig_mw": 67.0,
+     "status": "begransad",
+     "slut": "2026-12-15T07:10Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Björnberget Vindkraft",
      "kraftslag": "vind_land",
      "mw": 372,
@@ -259,13 +278,6 @@
      "kraftslag": "vind_land",
      "mw": 286,
      "tillganglig_mw": 286,
-     "status": "drift"
-    },
-    {
-     "namn": "Kölvallen Vindpark",
-     "kraftslag": "vind_land",
-     "mw": 277,
-     "tillganglig_mw": 277,
      "status": "drift"
     },
     {
@@ -2893,6 +2905,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2948,9 +2970,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-15T07:00Z",
-     "typ": "oplanerat",
-     "orsak": null
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
     },
     {
      "namn": "Gersteinwerk",
@@ -3008,7 +3030,7 @@
      "mw": 900,
      "tillganglig_mw": 200.0,
      "status": "begransad",
-     "slut": "2026-12-15T05:15Z",
+     "slut": "2026-12-15T06:00Z",
      "typ": "planerat",
      "orsak": "Other"
     },
@@ -3063,6 +3085,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-19T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3088,13 +3120,6 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3560,13 +3585,6 @@
      "status": "drift"
     },
     {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
-     "status": "drift"
-    },
-    {
      "namn": "Trianel Windpark Borkum II",
      "kraftslag": "vind_hav",
      "mw": 200,
@@ -4010,6 +4028,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 510.0,
+     "status": "begransad",
+     "slut": "2026-12-15T06:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 446
+    },
+    {
      "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
@@ -4056,14 +4085,6 @@
      "tillganglig_mw": 651,
      "status": "drift",
      "produktion_mw": 504
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 446
     },
     {
      "namn": "EC Siekierki",
