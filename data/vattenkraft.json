@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-15T15:48Z",
+ "uppdaterad": "2026-12-15T16:02Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-10T12:00Z",
+   "produktion_tid": "2026-12-10T16:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 2116,
+     "produktion_mw": 2201,
      "med_produktion": 9
     },
     {
@@ -28,13 +28,13 @@
      "nominell_mw": 589,
      "tillganglig_mw": 589,
      "avbrott": [],
-     "produktion_mw": 3,
+     "produktion_mw": 169,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-10T12:00Z",
+   "produktion_tid": "2026-12-10T16:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -50,7 +50,7 @@
        "orsak": "Grid maintenance"
       }
      ],
-     "produktion_mw": 299,
+     "produktion_mw": 355,
      "med_produktion": 1
     },
     {
@@ -109,7 +109,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-10T12:00Z",
+   "produktion_tid": "2026-12-10T16:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -117,7 +117,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 118,
+     "produktion_mw": 165,
      "med_produktion": 1
     },
     {
