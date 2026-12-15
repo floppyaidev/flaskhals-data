@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-15T09:44Z",
+ "uppdaterad": "2026-12-15T09:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-10T06:00Z",
+   "produktion_tid": "2026-12-10T09:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -15,7 +15,7 @@
      "typ": "planerat",
      "orsak": "Maintenance",
      "alv": "Luleälven",
-     "produktion_mw": 296
+     "produktion_mw": 295
     },
     {
      "namn": "Djupdal",
@@ -54,7 +54,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 390
+     "produktion_mw": 385
     },
     {
      "namn": "MarkbygdenETT",
@@ -70,7 +70,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 444
+     "produktion_mw": 322
     },
     {
      "namn": "Porjus",
@@ -88,7 +88,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 279
+     "produktion_mw": 266
     },
     {
      "namn": "Ligga",
@@ -115,7 +115,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 57
+     "produktion_mw": 58
     },
     {
      "namn": "Markbygden 2 North",
@@ -228,7 +228,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-10T06:00Z",
+   "produktion_tid": "2026-12-10T09:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -240,7 +240,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 338
+     "produktion_mw": 273
     },
     {
      "namn": "Kölvallen Vindpark",
@@ -637,7 +637,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-10T06:00Z",
+   "produktion_tid": "2026-12-10T09:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -707,7 +707,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 60
+     "produktion_mw": 182
     },
     {
      "namn": "Stenungsund B3",
@@ -856,7 +856,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-10T06:00Z",
+   "produktion_tid": "2026-12-10T09:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
