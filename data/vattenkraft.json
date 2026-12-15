@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-15T06:44Z",
+ "uppdaterad": "2026-12-15T07:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-10T03:00Z",
+   "produktion_tid": "2026-12-10T06:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -19,7 +19,7 @@
        "orsak": "Maintenance"
       }
      ],
-     "produktion_mw": 1914,
+     "produktion_mw": 2167,
      "med_produktion": 9
     },
     {
@@ -34,7 +34,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-10T03:00Z",
+   "produktion_tid": "2026-12-10T06:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -50,15 +50,23 @@
        "orsak": "Grid maintenance"
       }
      ],
-     "produktion_mw": 228,
+     "produktion_mw": 338,
      "med_produktion": 1
     },
     {
      "alv": "Indalsälven",
      "verk": 7,
      "nominell_mw": 1090,
-     "tillganglig_mw": 1090,
-     "avbrott": [],
+     "tillganglig_mw": 950.0,
+     "avbrott": [
+      {
+       "namn": "Krångede",
+       "tillganglig_mw": 126.0,
+       "nominell_mw": 266,
+       "slut": "2026-12-15T19:00Z",
+       "orsak": "Neccesary maintenance work."
+      }
+     ],
      "produktion_mw": 0,
      "med_produktion": 0
     },
@@ -101,7 +109,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-10T03:00Z",
+   "produktion_tid": "2026-12-10T06:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -109,7 +117,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 0,
+     "produktion_mw": 60,
      "med_produktion": 1
     },
     {
@@ -328,7 +336,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 3172.0,
+     "tillganglig_mw": 2692.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -363,6 +371,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 870,
        "slut": "2026-12-20T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Waldeck II",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 480,
+       "slut": "2026-12-15T11:00Z",
        "orsak": null
       },
       {
