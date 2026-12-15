@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-15T12:45Z",
+ "uppdaterad": "2026-12-15T12:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-10T09:00Z",
+   "produktion_tid": "2026-12-10T12:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -54,7 +54,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 385
+     "produktion_mw": 386
     },
     {
      "namn": "MarkbygdenETT",
@@ -70,7 +70,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 322
+     "produktion_mw": 406
     },
     {
      "namn": "Porjus",
@@ -79,7 +79,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 197
+     "produktion_mw": 198
     },
     {
      "namn": "Ritsem",
@@ -88,7 +88,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 266
+     "produktion_mw": 270
     },
     {
      "namn": "Ligga",
@@ -106,7 +106,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 226
+     "produktion_mw": 225
     },
     {
      "namn": "Porsi",
@@ -216,7 +216,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 0
+     "produktion_mw": 3
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -228,7 +228,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-10T09:00Z",
+   "produktion_tid": "2026-12-10T12:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -240,7 +240,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 273
+     "produktion_mw": 299
     },
     {
      "namn": "Krångede",
@@ -634,7 +634,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-10T09:00Z",
+   "produktion_tid": "2026-12-10T12:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -679,7 +679,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1226
+     "produktion_mw": 1227
     },
     {
      "namn": "Forsmark block 2",
@@ -687,7 +687,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 914
+     "produktion_mw": 913
     },
     {
      "namn": "Forsmark block 1",
@@ -704,7 +704,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 182
+     "produktion_mw": 118
     },
     {
      "namn": "Stenungsund B3",
@@ -726,7 +726,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 37
+     "produktion_mw": 36
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -853,7 +853,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-10T09:00Z",
+   "produktion_tid": "2026-12-10T12:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
