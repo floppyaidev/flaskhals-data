@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T16:43Z",
+ "uppdaterad": "2026-12-15T17:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,36 +16,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 295
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 131.0,
-     "status": "begransad",
-     "slut": "2026-12-15T17:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 178.0,
-     "status": "begransad",
-     "slut": "2026-12-15T17:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 113.0,
-     "status": "begransad",
-     "slut": "2026-12-15T17:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
     },
     {
      "namn": "Harsprånget",
@@ -82,6 +52,20 @@
      "produktion_mw": 330
     },
     {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 374,
+     "status": "drift"
+    },
+    {
      "namn": "Ritsem",
      "kraftslag": "vattenkraft",
      "mw": 334,
@@ -116,6 +100,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 59
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 270,
+     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -2276,7 +2267,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-10T13:30Z",
+   "produktion_tid": "2026-12-10T16:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2287,7 +2278,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 742
+     "produktion_mw": 743
     },
     {
      "namn": "Olkiluoto 3",
@@ -2295,7 +2286,7 @@
      "mw": 1600,
      "tillganglig_mw": 1600,
      "status": "drift",
-     "produktion_mw": 1575
+     "produktion_mw": 1578
     },
     {
      "namn": "Olkiluoto 1",
@@ -2303,7 +2294,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 894
     },
     {
      "namn": "Meri-Pori",
@@ -2388,7 +2379,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 170
+     "produktion_mw": 173
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2396,7 +2387,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 190
+     "produktion_mw": 177
     },
     {
      "namn": "Tahkoluoto",
@@ -2476,7 +2467,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 112
+     "produktion_mw": 111
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2535,7 +2526,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 104
+     "produktion_mw": 121
     },
     {
      "namn": "Haapaniemi",
@@ -2594,7 +2585,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 50
+     "produktion_mw": 53
     },
     {
      "namn": "Olkiluoto kt",
@@ -2632,7 +2623,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 68
+     "produktion_mw": 69
     },
     {
      "namn": "Metsälä",
@@ -2672,7 +2663,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-15T12:45Z",
+   "produktion_tid": "2026-12-15T15:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2680,7 +2671,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 346
+     "produktion_mw": 319
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2688,7 +2679,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 167
+     "produktion_mw": 170
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
