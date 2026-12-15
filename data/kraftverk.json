@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-15T07:59Z",
+ "uppdaterad": "2026-12-15T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -660,6 +660,16 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-15T14:00Z",
+     "typ": "planerat",
+     "orsak": "Boiler safety inspections"
+    },
+    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -689,13 +699,6 @@
      "tillganglig_mw": 1100,
      "status": "drift",
      "produktion_mw": 1111
-    },
-    {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 384,
-     "status": "drift"
     },
     {
      "namn": "Trängslet",
