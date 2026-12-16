@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T22:59Z",
+ "uppdaterad": "2026-12-16T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2984,6 +2984,16 @@
      "orsak": null
     },
     {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3024,6 +3034,16 @@
      "orsak": null
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 75.0,
+     "status": "begransad",
+     "slut": "2026-12-17T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3040,6 +3060,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 50.0,
+     "status": "begransad",
+     "slut": "2026-12-17T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3204,13 +3234,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 607,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3292,13 +3315,6 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -3785,13 +3801,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 111,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Freimann",
      "kraftslag": "gas",
      "mw": 110,
@@ -3877,17 +3886,6 @@
      "typ": "planerat",
      "orsak": "Unplanned outage",
      "produktion_mw": 445
-    },
-    {
-     "namn": "Turów",
-     "kraftslag": "brunkol",
-     "mw": 1830,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T23:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage",
-     "produktion_mw": 693
     },
     {
      "namn": "Kozienice 1",
@@ -4004,6 +4002,17 @@
      "slut": "2026-12-21T23:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
+    },
+    {
+     "namn": "Turów",
+     "kraftslag": "brunkol",
+     "mw": 1830,
+     "tillganglig_mw": 103.0,
+     "status": "begransad",
+     "slut": "2026-12-17T06:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 693
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4536,17 +4545,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "FLEVO 4",
-     "kraftslag": "gas",
-     "mw": 443,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T23:00Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4565,17 +4563,6 @@
      "slut": "2026-12-17T22:59Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Eems 6",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T23:00Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
     },
     {
      "namn": "NAM Schoonebeek",
@@ -4697,6 +4684,14 @@
      "produktion_mw": 157
     },
     {
+     "namn": "FLEVO 4",
+     "kraftslag": "gas",
+     "mw": 443,
+     "tillganglig_mw": 443,
+     "status": "drift",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Sloe Centrale 20",
      "kraftslag": "gas",
      "mw": 435,
@@ -4733,6 +4728,14 @@
     },
     {
      "namn": "Eems 7",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 360,
+     "status": "drift",
+     "produktion_mw": 0
+    },
+    {
+     "namn": "Eems 6",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
