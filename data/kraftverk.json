@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T18:34Z",
+ "uppdaterad": "2026-12-16T19:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3969,16 +3969,6 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Pątnów 2",
-     "kraftslag": "brunkol",
-     "mw": 441,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T18:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Łagisza",
      "kraftslag": "kol",
      "mw": 430,
@@ -4104,6 +4094,13 @@
      "tillganglig_mw": 444,
      "status": "drift",
      "produktion_mw": 319
+    },
+    {
+     "namn": "Pątnów 2",
+     "kraftslag": "brunkol",
+     "mw": 441,
+     "tillganglig_mw": 441,
+     "status": "drift"
     },
     {
      "namn": "Kraków Łęg",
@@ -4499,7 +4496,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-14T22:00Z",
+   "produktion_tid": "2026-12-15T22:00Z",
    "verk": [
     {
      "namn": "Maasvlakte",
@@ -4681,7 +4678,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 716
+     "produktion_mw": 719
     },
     {
      "namn": "Diemen",
@@ -4711,7 +4708,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 197
+     "produktion_mw": 157
     },
     {
      "namn": "Sloe Centrale 20",
@@ -4794,7 +4791,7 @@
      "mw": 225,
      "tillganglig_mw": 225,
      "status": "drift",
-     "produktion_mw": 136
+     "produktion_mw": 140
     },
     {
      "namn": "RoCa",
@@ -4845,7 +4842,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 67
+     "produktion_mw": 68
     },
     {
      "namn": "PERGEN 2",
@@ -4853,7 +4850,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 69
+     "produktion_mw": 68
     },
     {
      "namn": "Prinses Alexia Windpark",
