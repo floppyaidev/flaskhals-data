@@ -1,15 +1,15 @@
 {
- "uppdaterad": "2026-12-16T09:59Z",
+ "uppdaterad": "2026-12-16T10:16Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-11T07:00Z",
+   "produktion_tid": "2026-12-11T10:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3926,
-     "tillganglig_mw": 3225,
+     "tillganglig_mw": 3498,
      "avbrott": [
       {
        "namn": "Messaure",
@@ -17,16 +17,9 @@
        "nominell_mw": 428,
        "slut": "2026-12-18T13:00Z",
        "orsak": "Maintenance"
-      },
-      {
-       "namn": "Porsi",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 273,
-       "slut": "2026-12-16T10:00Z",
-       "orsak": "Failure"
       }
      ],
-     "produktion_mw": 1823,
+     "produktion_mw": 2224,
      "med_produktion": 9
     },
     {
@@ -35,13 +28,13 @@
      "nominell_mw": 589,
      "tillganglig_mw": 589,
      "avbrott": [],
-     "produktion_mw": 0,
+     "produktion_mw": 167,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-11T07:00Z",
+   "produktion_tid": "2026-12-11T10:00Z",
    "alvar": [
     {
      "alv": "Umeälven",
@@ -57,7 +50,7 @@
        "orsak": "Grid maintenance"
       }
      ],
-     "produktion_mw": 304,
+     "produktion_mw": 331,
      "med_produktion": 1
     },
     {
@@ -75,7 +68,7 @@
      "nominell_mw": 791,
      "tillganglig_mw": 791,
      "avbrott": [],
-     "produktion_mw": 123,
+     "produktion_mw": 124,
      "med_produktion": 1
     },
     {
@@ -108,7 +101,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-11T07:00Z",
+   "produktion_tid": "2026-12-11T10:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -116,7 +109,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 244,
+     "produktion_mw": 281,
      "med_produktion": 1
     },
     {
