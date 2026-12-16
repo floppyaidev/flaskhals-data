@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T10:59Z",
+ "uppdaterad": "2026-12-16T11:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -277,7 +277,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-11T08:00Z",
+   "produktion_tid": "2026-12-11T11:15Z",
    "alvar": [
     {
      "alv": "Kemijoki",
@@ -342,7 +342,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4456.0,
+     "tillganglig_mw": 4576.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -377,13 +377,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-20T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Hohenwarte II",
-       "tillganglig_mw": 200.0,
-       "nominell_mw": 320,
-       "slut": "2026-12-16T11:00Z",
        "orsak": null
       }
      ],

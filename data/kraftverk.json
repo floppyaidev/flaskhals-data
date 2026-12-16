@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T10:59Z",
+ "uppdaterad": "2026-12-16T11:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2270,7 +2270,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-11T08:00Z",
+   "produktion_tid": "2026-12-11T11:15Z",
    "verk": [
     {
      "namn": "Äänekoski",
@@ -2281,7 +2281,7 @@
      "slut": "2026-12-16T19:00Z",
      "typ": "planerat",
      "orsak": "Maintenance.",
-     "produktion_mw": 156
+     "produktion_mw": 162
     },
     {
      "namn": "Olkiluoto 2",
@@ -2292,7 +2292,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 741
     },
     {
      "namn": "Loviisa 2",
@@ -2319,7 +2319,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 894
     },
     {
      "namn": "Meri-Pori",
@@ -2335,7 +2335,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 503
+     "produktion_mw": 502
     },
     {
      "namn": "Vuosaari",
@@ -2343,7 +2343,7 @@
      "mw": 480,
      "tillganglig_mw": 480,
      "status": "drift",
-     "produktion_mw": 62
+     "produktion_mw": 80
     },
     {
      "namn": "Kristiina",
@@ -2396,7 +2396,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 189
+     "produktion_mw": 197
     },
     {
      "namn": "Tahkoluoto",
@@ -2505,7 +2505,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 6
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2535,7 +2535,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 0
     },
     {
      "namn": "Haapaniemi",
@@ -2594,7 +2594,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 90
+     "produktion_mw": 91
     },
     {
      "namn": "Olkiluoto kt",
@@ -2609,7 +2609,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 42
     },
     {
      "namn": "Paskoonharju",
@@ -2632,7 +2632,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 87
     },
     {
      "namn": "Metsälä",
@@ -3045,16 +3045,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Hohenwarte II",
-     "kraftslag": "pumpkraft",
-     "mw": 320,
-     "tillganglig_mw": 200.0,
-     "status": "begransad",
-     "slut": "2026-12-16T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Tiefstack",
      "kraftslag": "kol",
      "mw": 316,
@@ -3403,6 +3393,13 @@
     {
      "namn": "RUHRORT-KW",
      "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Hohenwarte II",
+     "kraftslag": "pumpkraft",
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
