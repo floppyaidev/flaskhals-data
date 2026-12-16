@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T14:59Z",
+ "uppdaterad": "2026-12-16T15:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2762,7 +2762,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-14T23:15Z",
+   "produktion_tid": "2026-12-15T14:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2866,16 +2866,6 @@
      "orsak": null
     },
     {
-     "namn": "Vorarlberger Illwerke AG",
-     "kraftslag": "pumpkraft",
-     "mw": 2142,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T15:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -2956,16 +2946,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "GKB Mittelsbueren",
-     "kraftslag": "gas",
-     "mw": 450,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T15:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3003,6 +2983,16 @@
      "status": "still",
      "slut": "2026-12-16T23:00Z",
      "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Vorarlberger Illwerke AG",
+     "kraftslag": "pumpkraft",
+     "mw": 2142,
+     "tillganglig_mw": 1846.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3278,6 +3268,13 @@
     {
      "namn": "Borkum Riffgrund II",
      "kraftslag": "vind_hav",
+     "mw": 450,
+     "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "GKB Mittelsbueren",
+     "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
      "status": "drift"
