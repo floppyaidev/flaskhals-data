@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T05:59Z",
+ "uppdaterad": "2026-12-16T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -133,7 +133,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-11T03:00Z",
+   "produktion_tid": "2026-12-11T06:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -149,19 +149,19 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 258,
+     "produktion_mw": 257,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-11T03:00Z",
+   "produktion_tid": "2026-12-11T06:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6114,
+     "tillganglig_mw": 5839,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -190,9 +190,16 @@
        "nominell_mw": 320,
        "slut": "2026-12-16T14:00Z",
        "orsak": "Pump function in Saurdal unavailable. Generators available as normal in periode one. In periode two test of pumps, generators unavailable."
+      },
+      {
+       "namn": "Sønnå",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 275,
+       "slut": "2026-12-16T14:00Z",
+       "orsak": "Problemer med bremser som henger. Nødvendig å fikse"
       }
      ],
-     "produktion_mw": 523,
+     "produktion_mw": 1378,
      "med_produktion": 15
     }
    ]
@@ -212,7 +219,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-11T03:00Z",
+   "produktion_tid": "2026-12-11T06:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -242,13 +249,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 832,
+     "produktion_mw": 928,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-11T03:00Z",
+   "produktion_tid": "2026-12-11T06:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -264,7 +271,7 @@
        "orsak": "Reconstruction of control systems."
       }
      ],
-     "produktion_mw": 1210,
+     "produktion_mw": 1297,
      "med_produktion": 10
     }
    ]
