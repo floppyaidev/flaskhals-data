@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T04:59Z",
+ "uppdaterad": "2026-12-16T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2267,7 +2267,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-11T02:00Z",
+   "produktion_tid": "2026-12-11T05:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2278,7 +2278,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 741
     },
     {
      "namn": "Olkiluoto 3",
@@ -2294,7 +2294,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 892
     },
     {
      "namn": "Meri-Pori",
@@ -2387,7 +2387,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 180
+     "produktion_mw": 178
     },
     {
      "namn": "Tahkoluoto",
@@ -2467,7 +2467,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 103
+     "produktion_mw": 134
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2585,7 +2585,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 86
     },
     {
      "namn": "Olkiluoto kt",
@@ -2600,7 +2600,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 41
+     "produktion_mw": 46
     },
     {
      "namn": "Paskoonharju",
@@ -2623,7 +2623,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 59
+     "produktion_mw": 77
     },
     {
      "namn": "Metsälä",
@@ -2992,16 +2992,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-16T13:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3778,6 +3768,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
