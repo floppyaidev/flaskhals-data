@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T05:14Z",
+ "uppdaterad": "2026-12-16T05:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2281,6 +2281,17 @@
      "produktion_mw": 741
     },
     {
+     "namn": "Loviisa 2",
+     "kraftslag": "karnkraft",
+     "mw": 496,
+     "tillganglig_mw": 250.0,
+     "status": "begransad",
+     "slut": "2026-12-16T16:00Z",
+     "typ": "oplanerat",
+     "orsak": "Turbine test",
+     "produktion_mw": 513
+    },
+    {
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
@@ -2311,14 +2322,6 @@
      "tillganglig_mw": 496,
      "status": "drift",
      "produktion_mw": 503
-    },
-    {
-     "namn": "Loviisa 2",
-     "kraftslag": "karnkraft",
-     "mw": 496,
-     "tillganglig_mw": 496,
-     "status": "drift",
-     "produktion_mw": 513
     },
     {
      "namn": "Vuosaari",
@@ -2663,7 +2666,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-16T01:45Z",
+   "produktion_tid": "2026-12-16T04:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2671,7 +2674,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 112
+     "produktion_mw": 131
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2679,7 +2682,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 138
+     "produktion_mw": 169
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -4631,7 +4634,7 @@
      "mw": 600,
      "tillganglig_mw": 442.0,
      "status": "begransad",
-     "slut": "2026-12-18T16:00Z",
+     "slut": "2026-12-19T16:00Z",
      "typ": "planerat",
      "orsak": null
     },
