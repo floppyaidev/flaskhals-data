@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T12:16Z",
+ "uppdaterad": "2026-12-16T12:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -225,7 +225,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2516,
+     "tillganglig_mw": 2885,
      "avbrott": [
       {
        "namn": "Rana",
@@ -233,13 +233,6 @@
        "nominell_mw": 527,
        "slut": "2027-01-25T23:00Z",
        "orsak": "Turbine rehabilitation"
-      },
-      {
-       "namn": "Nedre Røssåga",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 369,
-       "slut": "2026-12-16T14:00Z",
-       "orsak": "Icing on intake."
       },
       {
        "namn": "Kobbelv",
@@ -349,7 +342,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4076.0,
+     "tillganglig_mw": 3966.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -392,6 +385,13 @@
        "nominell_mw": 455,
        "slut": "2026-12-20T23:00Z",
        "orsak": null
+      },
+      {
+       "namn": "PSW Erzhausen",
+       "tillganglig_mw": 110.0,
+       "nominell_mw": 220,
+       "slut": "2026-12-19T11:00Z",
+       "orsak": null
       }
      ],
      "produktion_mw": 0,
@@ -400,7 +400,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-16T08:45Z",
+   "produktion_tid": "2026-12-16T11:30Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
