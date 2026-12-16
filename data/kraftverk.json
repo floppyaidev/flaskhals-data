@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T16:14Z",
+ "uppdaterad": "2026-12-16T16:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2261,17 +2261,6 @@
    "produktion_tid": "2026-12-11T14:30Z",
    "verk": [
     {
-     "namn": "Äänekoski",
-     "kraftslag": "biobransle",
-     "mw": 260,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T19:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance.",
-     "produktion_mw": 159
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2374,6 +2363,14 @@
      "tillganglig_mw": 326,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Äänekoski",
+     "kraftslag": "biobransle",
+     "mw": 260,
+     "tillganglig_mw": 260,
+     "status": "drift",
+     "produktion_mw": 159
     },
     {
      "namn": "Metsä Fibre Kemi",
