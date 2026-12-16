@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-16T00:58Z",
+ "uppdaterad": "2026-12-16T01:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-10T22:00Z",
+   "produktion_tid": "2026-12-11T01:00Z",
    "verk": [
     {
      "namn": "Messaure",
@@ -24,7 +24,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 363
+     "produktion_mw": 368
     },
     {
      "namn": "MarkbygdenETT",
@@ -40,7 +40,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 242
+     "produktion_mw": 132
     },
     {
      "namn": "Porjus",
@@ -49,7 +49,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 266
+     "produktion_mw": 197
     },
     {
      "namn": "Djupdal",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 334,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 270
+     "produktion_mw": 299
     },
     {
      "namn": "Ligga",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 129
+     "produktion_mw": 128
     },
     {
      "namn": "Vietas",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 307,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 178
+     "produktion_mw": 159
     },
     {
      "namn": "Porsi",
@@ -99,7 +99,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 59
+     "produktion_mw": 61
     },
     {
      "namn": "Gråberget",
@@ -207,7 +207,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 95
+     "produktion_mw": 0
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-10T22:00Z",
+   "produktion_tid": "2026-12-11T01:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -231,7 +231,7 @@
      "typ": "planerat",
      "orsak": "Grid maintenance",
      "alv": "Umeälven",
-     "produktion_mw": 334
+     "produktion_mw": 167
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -467,7 +467,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 123
+     "produktion_mw": 124
     },
     {
      "namn": "Hocksjön",
@@ -622,7 +622,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-10T22:00Z",
+   "produktion_tid": "2026-12-11T01:00Z",
    "verk": [
     {
      "namn": "Ringhals 4",
@@ -673,7 +673,7 @@
      "mw": 1100,
      "tillganglig_mw": 1100,
      "status": "drift",
-     "produktion_mw": 1112
+     "produktion_mw": 1111
     },
     {
      "namn": "Värtaverket",
@@ -711,7 +711,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 35
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -838,7 +838,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-10T22:00Z",
+   "produktion_tid": "2026-12-11T01:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -2050,7 +2050,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-14T21:30Z",
+   "produktion_tid": "2026-12-15T00:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2061,7 +2061,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 177
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2072,7 +2072,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 57
+     "produktion_mw": 58
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2087,7 +2087,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 270
+     "produktion_mw": 269
     },
     {
      "namn": "Fynsvaerket",
@@ -2125,7 +2125,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 149
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2141,7 +2141,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 82
+     "produktion_mw": 62
     },
     {
      "namn": "Solar Park Holsted",
@@ -2157,7 +2157,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 25
+     "produktion_mw": 110
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2173,7 +2173,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 92
+     "produktion_mw": 72
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2186,7 +2186,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-14T21:30Z",
+   "produktion_tid": "2026-12-15T00:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2197,7 +2197,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 148
+     "produktion_mw": 147
     },
     {
      "namn": "Avedoerevaerket",
@@ -2208,7 +2208,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 484
+     "produktion_mw": 482
     },
     {
      "namn": "Asnaesvaerket",
@@ -2238,7 +2238,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 56
+     "produktion_mw": 75
     },
     {
      "namn": "Roedsand 1",
@@ -2246,7 +2246,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 39
+     "produktion_mw": 56
     },
     {
      "namn": "Solar Park Lidsø",
