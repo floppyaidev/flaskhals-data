@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T20:59Z",
+ "uppdaterad": "2026-12-16T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -293,7 +293,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-15T14:45Z",
+   "produktion_tid": "2026-12-15T21:15Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -321,7 +321,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 5018.0,
+     "tillganglig_mw": 4898.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -370,6 +370,13 @@
        "tillganglig_mw": 110.0,
        "nominell_mw": 220,
        "slut": "2026-12-19T11:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Geesthacht",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 120,
+       "slut": "2026-12-17T05:00Z",
        "orsak": null
       }
      ],

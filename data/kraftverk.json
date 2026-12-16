@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T20:59Z",
+ "uppdaterad": "2026-12-16T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2753,7 +2753,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-15T14:45Z",
+   "produktion_tid": "2026-12-15T21:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2994,6 +2994,16 @@
      "status": "still",
      "slut": "2026-12-16T23:00Z",
      "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T05:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3765,13 +3775,6 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
