@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T08:59Z",
+ "uppdaterad": "2026-12-16T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -133,7 +133,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-11T06:00Z",
+   "produktion_tid": "2026-12-11T09:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -149,13 +149,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 257,
+     "produktion_mw": 258,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-11T06:00Z",
+   "produktion_tid": "2026-12-11T09:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -199,7 +199,7 @@
        "orsak": "Problemer med bremser som henger. Nødvendig å fikse"
       }
      ],
-     "produktion_mw": 1378,
+     "produktion_mw": 2099,
      "med_produktion": 15
     }
    ]
@@ -219,7 +219,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-11T06:00Z",
+   "produktion_tid": "2026-12-11T09:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -249,19 +249,19 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 928,
+     "produktion_mw": 892,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-11T06:00Z",
+   "produktion_tid": "2026-12-11T09:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5682,
+     "tillganglig_mw": 5389,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -269,9 +269,16 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Jostedal",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 293,
+       "slut": "2026-12-16T15:00Z",
+       "orsak": "Change of brushes and control inlet valve"
       }
      ],
-     "produktion_mw": 1297,
+     "produktion_mw": 1507,
      "med_produktion": 10
     }
    ]
