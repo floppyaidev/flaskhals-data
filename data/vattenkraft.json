@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T13:58Z",
+ "uppdaterad": "2026-12-16T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -161,7 +161,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 6159,
+     "tillganglig_mw": 6434,
      "avbrott": [
       {
        "namn": "Kvilldal",
@@ -183,13 +183,6 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Sønnå",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 275,
-       "slut": "2026-12-16T14:00Z",
-       "orsak": "Problemer med bremser som henger. Nødvendig å fikse"
       }
      ],
      "produktion_mw": 855,

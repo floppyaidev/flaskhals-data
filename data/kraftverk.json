@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T13:58Z",
+ "uppdaterad": "2026-12-16T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1116,17 +1116,6 @@
      "produktion_mw": 82
     },
     {
-     "namn": "Sønnå",
-     "kraftslag": "vattenkraft",
-     "mw": 275,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T14:00Z",
-     "typ": "planerat",
-     "orsak": "Problemer med bremser som henger. Nødvendig å fikse",
-     "produktion_mw": 200
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1180,6 +1169,14 @@
      "tillganglig_mw": 309,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Sønnå",
+     "kraftslag": "vattenkraft",
+     "mw": 275,
+     "tillganglig_mw": 275,
+     "status": "drift",
+     "produktion_mw": 200
     },
     {
      "namn": "Blåfal.V",
