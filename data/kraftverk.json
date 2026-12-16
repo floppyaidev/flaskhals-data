@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T11:44Z",
+ "uppdaterad": "2026-12-16T12:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 297
+    },
+    {
+     "namn": "Ligga",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T13:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance",
+     "alv": "Luleälven",
+     "produktion_mw": 173
     },
     {
      "namn": "Harsprånget",
@@ -73,15 +85,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 284
-    },
-    {
-     "namn": "Ligga",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 173
     },
     {
      "namn": "Vietas",
@@ -625,16 +628,6 @@
    "produktion_tid": "2026-12-11T10:00Z",
    "verk": [
     {
-     "namn": "Ringhals 4",
-     "kraftslag": "karnkraft",
-     "mw": 1134,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure due to steam leakage on TG41."
-    },
-    {
      "namn": "Ringhals 3",
      "kraftslag": "karnkraft",
      "mw": 1081,
@@ -658,6 +651,13 @@
      "tillganglig_mw": 1172,
      "status": "drift",
      "produktion_mw": 1229
+    },
+    {
+     "namn": "Ringhals 4",
+     "kraftslag": "karnkraft",
+     "mw": 1134,
+     "tillganglig_mw": 1134,
+     "status": "drift"
     },
     {
      "namn": "Forsmark block 2",
@@ -2771,7 +2771,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-15T09:00Z",
+   "produktion_tid": "2026-12-14T23:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2963,6 +2963,16 @@
      "slut": "2026-12-26T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "KW Silz",
+     "kraftslag": "vattenkraft",
+     "mw": 500,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-16T13:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "GKB Mittelsbueren",
@@ -3234,13 +3244,6 @@
      "kraftslag": "kol",
      "mw": 514,
      "tillganglig_mw": 514,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Silz",
-     "kraftslag": "vattenkraft",
-     "mw": 500,
-     "tillganglig_mw": 500,
      "status": "drift"
     },
     {
