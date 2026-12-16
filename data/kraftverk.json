@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T15:59Z",
+ "uppdaterad": "2026-12-16T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1840,17 +1840,6 @@
      "produktion_mw": 266
     },
     {
-     "namn": "Jostedal",
-     "kraftslag": "vattenkraft",
-     "mw": 293,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-16T16:00Z",
-     "typ": "planerat",
-     "orsak": "Change of brushes and control inlet valve",
-     "produktion_mw": 274
-    },
-    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1879,6 +1868,14 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "produktion_mw": 244
+    },
+    {
+     "namn": "Jostedal",
+     "kraftslag": "vattenkraft",
+     "mw": 293,
+     "tillganglig_mw": 293,
+     "status": "drift",
+     "produktion_mw": 274
     },
     {
      "namn": "Aurland3",
@@ -2286,17 +2283,6 @@
      "produktion_mw": 740
     },
     {
-     "namn": "Loviisa 2",
-     "kraftslag": "karnkraft",
-     "mw": 496,
-     "tillganglig_mw": 250.0,
-     "status": "begransad",
-     "slut": "2026-12-16T16:00Z",
-     "typ": "oplanerat",
-     "orsak": "Turbine test",
-     "produktion_mw": 513
-    },
-    {
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
@@ -2327,6 +2313,14 @@
      "tillganglig_mw": 496,
      "status": "drift",
      "produktion_mw": 503
+    },
+    {
+     "namn": "Loviisa 2",
+     "kraftslag": "karnkraft",
+     "mw": 496,
+     "tillganglig_mw": 496,
+     "status": "drift",
+     "produktion_mw": 513
     },
     {
      "namn": "Vuosaari",

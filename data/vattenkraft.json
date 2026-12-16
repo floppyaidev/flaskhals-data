@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T15:59Z",
+ "uppdaterad": "2026-12-16T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -240,7 +240,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5389,
+     "tillganglig_mw": 5682,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -248,13 +248,6 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
-      },
-      {
-       "namn": "Jostedal",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 293,
-       "slut": "2026-12-16T16:00Z",
-       "orsak": "Change of brushes and control inlet valve"
       }
      ],
      "produktion_mw": 1621,
