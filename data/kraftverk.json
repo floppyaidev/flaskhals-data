@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T14:14Z",
+ "uppdaterad": "2026-12-17T14:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1091,17 +1091,6 @@
    "produktion_tid": "2026-12-12T12:45Z",
    "verk": [
     {
-     "namn": "Kvilldal",
-     "kraftslag": "vattenkraft",
-     "mw": 1240,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T14:15Z",
-     "typ": "oplanerat",
-     "orsak": "Testing of equipment",
-     "produktion_mw": 0
-    },
-    {
      "namn": "Tonstad",
      "kraftslag": "vattenkraft",
      "mw": 992,
@@ -1132,6 +1121,14 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+    },
+    {
+     "namn": "Kvilldal",
+     "kraftslag": "vattenkraft",
+     "mw": 1240,
+     "tillganglig_mw": 1240,
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Tokke",
