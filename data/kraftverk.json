@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T20:59Z",
+ "uppdaterad": "2026-12-17T21:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2656,7 +2656,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-13T23:45Z",
+   "produktion_tid": "2026-12-14T23:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2664,7 +2664,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 229
+     "produktion_mw": 378
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2972,6 +2972,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2027-01-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3768,13 +3778,6 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
