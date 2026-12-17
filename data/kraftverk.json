@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T22:48Z",
+ "uppdaterad": "2026-12-17T22:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2956,6 +2956,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Kraftwerk Rostock",
+     "kraftslag": "kol",
+     "mw": 514,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T11:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3200,13 +3210,6 @@
      "kraftslag": "gas",
      "mw": 562,
      "tillganglig_mw": 562,
-     "status": "drift"
-    },
-    {
-     "namn": "Kraftwerk Rostock",
-     "kraftslag": "kol",
-     "mw": 514,
-     "tillganglig_mw": 514,
      "status": "drift"
     },
     {
