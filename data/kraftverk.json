@@ -1,10 +1,22 @@
 {
- "uppdaterad": "2026-12-17T21:29Z",
+ "uppdaterad": "2026-12-17T21:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-12T20:00Z",
    "verk": [
+    {
+     "namn": "Harsprånget",
+     "kraftslag": "vattenkraft",
+     "mw": 811,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T22:00Z",
+     "typ": "oplanerat",
+     "orsak": "unplanned failure",
+     "alv": "Luleälven",
+     "produktion_mw": 363
+    },
     {
      "namn": "Messaure",
      "kraftslag": "vattenkraft",
@@ -16,15 +28,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 150
-    },
-    {
-     "namn": "Harsprånget",
-     "kraftslag": "vattenkraft",
-     "mw": 811,
-     "tillganglig_mw": 811,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 363
     },
     {
      "namn": "MarkbygdenETT",
@@ -4567,16 +4570,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Amer",
-     "kraftslag": "biobransle",
-     "mw": 631,
-     "tillganglig_mw": 498.0,
-     "status": "begransad",
-     "slut": "2026-12-17T22:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4659,6 +4652,13 @@
      "kraftslag": "gas",
      "mw": 684,
      "tillganglig_mw": 684,
+     "status": "drift"
+    },
+    {
+     "namn": "Amer",
+     "kraftslag": "biobransle",
+     "mw": 631,
+     "tillganglig_mw": 631,
      "status": "drift"
     },
     {

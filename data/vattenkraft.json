@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T21:29Z",
+ "uppdaterad": "2026-12-17T21:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,8 +9,15 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3497,
+     "tillganglig_mw": 2686,
      "avbrott": [
+      {
+       "namn": "Harsprånget",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 811,
+       "slut": "2026-12-17T22:00Z",
+       "orsak": "unplanned failure"
+      },
       {
        "namn": "Messaure",
        "tillganglig_mw": 0.0,
