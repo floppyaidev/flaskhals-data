@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T17:59Z",
+ "uppdaterad": "2026-12-17T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2656,7 +2656,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-12T23:45Z",
+   "produktion_tid": "2026-12-13T23:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2664,7 +2664,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 144
+     "produktion_mw": 229
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2672,7 +2672,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 166
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -4583,16 +4583,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Amer",
-     "kraftslag": "biobransle",
-     "mw": 631,
-     "tillganglig_mw": 498.0,
-     "status": "begransad",
-     "slut": "2026-12-17T18:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4675,6 +4665,13 @@
      "kraftslag": "gas",
      "mw": 684,
      "tillganglig_mw": 684,
+     "status": "drift"
+    },
+    {
+     "namn": "Amer",
+     "kraftslag": "biobransle",
+     "mw": 631,
+     "tillganglig_mw": 631,
      "status": "drift"
     },
     {

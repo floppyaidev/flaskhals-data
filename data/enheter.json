@@ -1,12 +1,12 @@
 {
- "uppdaterad": "2026-12-17T17:59Z",
+ "uppdaterad": "2026-12-17T18:14Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
   "NO": 5,
   "DK": 1,
   "FI": 5,
-  "EE": 5,
+  "EE": 4,
   "LV": 1,
   "LT": 1,
   "NL": 1,
@@ -17,7 +17,7 @@
   "NO": "2026-12-17T15:59Z",
   "DK": "2026-12-17T17:14Z",
   "FI": "2026-12-17T17:59Z",
-  "EE": "2026-12-17T15:01Z",
+  "EE": "2026-12-17T18:14Z",
   "LV": "2026-12-17T15:48Z",
   "LT": "2026-12-17T15:49Z",
   "PL": "2026-12-17T15:59Z",
@@ -1051,50 +1051,50 @@
    ]
   },
   "EE": {
-   "lag_dagar": 5,
-   "data_tid": "2026-12-12T23:45Z",
+   "lag_dagar": 4,
+   "data_tid": "2026-12-13T23:45Z",
    "enheter": [
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
-     "mw": 262,
-     "t": "2026-12-12T23:30Z"
+     "mw": 224,
+     "t": "2026-12-13T23:45Z"
     },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 147,
-     "t": "2026-12-12T23:45Z"
+     "mw": 166,
+     "t": "2026-12-13T23:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG8",
      "kraftslag": "oljeskiffer",
-     "mw": 144,
-     "t": "2026-12-12T23:45Z"
-    },
-    {
-     "namn": "Eesti Elektrijaam- TG3",
-     "kraftslag": "oljeskiffer",
-     "mw": 0,
-     "t": "2026-12-12T20:45Z"
-    },
-    {
-     "namn": "Eesti Elektrijaam- TG4",
-     "kraftslag": "oljeskiffer",
-     "mw": 0,
-     "t": "2026-12-12T20:45Z"
+     "mw": 160,
+     "t": "2026-12-13T23:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
      "kraftslag": "oljeskiffer",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
+     "mw": 36,
+     "t": "2026-12-13T23:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG6",
      "kraftslag": "oljeskiffer",
-     "mw": 0,
-     "t": "2026-12-12T00:00Z"
+     "mw": 17,
+     "t": "2026-12-13T23:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG4",
+     "kraftslag": "oljeskiffer",
+     "mw": 9,
+     "t": "2026-12-13T23:45Z"
+    },
+    {
+     "namn": "Eesti Elektrijaam- TG3",
+     "kraftslag": "oljeskiffer",
+     "mw": 7,
+     "t": "2026-12-13T23:30Z"
     }
    ]
   },
