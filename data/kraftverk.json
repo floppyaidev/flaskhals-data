@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T20:29Z",
+ "uppdaterad": "2026-12-17T20:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2896,16 +2896,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2936,6 +2926,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Kraftwerk Wilhelmshaven",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -2956,16 +2956,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
-    },
-    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -2984,16 +2974,6 @@
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "HKW West",
-     "kraftslag": "gas",
-     "mw": 273,
-     "tillganglig_mw": 0.7,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
     },
     {
      "namn": "GKM AG DBEnergie",
@@ -3086,16 +3066,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 110.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3114,6 +3084,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3191,13 +3168,6 @@
      "kraftslag": "kol",
      "mw": 746,
      "tillganglig_mw": 746,
-     "status": "drift"
-    },
-    {
-     "namn": "Kraftwerk Wilhelmshaven",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
      "status": "drift"
     },
     {
@@ -3296,6 +3266,13 @@
      "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
@@ -3516,6 +3493,13 @@
      "status": "drift"
     },
     {
+     "namn": "HKW West",
+     "kraftslag": "gas",
+     "mw": 273,
+     "tillganglig_mw": 273,
+     "status": "drift"
+    },
+    {
      "namn": "GKW Hannover (GKH)",
      "kraftslag": "kol",
      "mw": 272,
@@ -3576,6 +3560,13 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
