@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-17T21:59Z",
+ "uppdaterad": "2026-12-17T22:13Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-12T20:00Z",
    "verk": [
-    {
-     "namn": "Harsprånget",
-     "kraftslag": "vattenkraft",
-     "mw": 811,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T22:00Z",
-     "typ": "oplanerat",
-     "orsak": "unplanned failure",
-     "alv": "Luleälven",
-     "produktion_mw": 363
-    },
     {
      "namn": "Messaure",
      "kraftslag": "vattenkraft",
@@ -28,6 +16,15 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 150
+    },
+    {
+     "namn": "Harsprånget",
+     "kraftslag": "vattenkraft",
+     "mw": 811,
+     "tillganglig_mw": 811,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 363
     },
     {
      "namn": "MarkbygdenETT",
