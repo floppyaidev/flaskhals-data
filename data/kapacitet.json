@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-16T00:44Z",
+ "uppdaterad": "2026-12-17T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -41,7 +41,17 @@
    "vind_hav": 5.9,
    "vind_land": 1446.4
   },
-  "NO3": {},
+  "NO3": {
+   "biobransle": 12.5,
+   "pumpkraft": 61.2,
+   "stromkraft": 1501.7,
+   "vattenkraft": 3448.0,
+   "ovrig_fornybar": 22.2,
+   "sol": 1.6,
+   "avfall": 6.9,
+   "vind_land": 2121.1,
+   "ovrigt": 31.2
+  },
   "NO4": {
    "gas": 298.4,
    "stromkraft": 751.0,
