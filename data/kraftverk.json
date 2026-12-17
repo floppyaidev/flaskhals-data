@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T00:59Z",
+ "uppdaterad": "2026-12-17T01:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3923,6 +3923,16 @@
      "produktion_mw": 123
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T05:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
+    },
+    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -3985,6 +3995,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T05:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage",
+     "produktion_mw": 328
+    },
+    {
      "namn": "EC Żerań",
      "kraftslag": "kol",
      "mw": 0,
@@ -4004,27 +4025,6 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 696
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 327.0,
-     "status": "begransad",
-     "slut": "2026-12-17T01:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-17T01:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 328
     },
     {
      "namn": "Elektrownia Gryfino",
