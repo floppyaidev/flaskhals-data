@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T11:59Z",
+ "uppdaterad": "2026-12-17T12:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2927,16 +2927,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Huckingen (HKM)",
-     "kraftslag": "kolgas",
-     "mw": 600,
-     "tillganglig_mw": 3.0,
-     "status": "still",
-     "slut": "2026-12-17T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -3231,6 +3221,13 @@
      "kraftslag": "gas",
      "mw": 608,
      "tillganglig_mw": 608,
+     "status": "drift"
+    },
+    {
+     "namn": "Huckingen (HKM)",
+     "kraftslag": "kolgas",
+     "mw": 600,
+     "tillganglig_mw": 600,
      "status": "drift"
     },
     {
@@ -3855,17 +3852,6 @@
    "produktion_tid": "2026-12-17T09:00Z",
    "verk": [
     {
-     "namn": "Bełchatów",
-     "kraftslag": "brunkol",
-     "mw": 4680,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T12:00Z",
-     "typ": "planerat",
-     "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 3480
-    },
-    {
      "namn": "Opole",
      "kraftslag": "kol",
      "mw": 3090,
@@ -3938,16 +3924,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-19T05:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
-     "namn": "Żarnowiec",
-     "kraftslag": "pumpkraft",
-     "mw": 714,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T12:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage"
     },
@@ -4045,6 +4021,14 @@
      "produktion_mw": 661
     },
     {
+     "namn": "Bełchatów",
+     "kraftslag": "brunkol",
+     "mw": 4680,
+     "tillganglig_mw": 4680,
+     "status": "drift",
+     "produktion_mw": 3480
+    },
+    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4065,6 +4049,13 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 548
+    },
+    {
+     "namn": "Żarnowiec",
+     "kraftslag": "pumpkraft",
+     "mw": 714,
+     "tillganglig_mw": 714,
+     "status": "drift"
     },
     {
      "namn": "Płock",
