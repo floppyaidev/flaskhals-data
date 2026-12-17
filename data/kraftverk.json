@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T22:29Z",
+ "uppdaterad": "2026-12-17T22:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2976,32 +2976,22 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
      "tillganglig_mw": 1846.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "KMW_GENERATION",
+     "kraftslag": "gas",
+     "mw": 870,
+     "tillganglig_mw": 11.0,
+     "status": "begransad",
+     "slut": "2026-12-20T10:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3066,16 +3056,6 @@
      "orsak": null
     },
     {
-     "namn": "HKW Tiefstack",
-     "kraftslag": "kol",
-     "mw": 316,
-     "tillganglig_mw": 63.0,
-     "status": "begransad",
-     "slut": "2026-12-18T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3122,13 +3102,6 @@
      "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "KMW_GENERATION",
-     "kraftslag": "gas",
-     "mw": 870,
-     "tillganglig_mw": 870,
      "status": "drift"
     },
     {
@@ -3416,6 +3389,13 @@
      "kraftslag": "vind_hav",
      "mw": 319,
      "tillganglig_mw": 319,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Tiefstack",
+     "kraftslag": "kol",
+     "mw": 316,
+     "tillganglig_mw": 316,
      "status": "drift"
     },
     {
@@ -3783,6 +3763,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -3794,6 +3781,13 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 111,
      "status": "drift"
     },
     {
