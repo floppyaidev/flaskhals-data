@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T08:00Z",
+ "uppdaterad": "2026-12-17T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3945,6 +3945,16 @@
      "orsak": "Short-term planned outage"
     },
     {
+     "namn": "Żarnowiec",
+     "kraftslag": "pumpkraft",
+     "mw": 714,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T12:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage"
+    },
+    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -4058,13 +4068,6 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 591
-    },
-    {
-     "namn": "Żarnowiec",
-     "kraftslag": "pumpkraft",
-     "mw": 714,
-     "tillganglig_mw": 714,
-     "status": "drift"
     },
     {
      "namn": "Płock",
