@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T08:14Z",
+ "uppdaterad": "2026-12-17T08:31Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4571,6 +4571,16 @@
      "orsak": null
     },
     {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4798,13 +4808,6 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 140
-    },
-    {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 220,
-     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
