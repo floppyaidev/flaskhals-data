@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T14:29Z",
+ "uppdaterad": "2026-12-17T14:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -225,11 +225,8 @@
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
-     "tillganglig_mw": 500.0,
-     "status": "begransad",
-     "slut": "2026-12-17T14:30Z",
-     "typ": "planerat",
-     "orsak": "Grid maintenance",
+     "tillganglig_mw": 602,
+     "status": "drift",
      "alv": "Umeälven",
      "produktion_mw": 254
     },
@@ -2263,7 +2260,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-12T11:45Z",
+   "produktion_tid": "2026-12-12T14:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2290,7 +2287,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 894
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2306,7 +2303,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 503
+     "produktion_mw": 504
     },
     {
      "namn": "Loviisa 2",
@@ -2375,7 +2372,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 164
+     "produktion_mw": 160
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2383,7 +2380,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 152
+     "produktion_mw": 154
     },
     {
      "namn": "Tahkoluoto",
@@ -2463,7 +2460,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 115
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2522,7 +2519,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 39
     },
     {
      "namn": "Haapaniemi",
@@ -2581,7 +2578,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 88
+     "produktion_mw": 98
     },
     {
      "namn": "Olkiluoto kt",
@@ -2596,7 +2593,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 30
     },
     {
      "namn": "Paskoonharju",
@@ -2619,7 +2616,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 50
+     "produktion_mw": 68
     },
     {
      "namn": "Metsälä",
