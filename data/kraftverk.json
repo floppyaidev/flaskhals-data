@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T14:49Z",
+ "uppdaterad": "2026-12-17T15:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2656,7 +2656,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-17T10:45Z",
+   "produktion_tid": "2026-12-12T23:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2664,7 +2664,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 149
+     "produktion_mw": 144
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2672,7 +2672,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 156
+     "produktion_mw": 147
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2882,16 +2882,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T15:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3114,6 +3104,13 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
+     "status": "drift"
+    },
+    {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
