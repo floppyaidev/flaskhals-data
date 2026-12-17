@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T05:28Z",
+ "uppdaterad": "2026-12-17T05:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1840,6 +1840,17 @@
      "produktion_mw": 266
     },
     {
+     "namn": "Evanger",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T09:30Z",
+     "typ": "oplanerat",
+     "orsak": "Cleaning of generator",
+     "produktion_mw": 246
+    },
+    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1860,14 +1871,6 @@
      "tillganglig_mw": 390,
      "status": "drift",
      "produktion_mw": 374
-    },
-    {
-     "namn": "Evanger",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 330,
-     "status": "drift",
-     "produktion_mw": 246
     },
     {
      "namn": "Jostedal",
@@ -2258,7 +2261,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-12T02:30Z",
+   "produktion_tid": "2026-12-12T05:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2285,7 +2288,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 894
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2301,7 +2304,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 503
+     "produktion_mw": 504
     },
     {
      "namn": "Loviisa 2",
@@ -2309,7 +2312,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 514
+     "produktion_mw": 513
     },
     {
      "namn": "Vuosaari",
@@ -2370,7 +2373,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 159
+     "produktion_mw": 152
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2378,7 +2381,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 183
+     "produktion_mw": 182
     },
     {
      "namn": "Tahkoluoto",
@@ -2458,7 +2461,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 113
+     "produktion_mw": 119
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2517,7 +2520,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 41
+     "produktion_mw": 75
     },
     {
      "namn": "Haapaniemi",
@@ -2576,7 +2579,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 90
+     "produktion_mw": 97
     },
     {
      "namn": "Olkiluoto kt",
@@ -2591,7 +2594,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 30
+     "produktion_mw": 28
     },
     {
      "namn": "Paskoonharju",
@@ -2614,7 +2617,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 57
+     "produktion_mw": 53
     },
     {
      "namn": "Metsälä",
@@ -2654,7 +2657,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-17T01:45Z",
+   "produktion_tid": "2026-12-17T04:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2662,7 +2665,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 99
+     "produktion_mw": 141
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2670,7 +2673,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 108
+     "produktion_mw": 162
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -2884,6 +2887,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2934,6 +2947,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -2950,6 +2973,26 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2027-01-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG DBEnergie",
+     "kraftslag": "kol",
+     "mw": 111,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-17T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3024,6 +3067,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3049,13 +3102,6 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3248,13 +3294,6 @@
      "status": "drift"
     },
     {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
-     "status": "drift"
-    },
-    {
      "namn": "Knapsack 2",
      "kraftslag": "gas",
      "mw": 426,
@@ -3364,13 +3403,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3539,13 +3571,6 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
@@ -3770,13 +3795,6 @@
      "kraftslag": "vind_hav",
      "mw": 112,
      "tillganglig_mw": 112,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG DBEnergie",
-     "kraftslag": "kol",
-     "mw": 111,
-     "tillganglig_mw": 111,
      "status": "drift"
     },
     {

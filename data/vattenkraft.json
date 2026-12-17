@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T05:28Z",
+ "uppdaterad": "2026-12-17T05:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -240,7 +240,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5682,
+     "tillganglig_mw": 5352,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -248,6 +248,13 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Evanger",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 330,
+       "slut": "2026-12-17T09:30Z",
+       "orsak": "Cleaning of generator"
       }
      ],
      "produktion_mw": 1692,
@@ -256,7 +263,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-12T02:30Z",
+   "produktion_tid": "2026-12-12T05:45Z",
    "alvar": [
     {
      "alv": "Kemijoki",
@@ -321,12 +328,19 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 6422.0,
+     "tillganglig_mw": 5018.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
        "tillganglig_mw": 1846.0,
        "nominell_mw": 2142,
+       "slut": "2026-12-31T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Vianden",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 1294,
        "slut": "2026-12-31T23:00Z",
        "orsak": null
       },
@@ -356,6 +370,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-20T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Erzhausen",
+       "tillganglig_mw": 110.0,
+       "nominell_mw": 220,
+       "slut": "2026-12-31T23:00Z",
        "orsak": null
       }
      ],
