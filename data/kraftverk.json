@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T07:29Z",
+ "uppdaterad": "2026-12-17T07:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2990,6 +2990,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW West",
+     "kraftslag": "gas",
+     "mw": 273,
+     "tillganglig_mw": 0.7,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "GKM AG DBEnergie",
      "kraftslag": "kol",
      "mw": 111,
@@ -3504,13 +3514,6 @@
      "kraftslag": "gas",
      "mw": 274,
      "tillganglig_mw": 274,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW West",
-     "kraftslag": "gas",
-     "mw": 273,
-     "tillganglig_mw": 273,
      "status": "drift"
     },
     {
@@ -4581,7 +4584,7 @@
      "mw": 1420,
      "tillganglig_mw": 1414.0,
      "status": "begransad",
-     "slut": "2026-12-17T15:00Z",
+     "slut": "2026-12-17T15:30Z",
      "typ": "planerat",
      "orsak": null
     },
