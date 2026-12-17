@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T12:59Z",
+ "uppdaterad": "2026-12-17T13:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -8,8 +8,8 @@
     {
      "alv": "Luleälven",
      "verk": 11,
-     "nominell_mw": 3926,
-     "tillganglig_mw": 3498,
+     "nominell_mw": 3925,
+     "tillganglig_mw": 3497,
      "avbrott": [
       {
        "namn": "Messaure",
@@ -25,8 +25,8 @@
     {
      "alv": "Skellefteälven",
      "verk": 4,
-     "nominell_mw": 589,
-     "tillganglig_mw": 589,
+     "nominell_mw": 588,
+     "tillganglig_mw": 588,
      "avbrott": [],
      "produktion_mw": 0,
      "med_produktion": 2
@@ -36,6 +36,15 @@
   "SE2": {
    "produktion_tid": "2026-12-12T11:00Z",
    "alvar": [
+    {
+     "alv": "Indalsälven",
+     "verk": 8,
+     "nominell_mw": 1170,
+     "tillganglig_mw": 1170,
+     "avbrott": [],
+     "produktion_mw": 0,
+     "med_produktion": 0
+    },
     {
      "alv": "Umeälven",
      "verk": 5,
@@ -52,15 +61,6 @@
      ],
      "produktion_mw": 229,
      "med_produktion": 1
-    },
-    {
-     "alv": "Indalsälven",
-     "verk": 7,
-     "nominell_mw": 1090,
-     "tillganglig_mw": 1090,
-     "avbrott": [],
-     "produktion_mw": 0,
-     "med_produktion": 0
     },
     {
      "alv": "Ångermanälven",
@@ -92,8 +92,8 @@
     {
      "alv": "Övriga stora verk",
      "verk": 2,
-     "nominell_mw": 320,
-     "tillganglig_mw": 320,
+     "nominell_mw": 321,
+     "tillganglig_mw": 321,
      "avbrott": [],
      "produktion_mw": 0,
      "med_produktion": 0

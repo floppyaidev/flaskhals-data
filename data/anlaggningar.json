@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-10T13:07Z",
+ "uppdaterad": "2026-12-17T13:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": [
@@ -41,17 +41,17 @@
    {
     "namn": "Ritsem",
     "kraftslag": "vattenkraft",
-    "mw": 334
-   },
-   {
-    "namn": "Ligga",
-    "kraftslag": "vattenkraft",
     "mw": 320
    },
    {
     "namn": "Vietas",
     "kraftslag": "vattenkraft",
-    "mw": 307
+    "mw": 320
+   },
+   {
+    "namn": "Ligga",
+    "kraftslag": "vattenkraft",
+    "mw": 320
    },
    {
     "namn": "Porsi",
@@ -106,7 +106,7 @@
    {
     "namn": "Vargfors",
     "kraftslag": "vattenkraft",
-    "mw": 132
+    "mw": 131
    },
    {
     "namn": "Snöberget",
@@ -228,7 +228,7 @@
    {
     "namn": "Sällsjö",
     "kraftslag": "vattenkraft",
-    "mw": 165
+    "mw": 166
    },
    {
     "namn": "Bergeforsen",
@@ -399,6 +399,11 @@
     "namn": "Umluspen",
     "kraftslag": "vattenkraft",
     "mw": 85
+   },
+   {
+    "namn": "Hammarforsen",
+    "kraftslag": "stromkraft",
+    "mw": 80
    }
   ],
   "SE3": [
@@ -480,7 +485,7 @@
    {
     "namn": "Bruzaholm",
     "kraftslag": "vind_land",
-    "mw": 138
+    "mw": 139
    },
    {
     "namn": "Bäckhammar",

@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T12:59Z",
+ "uppdaterad": "2026-12-17T13:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -68,11 +68,20 @@
     {
      "namn": "Ritsem",
      "kraftslag": "vattenkraft",
-     "mw": 334,
-     "tillganglig_mw": 334,
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 277
+    },
+    {
+     "namn": "Vietas",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 159
     },
     {
      "namn": "Ligga",
@@ -82,15 +91,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 127
-    },
-    {
-     "namn": "Vietas",
-     "kraftslag": "vattenkraft",
-     "mw": 307,
-     "tillganglig_mw": 307,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 159
     },
     {
      "namn": "Porsi",
@@ -174,8 +174,8 @@
     {
      "namn": "Vargfors",
      "kraftslag": "vattenkraft",
-     "mw": 132,
-     "tillganglig_mw": 132,
+     "mw": 131,
+     "tillganglig_mw": 131,
      "status": "drift",
      "alv": "Skellefteälven"
     },
@@ -358,8 +358,8 @@
     {
      "namn": "Sällsjö",
      "kraftslag": "vattenkraft",
-     "mw": 165,
-     "tillganglig_mw": 165,
+     "mw": 166,
+     "tillganglig_mw": 166,
      "status": "drift",
      "alv": null
     },
@@ -618,6 +618,14 @@
      "tillganglig_mw": 85,
      "status": "drift",
      "alv": "Umeälven"
+    },
+    {
+     "namn": "Hammarforsen",
+     "kraftslag": "stromkraft",
+     "mw": 80,
+     "tillganglig_mw": 80,
+     "status": "drift",
+     "alv": "Indalsälven"
     }
    ]
   },
@@ -743,8 +751,8 @@
     {
      "namn": "Bruzaholm",
      "kraftslag": "vind_land",
-     "mw": 138,
-     "tillganglig_mw": 138,
+     "mw": 139,
+     "tillganglig_mw": 139,
      "status": "drift"
     },
     {
