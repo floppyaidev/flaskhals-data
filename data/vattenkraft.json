@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T09:29Z",
+ "uppdaterad": "2026-12-17T09:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -247,7 +247,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5352,
+     "tillganglig_mw": 5682,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -255,13 +255,6 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
-      },
-      {
-       "namn": "Evanger",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 330,
-       "slut": "2026-12-17T09:30Z",
-       "orsak": "Cleaning of generator"
       }
      ],
      "produktion_mw": 1815,

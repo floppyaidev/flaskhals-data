@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T09:29Z",
+ "uppdaterad": "2026-12-17T09:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1843,17 +1843,6 @@
      "produktion_mw": 267
     },
     {
-     "namn": "Evanger",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-17T09:30Z",
-     "typ": "oplanerat",
-     "orsak": "Cleaning of generator",
-     "produktion_mw": 252
-    },
-    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1874,6 +1863,14 @@
      "tillganglig_mw": 390,
      "status": "drift",
      "produktion_mw": 377
+    },
+    {
+     "namn": "Evanger",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 330,
+     "status": "drift",
+     "produktion_mw": 252
     },
     {
      "namn": "Jostedal",
