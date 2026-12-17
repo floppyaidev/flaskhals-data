@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T18:48Z",
+ "uppdaterad": "2026-12-17T18:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -941,7 +941,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-12T15:45Z",
+   "produktion_tid": "2026-12-12T18:45Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -952,7 +952,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 87
+     "produktion_mw": 85
     },
     {
      "namn": "Nedre Vinstra",
@@ -1023,7 +1023,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 93
     },
     {
      "namn": "Solberg2",
@@ -1085,7 +1085,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-12T15:45Z",
+   "produktion_tid": "2026-12-12T18:45Z",
    "verk": [
     {
      "namn": "Tonstad",
@@ -1096,7 +1096,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 634
+     "produktion_mw": 445
     },
     {
      "namn": "Holen",
@@ -1107,7 +1107,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 184
+     "produktion_mw": 179
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1133,7 +1133,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 257
+     "produktion_mw": 55
     },
     {
      "namn": "Brokke",
@@ -1170,7 +1170,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 36
     },
     {
      "namn": "Sønnå",
@@ -1178,7 +1178,7 @@
      "mw": 275,
      "tillganglig_mw": 275,
      "status": "drift",
-     "produktion_mw": 198
+     "produktion_mw": 196
     },
     {
      "namn": "Blåfal.V",
@@ -1193,7 +1193,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 198
+     "produktion_mw": 196
     },
     {
      "namn": "Oksla",
@@ -1201,7 +1201,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 186
     },
     {
      "namn": "Solhom",
@@ -1217,7 +1217,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 0
     },
     {
      "namn": "Vemork",
@@ -1225,7 +1225,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 194
     },
     {
      "namn": "Duge",
@@ -1318,7 +1318,7 @@
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift",
-     "produktion_mw": 124
+     "produktion_mw": 119
     },
     {
      "namn": "Lysebotn",
@@ -1644,7 +1644,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-12T15:45Z",
+   "produktion_tid": "2026-12-12T18:45Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1655,7 +1655,7 @@
      "slut": "2027-01-25T23:00Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 320
+     "produktion_mw": 311
     },
     {
      "namn": "Kobbelv",
@@ -1695,7 +1695,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 73
+     "produktion_mw": 46
     },
     {
      "namn": "Melkøya",
@@ -1710,7 +1710,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 99
+     "produktion_mw": 97
     },
     {
      "namn": "Øvre Røssåga",
@@ -1828,7 +1828,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-12T15:45Z",
+   "produktion_tid": "2026-12-12T18:45Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1839,7 +1839,7 @@
      "slut": "2027-04-19T13:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 266
+     "produktion_mw": 268
     },
     {
      "namn": "Sy Sima",
@@ -1861,7 +1861,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 375
+     "produktion_mw": 374
     },
     {
      "namn": "Evanger",
@@ -1869,7 +1869,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 159
+     "produktion_mw": 69
     },
     {
      "namn": "Jostedal",
@@ -1877,7 +1877,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 274
+     "produktion_mw": 265
     },
     {
      "namn": "Aurland3",
@@ -1921,7 +1921,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 161
     },
     {
      "namn": "Borgund",
@@ -1973,7 +1973,7 @@
      "mw": 144,
      "tillganglig_mw": 144,
      "status": "drift",
-     "produktion_mw": 88
+     "produktion_mw": 10
     },
     {
      "namn": "Aurland2",
@@ -1995,7 +1995,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 44
+     "produktion_mw": 40
     },
     {
      "namn": "Myster",
@@ -3854,7 +3854,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-17T15:00Z",
+   "produktion_tid": "2026-12-17T18:00Z",
    "verk": [
     {
      "namn": "Opole",
@@ -3865,7 +3865,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 2094
+     "produktion_mw": 2087
     },
     {
      "namn": "Kozienice 2",
@@ -3876,7 +3876,7 @@
      "slut": "2026-12-20T21:00Z",
      "typ": "planerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 472
+     "produktion_mw": 532
     },
     {
      "namn": "Turów",
@@ -3887,7 +3887,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1266
+     "produktion_mw": 1341
     },
     {
      "namn": "Kozienice 1",
@@ -3898,7 +3898,7 @@
      "slut": "2026-12-20T21:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 1114
+     "produktion_mw": 1456
     },
     {
      "namn": "Połaniec",
@@ -3909,7 +3909,7 @@
      "slut": "2026-12-17T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 513
+     "produktion_mw": 507
     },
     {
      "namn": "Jaworzno 3",
@@ -3920,7 +3920,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 585
+     "produktion_mw": 648
     },
     {
      "namn": "Rybnik",
@@ -3931,7 +3931,7 @@
      "slut": "2026-12-21T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 124
+     "produktion_mw": 123
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -3952,7 +3952,7 @@
      "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 318
+     "produktion_mw": 334
     },
     {
      "namn": "Porąbka Żar",
@@ -3962,8 +3962,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 242
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "EC Żerań 2",
@@ -4032,7 +4031,7 @@
      "mw": 4680,
      "tillganglig_mw": 4680,
      "status": "drift",
-     "produktion_mw": 4107
+     "produktion_mw": 4172
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4054,7 +4053,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 588
+     "produktion_mw": 592
     },
     {
      "namn": "Żarnowiec",
@@ -4069,7 +4068,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 259
+     "produktion_mw": 321
     },
     {
      "namn": "EC Siekierki",
@@ -4098,7 +4097,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 362
+     "produktion_mw": 318
     },
     {
      "namn": "Pątnów 2",
@@ -4106,7 +4105,7 @@
      "mw": 441,
      "tillganglig_mw": 441,
      "status": "drift",
-     "produktion_mw": 220
+     "produktion_mw": 208
     },
     {
      "namn": "Kraków Łęg",
@@ -4213,7 +4212,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 189
+     "produktion_mw": 191
     },
     {
      "namn": "Mondi Świecie",
@@ -4242,7 +4241,7 @@
      "mw": 171,
      "tillganglig_mw": 171,
      "status": "drift",
-     "produktion_mw": 175
+     "produktion_mw": 173
     },
     {
      "namn": "Żydowo",
@@ -4270,7 +4269,8 @@
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
-     "status": "drift"
+     "status": "drift",
+     "produktion_mw": 105
     },
     {
      "namn": "Blachownia",
