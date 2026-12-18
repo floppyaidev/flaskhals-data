@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T04:59Z",
+ "uppdaterad": "2026-12-18T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,7 +9,7 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3177,
+     "tillganglig_mw": 3497,
      "avbrott": [
       {
        "namn": "Messaure",
@@ -17,13 +17,6 @@
        "nominell_mw": 428,
        "slut": "2026-12-18T13:00Z",
        "orsak": "Maintenance"
-      },
-      {
-       "namn": "Ritsem",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 320,
-       "slut": "2026-12-18T05:00Z",
-       "orsak": "Failure"
       }
      ],
      "produktion_mw": 1752,

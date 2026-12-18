@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T04:59Z",
+ "uppdaterad": "2026-12-18T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,18 +16,6 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 147
-    },
-    {
-     "namn": "Ritsem",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T05:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure",
-     "alv": "Luleälven",
-     "produktion_mw": 277
     },
     {
      "namn": "Harsprånget",
@@ -76,6 +64,15 @@
      "mw": 374,
      "tillganglig_mw": 374,
      "status": "drift"
+    },
+    {
+     "namn": "Ritsem",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 277
     },
     {
      "namn": "Vietas",
@@ -4549,6 +4546,17 @@
      "orsak": "Other"
     },
     {
+     "namn": "Eems 3",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T11:00Z",
+     "typ": "planerat",
+     "orsak": null,
+     "produktion_mw": 0
+    },
+    {
      "namn": "RoCa",
      "kraftslag": "gas",
      "mw": 220,
@@ -4753,14 +4761,6 @@
     },
     {
      "namn": "Eems 4",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 360,
-     "status": "drift",
-     "produktion_mw": 0
-    },
-    {
-     "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
