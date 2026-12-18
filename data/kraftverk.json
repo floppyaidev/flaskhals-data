@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T03:30Z",
+ "uppdaterad": "2026-12-18T03:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,18 @@
      "orsak": "Maintenance",
      "alv": "Luleälven",
      "produktion_mw": 147
+    },
+    {
+     "namn": "Ritsem",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T05:00Z",
+     "typ": "oplanerat",
+     "orsak": "Failure",
+     "alv": "Luleälven",
+     "produktion_mw": 277
     },
     {
      "namn": "Harsprånget",
@@ -64,15 +76,6 @@
      "mw": 374,
      "tillganglig_mw": 374,
      "status": "drift"
-    },
-    {
-     "namn": "Ritsem",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 277
     },
     {
      "namn": "Vietas",
@@ -3845,6 +3848,17 @@
    "produktion_tid": "2026-12-17T23:45Z",
    "verk": [
     {
+     "namn": "Bełchatów",
+     "kraftslag": "brunkol",
+     "mw": 4680,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T23:00Z",
+     "typ": "planerat",
+     "orsak": "Unplanned outage",
+     "produktion_mw": 4250
+    },
+    {
      "namn": "Opole",
      "kraftslag": "kol",
      "mw": 3090,
@@ -4012,14 +4026,6 @@
      "slut": "2026-12-21T23:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
-    },
-    {
-     "namn": "Bełchatów",
-     "kraftslag": "brunkol",
-     "mw": 4680,
-     "tillganglig_mw": 4680,
-     "status": "drift",
-     "produktion_mw": 4250
     },
     {
      "namn": "Elektrownia Gryfino",
