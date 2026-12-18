@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T14:29Z",
+ "uppdaterad": "2026-12-18T14:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2951,16 +2951,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "HKW Reuter West",
-     "kraftslag": "kol",
-     "mw": 564,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Kraftwerk Rostock",
      "kraftslag": "kol",
      "mw": 514,
@@ -3029,6 +3019,16 @@
      "slut": "2026-12-18T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "HKW Reuter West",
+     "kraftslag": "kol",
+     "mw": 564,
+     "tillganglig_mw": 30.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Schluchseewerk AG",
