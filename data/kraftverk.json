@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T11:29Z",
+ "uppdaterad": "2026-12-18T11:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2270,6 +2270,26 @@
      "orsak": "Icing."
     },
     {
+     "namn": "Mutkalampi North",
+     "kraftslag": "vind_land",
+     "mw": 200,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing"
+    },
+    {
+     "namn": "Mutkalampi South",
+     "kraftslag": "vind_land",
+     "mw": 200,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-18T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing"
+    },
+    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2431,20 +2451,6 @@
      "tillganglig_mw": 210,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Mutkalampi North",
-     "kraftslag": "vind_land",
-     "mw": 200,
-     "tillganglig_mw": 200,
-     "status": "drift"
-    },
-    {
-     "namn": "Mutkalampi South",
-     "kraftslag": "vind_land",
-     "mw": 200,
-     "tillganglig_mw": 200,
-     "status": "drift"
     },
     {
      "namn": "Imatra",
@@ -3969,7 +3975,7 @@
      "mw": 484,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T23:00Z",
+     "slut": "2026-12-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
     },
@@ -4020,7 +4026,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T23:00Z",
+     "slut": "2026-12-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage"
     },
