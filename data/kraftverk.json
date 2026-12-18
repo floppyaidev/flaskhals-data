@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T07:29Z",
+ "uppdaterad": "2026-12-18T07:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4565,7 +4565,7 @@
      "mw": 220,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-18T23:00Z",
+     "slut": "2026-12-21T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4579,6 +4579,16 @@
      "typ": "planerat",
      "orsak": null,
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1414.0,
+     "status": "begransad",
+     "slut": "2026-12-18T15:30Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Windpark Gemini",
@@ -4605,13 +4615,6 @@
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
