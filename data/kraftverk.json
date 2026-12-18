@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T06:29Z",
+ "uppdaterad": "2026-12-18T06:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2263,6 +2263,16 @@
    "produktion_tid": "2026-12-13T05:45Z",
    "verk": [
     {
+     "namn": "Kosolankankaan tuulivoimapuisto",
+     "kraftslag": "vind_land",
+     "mw": 430,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing."
+    },
+    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2326,13 +2336,6 @@
      "kraftslag": "kol",
      "mw": 450,
      "tillganglig_mw": 450,
-     "status": "drift"
-    },
-    {
-     "namn": "Kosolankankaan tuulivoimapuisto",
-     "kraftslag": "vind_land",
-     "mw": 430,
-     "tillganglig_mw": 430,
      "status": "drift"
     },
     {
