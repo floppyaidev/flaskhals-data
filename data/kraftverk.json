@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T19:14Z",
+ "uppdaterad": "2026-12-18T19:31Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -937,7 +937,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-13T16:15Z",
+   "produktion_tid": "2026-12-11T23:45Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -948,7 +948,7 @@
      "slut": "2027-03-20T14:00Z",
      "typ": "oplanerat",
      "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-     "produktion_mw": 86
+     "produktion_mw": 92
     },
     {
      "namn": "Nedre Vinstra",
@@ -1019,7 +1019,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 72
+     "produktion_mw": 90
     },
     {
      "namn": "Solberg2",
@@ -1027,7 +1027,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 70
+     "produktion_mw": 74
     },
     {
      "namn": "Rendalen",
@@ -1081,7 +1081,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-13T16:15Z",
+   "produktion_tid": "2026-12-11T23:45Z",
    "verk": [
     {
      "namn": "Tonstad",
@@ -1092,7 +1092,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 456
+     "produktion_mw": 362
     },
     {
      "namn": "Holen",
@@ -1103,7 +1103,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 266
+     "produktion_mw": 191
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1121,7 +1121,7 @@
      "mw": 1240,
      "tillganglig_mw": 1240,
      "status": "drift",
-     "produktion_mw": 902
+     "produktion_mw": 0
     },
     {
      "namn": "Tokke",
@@ -1129,7 +1129,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 377
+     "produktion_mw": 250
     },
     {
      "namn": "Brokke",
@@ -1166,7 +1166,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 299
+     "produktion_mw": 177
     },
     {
      "namn": "Sønnå",
@@ -1174,7 +1174,7 @@
      "mw": 275,
      "tillganglig_mw": 275,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 195
     },
     {
      "namn": "Blåfal.V",
@@ -1189,7 +1189,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 190
     },
     {
      "namn": "Oksla",
@@ -1197,7 +1197,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 204
     },
     {
      "namn": "Solhom",
@@ -1205,7 +1205,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 168
+     "produktion_mw": 0
     },
     {
      "namn": "Skjerka",
@@ -1213,7 +1213,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 97
+     "produktion_mw": 50
     },
     {
      "namn": "Vemork",
@@ -1221,7 +1221,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 194
+     "produktion_mw": 192
     },
     {
      "namn": "Duge",
@@ -1314,7 +1314,7 @@
      "mw": 136,
      "tillganglig_mw": 136,
      "status": "drift",
-     "produktion_mw": 131
+     "produktion_mw": 114
     },
     {
      "namn": "Lysebotn",
@@ -1640,7 +1640,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-13T16:15Z",
+   "produktion_tid": "2026-12-11T23:45Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1651,7 +1651,7 @@
      "slut": "2027-01-25T23:00Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 375
+     "produktion_mw": 245
     },
     {
      "namn": "Kobbelv",
@@ -1662,7 +1662,7 @@
      "slut": "2027-03-31T13:00Z",
      "typ": "planerat",
      "orsak": "Fix issues with generator and turbine rehabilitation",
-     "produktion_mw": 107
+     "produktion_mw": 91
     },
     {
      "namn": "Svartisen",
@@ -1691,7 +1691,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 158
+     "produktion_mw": 43
     },
     {
      "namn": "Melkøya",
@@ -1706,7 +1706,7 @@
      "mw": 180,
      "tillganglig_mw": 180,
      "status": "drift",
-     "produktion_mw": 99
+     "produktion_mw": 96
     },
     {
      "namn": "Øvre Røssåga",
@@ -1824,7 +1824,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-13T16:15Z",
+   "produktion_tid": "2026-12-11T23:45Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1835,7 +1835,7 @@
      "slut": "2027-04-19T13:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 263
+     "produktion_mw": 265
     },
     {
      "namn": "Sy Sima",
@@ -1857,7 +1857,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 374
+     "produktion_mw": 373
     },
     {
      "namn": "Evanger",
@@ -1865,7 +1865,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 236
+     "produktion_mw": 243
     },
     {
      "namn": "Jostedal",
@@ -1873,7 +1873,7 @@
      "mw": 293,
      "tillganglig_mw": 293,
      "status": "drift",
-     "produktion_mw": 243
+     "produktion_mw": 234
     },
     {
      "namn": "Aurland3",
@@ -1881,7 +1881,7 @@
      "mw": 270,
      "tillganglig_mw": 270,
      "status": "drift",
-     "produktion_mw": 220
+     "produktion_mw": 124
     },
     {
      "namn": "Fortun",
@@ -1917,7 +1917,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 206
+     "produktion_mw": 166
     },
     {
      "namn": "Borgund",
@@ -1925,7 +1925,7 @@
      "mw": 213,
      "tillganglig_mw": 213,
      "status": "drift",
-     "produktion_mw": 149
+     "produktion_mw": 169
     },
     {
      "namn": "Nore 1",
