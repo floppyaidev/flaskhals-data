@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T10:30Z",
+ "uppdaterad": "2026-12-18T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,16 +9,8 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3497,
-     "avbrott": [
-      {
-       "namn": "Messaure",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 428,
-       "slut": "2026-12-18T13:00Z",
-       "orsak": "Maintenance"
-      }
-     ],
+     "tillganglig_mw": 3925,
+     "avbrott": [],
      "produktion_mw": 1752,
      "med_produktion": 9
     },

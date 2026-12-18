@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-18T10:30Z",
+ "uppdaterad": "2026-12-18T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-13T22:00Z",
    "verk": [
-    {
-     "namn": "Messaure",
-     "kraftslag": "vattenkraft",
-     "mw": 428,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T13:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance",
-     "alv": "Luleälven",
-     "produktion_mw": 147
-    },
     {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
@@ -41,6 +29,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Messaure",
+     "kraftslag": "vattenkraft",
+     "mw": 428,
+     "tillganglig_mw": 428,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 147
     },
     {
      "namn": "Porjus",
