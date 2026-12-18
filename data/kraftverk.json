@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T10:59Z",
+ "uppdaterad": "2026-12-18T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4546,17 +4546,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Eems 3",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T11:00Z",
-     "typ": "planerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "RoCa",
      "kraftslag": "gas",
      "mw": 220,
@@ -4764,6 +4753,14 @@
     },
     {
      "namn": "Eems 4",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 360,
+     "status": "drift",
+     "produktion_mw": 0
+    },
+    {
+     "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
