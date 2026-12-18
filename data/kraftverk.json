@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T22:59Z",
+ "uppdaterad": "2026-12-18T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2928,6 +2928,16 @@
      "orsak": null
     },
     {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T06:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Hamm-Uentrop",
      "kraftslag": "gas",
      "mw": 850,
@@ -3018,12 +3028,12 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
+     "namn": "Weiher",
      "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 75.0,
+     "mw": 656,
+     "tillganglig_mw": 515.0,
      "status": "begransad",
-     "slut": "2026-12-18T23:00Z",
+     "slut": "2026-12-19T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3031,10 +3041,10 @@
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
-     "tillganglig_mw": 140.0,
+     "tillganglig_mw": 80.0,
      "status": "begransad",
-     "slut": "2026-12-18T23:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
      "orsak": "Other"
     },
     {
@@ -3054,16 +3064,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 50.0,
-     "status": "begransad",
-     "slut": "2026-12-18T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3098,13 +3098,6 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
-     "mw": 900,
-     "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
@@ -3180,13 +3173,6 @@
      "status": "drift"
     },
     {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 656,
-     "status": "drift"
-    },
-    {
      "namn": "Energiepark Witznitz",
      "kraftslag": "sol",
      "mw": 646,
@@ -3198,6 +3184,13 @@
      "kraftslag": "gas",
      "mw": 608,
      "tillganglig_mw": 608,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
      "status": "drift"
     },
     {
@@ -3282,6 +3275,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -3916,6 +3916,16 @@
      "produktion_mw": 582
     },
     {
+     "namn": "Elektrownia Gryfino",
+     "kraftslag": "gas",
+     "mw": 1340,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
      "namn": "Jaworzno 3",
      "kraftslag": "kol",
      "mw": 1258,
@@ -3925,6 +3935,17 @@
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
      "produktion_mw": 643
+    },
+    {
+     "namn": "Łaziska 3",
+     "kraftslag": "kol",
+     "mw": 849,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T21:00Z",
+     "typ": "planerat",
+     "orsak": "Short-term planned outage",
+     "produktion_mw": 582
     },
     {
      "namn": "Rybnik",
@@ -4030,26 +4051,11 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Elektrownia Gryfino",
-     "kraftslag": "gas",
-     "mw": 1340,
-     "tillganglig_mw": 1340,
-     "status": "drift"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
      "status": "drift"
-    },
-    {
-     "namn": "Łaziska 3",
-     "kraftslag": "kol",
-     "mw": 849,
-     "tillganglig_mw": 849,
-     "status": "drift",
-     "produktion_mw": 582
     },
     {
      "namn": "Żarnowiec",
@@ -4541,16 +4547,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-18T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "RoCa",
      "kraftslag": "gas",
      "mw": 220,
@@ -4686,6 +4682,13 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 376
+    },
+    {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
