@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T08:15Z",
+ "uppdaterad": "2026-12-18T09:31Z",
  "enhet": "MW",
  "reaktorer": [
   {
@@ -75,6 +75,18 @@
    "status": null,
    "kraftslag": "karnkraft",
    "zon": "FI"
+  },
+  {
+   "namn": "Forsmark block 3",
+   "typ": "planerat",
+   "start": "2027-02-02T09:00Z",
+   "slut": "2027-02-02T14:00Z",
+   "nominell_mw": 1172.0,
+   "tillganglig_mw": 805.0,
+   "orsak": "Mandatory valve test and change of control rod sequence.",
+   "status": null,
+   "kraftslag": "karnkraft",
+   "zon": "SE3"
   },
   {
    "namn": "Oskarshamn 3",
