@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T16:29Z",
+ "uppdaterad": "2026-12-18T16:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2269,6 +2269,16 @@
      "orsak": "Icing."
     },
     {
+     "namn": "Mutkalampi North",
+     "kraftslag": "vind_land",
+     "mw": 200,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T00:00Z",
+     "typ": "oplanerat",
+     "orsak": "Icing"
+    },
+    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2430,13 +2440,6 @@
      "tillganglig_mw": 210,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Mutkalampi North",
-     "kraftslag": "vind_land",
-     "mw": 200,
-     "tillganglig_mw": 200,
-     "status": "drift"
     },
     {
      "namn": "Mutkalampi South",
@@ -2751,7 +2754,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-17T04:30Z",
+   "produktion_tid": "2026-12-17T16:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
