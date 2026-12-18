@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T02:30Z",
+ "uppdaterad": "2026-12-18T02:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3056,16 +3056,6 @@
      "orsak": null
     },
     {
-     "namn": "HKW Tiefstack",
-     "kraftslag": "kol",
-     "mw": 316,
-     "tillganglig_mw": 63.0,
-     "status": "begransad",
-     "slut": "2026-12-18T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3399,6 +3389,13 @@
      "kraftslag": "vind_hav",
      "mw": 319,
      "tillganglig_mw": 319,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Tiefstack",
+     "kraftslag": "kol",
+     "mw": 316,
+     "tillganglig_mw": 316,
      "status": "drift"
     },
     {
