@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-19T06:29Z",
+ "uppdaterad": "2026-12-19T06:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-14T03:00Z",
+   "produktion_tid": "2026-12-13T23:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -11,7 +11,7 @@
      "nominell_mw": 3925,
      "tillganglig_mw": 3925,
      "avbrott": [],
-     "produktion_mw": 1936,
+     "produktion_mw": 1814,
      "med_produktion": 9
     },
     {
@@ -20,13 +20,13 @@
      "nominell_mw": 588,
      "tillganglig_mw": 588,
      "avbrott": [],
-     "produktion_mw": 218,
+     "produktion_mw": 203,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-14T03:00Z",
+   "produktion_tid": "2026-12-13T23:00Z",
    "alvar": [
     {
      "alv": "Indalsälven",
@@ -43,7 +43,7 @@
      "nominell_mw": 1116,
      "tillganglig_mw": 1116,
      "avbrott": [],
-     "produktion_mw": 260,
+     "produktion_mw": 280,
      "med_produktion": 1
     },
     {
@@ -85,7 +85,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-14T03:00Z",
+   "produktion_tid": "2026-12-13T23:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -93,7 +93,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 91,
+     "produktion_mw": 93,
      "med_produktion": 1
     },
     {
@@ -298,7 +298,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 6422.0,
+     "tillganglig_mw": 5942.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -326,6 +326,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 870,
        "slut": "2026-12-20T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "Waldeck II",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 480,
+       "slut": "2026-12-19T08:00Z",
        "orsak": null
       },
       {
