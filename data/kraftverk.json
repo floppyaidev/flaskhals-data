@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T18:44Z",
+ "uppdaterad": "2026-12-19T19:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1120,7 +1120,7 @@
      "mw": 220,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-20T14:00Z",
+     "slut": "2026-12-21T14:00Z",
      "typ": "oplanerat",
      "orsak": "Trip.",
      "produktion_mw": 204
@@ -3017,12 +3017,22 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "GKW Hannover (GKH)",
      "kraftslag": "kol",
      "mw": 272,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-20T17:00Z",
+     "slut": "2026-12-21T11:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3415,13 +3425,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -4581,7 +4584,7 @@
      "mw": 440,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-20T06:00Z",
+     "slut": "2026-12-20T10:00Z",
      "typ": "oplanerat",
      "orsak": null
     },
