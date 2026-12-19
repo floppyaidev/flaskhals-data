@@ -1,20 +1,10 @@
 {
- "uppdaterad": "2026-12-19T08:59Z",
+ "uppdaterad": "2026-12-19T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-13T23:00Z",
    "verk": [
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 280.0,
-     "status": "begransad",
-     "slut": "2026-12-19T09:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
-    },
     {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
@@ -57,6 +47,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 199
+    },
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
     },
     {
      "namn": "Kallamossen",
@@ -1668,6 +1665,16 @@
      "produktion_mw": 150
     },
     {
+     "namn": "Nedre Røssåga",
+     "kraftslag": "vattenkraft",
+     "mw": 369,
+     "tillganglig_mw": 75.0,
+     "status": "begransad",
+     "slut": "2026-12-19T13:00Z",
+     "typ": "planerat",
+     "orsak": "Work in waterway.\nLimitation in availability due to ramp down 10:00-11:00 and up 13:00-14:00"
+    },
+    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1679,13 +1686,6 @@
      "kraftslag": "vind_land",
      "mw": 400,
      "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
-     "namn": "Nedre Røssåga",
-     "kraftslag": "vattenkraft",
-     "mw": 369,
-     "tillganglig_mw": 369,
      "status": "drift"
     },
     {

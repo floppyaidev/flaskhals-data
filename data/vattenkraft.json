@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T08:59Z",
+ "uppdaterad": "2026-12-19T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -188,7 +188,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2885,
+     "tillganglig_mw": 2591.0,
      "avbrott": [
       {
        "namn": "Rana",
@@ -196,6 +196,13 @@
        "nominell_mw": 527,
        "slut": "2027-01-25T23:00Z",
        "orsak": "Turbine rehabilitation"
+      },
+      {
+       "namn": "Nedre Røssåga",
+       "tillganglig_mw": 75.0,
+       "nominell_mw": 369,
+       "slut": "2026-12-19T13:00Z",
+       "orsak": "Work in waterway.\nLimitation in availability due to ramp down 10:00-11:00 and up 13:00-14:00"
       },
       {
        "namn": "Kobbelv",
