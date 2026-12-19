@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T00:30Z",
+ "uppdaterad": "2026-12-19T00:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2985,12 +2985,32 @@
      "orsak": "External Factors; Other"
     },
     {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
+     "mw": 400,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T21:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2027-01-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKW Hannover (GKH)",
+     "kraftslag": "kol",
+     "mw": 272,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T17:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3296,13 +3316,6 @@
      "status": "drift"
     },
     {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
-     "mw": 400,
-     "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
      "namn": "Merkur Offshore GmbH",
      "kraftslag": "vind_hav",
      "mw": 396,
@@ -3489,13 +3502,6 @@
      "kraftslag": "gas",
      "mw": 273,
      "tillganglig_mw": 273,
-     "status": "drift"
-    },
-    {
-     "namn": "GKW Hannover (GKH)",
-     "kraftslag": "kol",
-     "mw": 272,
-     "tillganglig_mw": 272,
      "status": "drift"
     },
     {
