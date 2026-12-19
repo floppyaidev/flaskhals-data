@@ -1,12 +1,12 @@
 {
- "uppdaterad": "2026-12-19T03:30Z",
+ "uppdaterad": "2026-12-19T03:49Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
   "NO": 5,
   "DK": 2,
   "FI": 5,
-  "EE": 1,
+  "EE": 0,
   "LV": 2,
   "LT": 1,
   "NL": 2,
@@ -16,8 +16,8 @@
   "SE": "2026-12-19T03:30Z",
   "NO": "2026-12-19T01:59Z",
   "DK": "2026-12-19T03:30Z",
-  "FI": "2026-12-19T00:30Z",
-  "EE": "2026-12-19T00:30Z",
+  "FI": "2026-12-19T03:49Z",
+  "EE": "2026-12-19T03:49Z",
   "LV": "2026-12-19T02:14Z",
   "LT": "2026-12-19T02:29Z",
   "PL": "2026-12-19T02:29Z",
@@ -860,133 +860,139 @@
   },
   "FI": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-14T00:30Z",
+   "data_tid": "2026-12-14T03:45Z",
    "enheter": [
     {
      "namn": "Olkiluoto 3 B3",
      "kraftslag": "karnkraft",
-     "mw": 1575,
-     "t": "2026-12-14T00:00Z"
+     "mw": 1546,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Olkiluoto 1 B1",
      "kraftslag": "karnkraft",
-     "mw": 894,
-     "t": "2026-12-14T00:30Z"
+     "mw": 893,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Olkiluoto 2 B2",
      "kraftslag": "karnkraft",
      "mw": 741,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Loviisa 2 G21",
      "kraftslag": "karnkraft",
      "mw": 258,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Loviisa 2 G22",
      "kraftslag": "karnkraft",
      "mw": 255,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Loviisa 1 G11",
      "kraftslag": "karnkraft",
      "mw": 252,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Loviisa 1 G12",
      "kraftslag": "karnkraft",
-     "mw": 250,
-     "t": "2026-12-14T00:30Z"
+     "mw": 251,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Metsä Fibre Kemi G1",
      "kraftslag": "biobransle",
-     "mw": 178,
-     "t": "2026-12-14T00:30Z"
+     "mw": 182,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Äänekoski G1",
      "kraftslag": "biobransle",
-     "mw": 174,
-     "t": "2026-12-14T00:30Z"
+     "mw": 175,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Keljonlahti B1",
      "kraftslag": "torv",
-     "mw": 133,
-     "t": "2026-12-14T00:30Z"
+     "mw": 144,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Alholmens B2",
      "kraftslag": "torv",
-     "mw": 125,
-     "t": "2026-12-14T00:30Z"
-    },
-    {
-     "namn": "Raahen Voima",
-     "kraftslag": "ovrigt",
-     "mw": 89,
-     "t": "2026-12-14T00:30Z"
-    },
-    {
-     "namn": "Toppila B2",
-     "kraftslag": "torv",
-     "mw": 82,
-     "t": "2026-12-14T00:30Z"
+     "mw": 121,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Naantali B4",
      "kraftslag": "biobransle",
-     "mw": 79,
-     "t": "2026-12-14T00:30Z"
+     "mw": 95,
+     "t": "2026-12-14T03:45Z"
+    },
+    {
+     "namn": "Suomenoja 2 GT",
+     "kraftslag": "gas",
+     "mw": 90,
+     "t": "2026-12-14T03:45Z"
+    },
+    {
+     "namn": "Toppila B2",
+     "kraftslag": "torv",
+     "mw": 88,
+     "t": "2026-12-14T03:45Z"
+    },
+    {
+     "namn": "Raahen Voima",
+     "kraftslag": "ovrigt",
+     "mw": 87,
+     "t": "2026-12-14T03:45Z"
+    },
+    {
+     "namn": "Vuosaari VuB4",
+     "kraftslag": "gas",
+     "mw": 74,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Vaskiluoto B2",
      "kraftslag": "kol",
      "mw": 66,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
-     "namn": "Suomenoja 2 GT",
+     "namn": "Vuosaari VuB5",
      "kraftslag": "gas",
-     "mw": 55,
-     "t": "2026-12-14T00:30Z"
-    },
-    {
-     "namn": "Vuosaari VuB4",
-     "kraftslag": "gas",
-     "mw": 54,
-     "t": "2026-12-14T00:30Z"
+     "mw": 65,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Kaukaan Voima G10",
      "kraftslag": "biobransle",
-     "mw": 38,
-     "t": "2026-12-14T00:30Z"
+     "mw": 43,
+     "t": "2026-12-14T03:45Z"
+    },
+    {
+     "namn": "Vuosaari VuB6",
+     "kraftslag": "gas",
+     "mw": 36,
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Kymijärvi B1",
      "kraftslag": "kol",
      "mw": 6,
-     "t": "2026-12-14T00:30Z"
+     "t": "2026-12-14T03:45Z"
     },
     {
      "namn": "Meri-Pori B1",
      "kraftslag": "kol",
      "mw": 3,
      "t": "2026-12-14T00:00Z"
-    },
-    {
-     "namn": "Vuosaari VuB6",
-     "kraftslag": "gas",
-     "mw": 1,
-     "t": "2026-12-14T00:30Z"
     },
     {
      "namn": "Forssa GT1",
@@ -1029,60 +1035,54 @@
      "kraftslag": "torv",
      "mw": 0,
      "t": "2026-12-14T00:00Z"
-    },
-    {
-     "namn": "Vuosaari VuB5",
-     "kraftslag": "gas",
-     "mw": 0,
-     "t": "2026-12-14T00:30Z"
     }
    ]
   },
   "EE": {
-   "lag_dagar": 1,
-   "data_tid": "2026-12-18T23:45Z",
+   "lag_dagar": 0,
+   "data_tid": "2026-12-19T02:45Z",
    "enheter": [
     {
      "namn": "Auvere EJ- G1",
      "kraftslag": "oljeskiffer",
-     "mw": 135,
-     "t": "2026-12-18T23:45Z"
+     "mw": 133,
+     "t": "2026-12-19T02:45Z"
     },
     {
      "namn": "Balti Elektrijaam -TG11",
      "kraftslag": "oljeskiffer",
-     "mw": 116,
-     "t": "2026-12-18T23:45Z"
+     "mw": 109,
+     "t": "2026-12-19T02:45Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG8",
      "kraftslag": "oljeskiffer",
-     "mw": 103,
-     "t": "2026-12-18T23:45Z"
+     "mw": 97,
+     "t": "2026-12-19T02:30Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG3",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-18T00:00Z"
+     "t": "2026-12-19T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG4",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-18T19:00Z"
+     "t": "2026-12-19T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG5",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-18T03:30Z"
+     "t": "2026-12-19T00:00Z"
     },
     {
      "namn": "Eesti Elektrijaam- TG6",
      "kraftslag": "oljeskiffer",
      "mw": 0,
-     "t": "2026-12-18T00:00Z"
+     "t": "2026-12-19T00:00Z"
     }
    ]
   },
