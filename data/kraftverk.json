@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T03:59Z",
+ "uppdaterad": "2026-12-19T04:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4522,6 +4522,17 @@
      "orsak": null
     },
     {
+     "namn": "Enecogen",
+     "kraftslag": "gas",
+     "mw": 928,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-19T18:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors",
+     "produktion_mw": 888
+    },
+    {
      "namn": "Velsen",
      "kraftslag": "gas",
      "mw": 869,
@@ -4612,14 +4623,6 @@
      "mw": 1304,
      "tillganglig_mw": 1304,
      "status": "drift"
-    },
-    {
-     "namn": "Enecogen",
-     "kraftslag": "gas",
-     "mw": 928,
-     "tillganglig_mw": 928,
-     "status": "drift",
-     "produktion_mw": 888
     },
     {
      "namn": "OWF Hollandse Kust Noord",
