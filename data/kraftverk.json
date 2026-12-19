@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-18T23:48Z",
+ "uppdaterad": "2026-12-19T00:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2269,16 +2269,6 @@
      "orsak": "Icing."
     },
     {
-     "namn": "Mutkalampi South",
-     "kraftslag": "vind_land",
-     "mw": 200,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Icing"
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2443,6 +2433,13 @@
     },
     {
      "namn": "Mutkalampi North",
+     "kraftslag": "vind_land",
+     "mw": 200,
+     "tillganglig_mw": 200,
+     "status": "drift"
+    },
+    {
+     "namn": "Mutkalampi South",
      "kraftslag": "vind_land",
      "mw": 200,
      "tillganglig_mw": 200,
