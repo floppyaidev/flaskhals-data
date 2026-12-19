@@ -1,10 +1,22 @@
 {
- "uppdaterad": "2026-12-19T22:44Z",
+ "uppdaterad": "2026-12-19T23:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
+    {
+     "namn": "Ritsem",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T05:00Z",
+     "typ": "oplanerat",
+     "orsak": "Failure",
+     "alv": "Luleälven",
+     "produktion_mw": 231
+    },
     {
      "namn": "Djupdal",
      "kraftslag": "vind_land",
@@ -77,15 +89,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
-    },
-    {
-     "namn": "Ritsem",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 231
     },
     {
      "namn": "Vietas",
@@ -2847,16 +2850,6 @@
    "produktion_tid": null,
    "verk": [
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Niederaußem",
      "kraftslag": "brunkol",
      "mw": 2197,
@@ -3017,16 +3010,6 @@
      "orsak": null
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "GKW Hannover (GKH)",
      "kraftslag": "kol",
      "mw": 272,
@@ -3043,6 +3026,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-20T07:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 210.0,
+     "status": "begransad",
+     "slut": "2026-12-21T05:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3073,16 +3066,6 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-20T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Weiher",
-     "kraftslag": "kol",
-     "mw": 656,
-     "tillganglig_mw": 515.0,
-     "status": "begransad",
-     "slut": "2026-12-19T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3222,6 +3205,13 @@
      "kraftslag": "kol",
      "mw": 717,
      "tillganglig_mw": 717,
+     "status": "drift"
+    },
+    {
+     "namn": "Weiher",
+     "kraftslag": "kol",
+     "mw": 656,
+     "tillganglig_mw": 656,
      "status": "drift"
     },
     {
@@ -3425,6 +3415,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3879,9 +3876,9 @@
      "mw": 4680,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-19T23:00Z",
+     "slut": "2026-12-20T23:00Z",
      "typ": "planerat",
-     "orsak": "Medium-term planned overhaul",
+     "orsak": "Short-term planned outage",
      "produktion_mw": 3093
     },
     {
