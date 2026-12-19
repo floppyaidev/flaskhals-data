@@ -1,20 +1,10 @@
 {
- "uppdaterad": "2026-12-19T14:44Z",
+ "uppdaterad": "2026-12-19T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T13:00Z",
    "verk": [
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 280.0,
-     "status": "begransad",
-     "slut": "2026-12-19T15:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
-    },
     {
      "namn": "Gråberget",
      "kraftslag": "vind_land",
@@ -67,6 +57,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 382
+    },
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
     },
     {
      "namn": "Kallamossen",
@@ -2914,6 +2911,16 @@
      "orsak": null
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2939,7 +2946,7 @@
      "mw": 900,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-20T06:00Z",
+     "slut": "2026-12-20T08:15Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2974,16 +2981,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Kraftwerk Rostock",
-     "kraftslag": "kol",
-     "mw": 514,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -2994,16 +2991,6 @@
      "orsak": "External Factors"
     },
     {
-     "namn": "Knapsack 2",
-     "kraftslag": "gas",
-     "mw": 426,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3012,16 +2999,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "External Factors; Other"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
-     "mw": 400,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T21:00Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Voelklingen",
@@ -3040,6 +3017,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-20T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T07:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3094,16 +3081,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "GuD Dormagen",
-     "kraftslag": "gas",
-     "mw": 562,
-     "tillganglig_mw": 184.0,
-     "status": "begransad",
-     "slut": "2026-12-19T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3145,13 +3122,6 @@
      "kraftslag": "gas",
      "mw": 1422,
      "tillganglig_mw": 1422,
-     "status": "drift"
-    },
-    {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 1294,
      "status": "drift"
     },
     {
@@ -3267,6 +3237,20 @@
      "status": "drift"
     },
     {
+     "namn": "GuD Dormagen",
+     "kraftslag": "gas",
+     "mw": 562,
+     "tillganglig_mw": 562,
+     "status": "drift"
+    },
+    {
+     "namn": "Kraftwerk Rostock",
+     "kraftslag": "kol",
+     "mw": 514,
+     "tillganglig_mw": 514,
+     "status": "drift"
+    },
+    {
      "namn": "KW Silz",
      "kraftslag": "vattenkraft",
      "mw": 500,
@@ -3309,6 +3293,13 @@
      "status": "drift"
     },
     {
+     "namn": "Knapsack 2",
+     "kraftslag": "gas",
+     "mw": 426,
+     "tillganglig_mw": 426,
+     "status": "drift"
+    },
+    {
      "namn": "HERDECKE",
      "kraftslag": "gas",
      "mw": 424,
@@ -3339,6 +3330,13 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
+     "mw": 400,
+     "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -3787,13 +3785,6 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
@@ -4563,9 +4554,9 @@
      "mw": 766,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-21T09:00Z",
      "typ": "planerat",
-     "orsak": "Other"
+     "orsak": null
     },
     {
      "namn": "Hollandse Kust West VI",
@@ -4594,16 +4585,6 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-21T01:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4824,6 +4805,13 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
