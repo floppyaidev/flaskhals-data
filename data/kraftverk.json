@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T05:59Z",
+ "uppdaterad": "2026-12-19T06:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -222,16 +222,6 @@
    "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 127.0,
-     "status": "begransad",
-     "slut": "2026-12-19T06:05Z",
-     "typ": "oplanerat",
-     "orsak": "Icing condition."
-    },
-    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -303,6 +293,13 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
+     "status": "drift"
+    },
+    {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -3031,16 +3028,6 @@
      "orsak": null
     },
     {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 894.0,
-     "status": "begransad",
-     "slut": "2026-12-19T06:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3081,6 +3068,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "GuD Dormagen",
+     "kraftslag": "gas",
+     "mw": 562,
+     "tillganglig_mw": 184.0,
+     "status": "begransad",
+     "slut": "2026-12-19T15:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3099,6 +3096,13 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 2011,
+     "status": "drift"
     },
     {
      "namn": "Irsching",
@@ -3224,13 +3228,6 @@
      "kraftslag": "kol",
      "mw": 595,
      "tillganglig_mw": 595,
-     "status": "drift"
-    },
-    {
-     "namn": "GuD Dormagen",
-     "kraftslag": "gas",
-     "mw": 562,
-     "tillganglig_mw": 562,
      "status": "drift"
     },
     {
