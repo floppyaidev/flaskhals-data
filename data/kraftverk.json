@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T04:29Z",
+ "uppdaterad": "2026-12-19T04:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -222,6 +222,16 @@
    "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 127.0,
+     "status": "begransad",
+     "slut": "2026-12-19T06:05Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -293,13 +303,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -3962,16 +3965,6 @@
      "produktion_mw": 124
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T05:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
      "namn": "Ostrołęka B",
      "kraftslag": "kol",
      "mw": 651,
@@ -4044,16 +4037,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-19T05:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage"
-    },
-    {
      "namn": "EC Żerań",
      "kraftslag": "kol",
      "mw": 0,
@@ -4068,6 +4051,13 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4276,6 +4266,13 @@
     },
     {
      "namn": "Nowa",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
      "tillganglig_mw": 162,
