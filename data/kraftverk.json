@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-19T03:14Z",
+ "uppdaterad": "2026-12-19T03:30Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-14T00:00Z",
+   "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
      "namn": "Djupdal",
@@ -47,7 +47,7 @@
      "tillganglig_mw": 428,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 148
+     "produktion_mw": 145
     },
     {
      "namn": "Porjus",
@@ -56,7 +56,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 200
+     "produktion_mw": 328
     },
     {
      "namn": "Kallamossen",
@@ -72,7 +72,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 276
+     "produktion_mw": 275
     },
     {
      "namn": "Vietas",
@@ -81,7 +81,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 262
+     "produktion_mw": 259
     },
     {
      "namn": "Ligga",
@@ -90,7 +90,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 135
+     "produktion_mw": 124
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 124
+     "produktion_mw": 123
     },
     {
      "namn": "Seitevare",
@@ -207,7 +207,7 @@
      "tillganglig_mw": 100,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 97
+     "produktion_mw": 95
     },
     {
      "namn": "Blisterliden Vindkraftpark",
@@ -219,7 +219,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-14T00:00Z",
+   "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -228,7 +228,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 261
+     "produktion_mw": 260
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -627,7 +627,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-14T00:00Z",
+   "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
      "namn": "Ringhals 3",
@@ -652,7 +652,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1230
+     "produktion_mw": 1231
     },
     {
      "namn": "Ringhals 4",
@@ -839,7 +839,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-14T00:00Z",
+   "produktion_tid": "2026-12-14T03:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -858,7 +858,7 @@
      "mw": 670,
      "tillganglig_mw": 670,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 80
     },
     {
      "namn": "Gasturbiner Halmstad",
@@ -2042,7 +2042,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-18T00:00Z",
+   "produktion_tid": "2026-12-17T23:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2053,7 +2053,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 177
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2079,7 +2079,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 269
+     "produktion_mw": 308
     },
     {
      "namn": "Fynsvaerket",
@@ -2117,7 +2117,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 152
+     "produktion_mw": 149
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2133,7 +2133,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 112
+     "produktion_mw": 105
     },
     {
      "namn": "Solar Park Holsted",
@@ -2149,7 +2149,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 104
+     "produktion_mw": 84
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2165,7 +2165,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 80
+     "produktion_mw": 91
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2178,7 +2178,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-18T00:00Z",
+   "produktion_tid": "2026-12-17T23:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2189,7 +2189,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 147
+     "produktion_mw": 146
     },
     {
      "namn": "Avedoerevaerket",
@@ -2200,7 +2200,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 379
+     "produktion_mw": 383
     },
     {
      "namn": "Asnaesvaerket",
@@ -2238,7 +2238,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 14
+     "produktion_mw": 9
     },
     {
      "namn": "Solar Park Lidsø",
