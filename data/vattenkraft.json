@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T12:44Z",
+ "uppdaterad": "2026-12-19T13:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -145,7 +145,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 7674,
+     "tillganglig_mw": 7454,
      "avbrott": [
       {
        "namn": "Tonstad",
@@ -160,6 +160,13 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
+      },
+      {
+       "namn": "Oksla",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 220,
+       "slut": "2026-12-20T14:00Z",
+       "orsak": "Trip."
       }
      ],
      "produktion_mw": 3822,
@@ -188,7 +195,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 17,
      "nominell_mw": 3712,
-     "tillganglig_mw": 2591.0,
+     "tillganglig_mw": 2885,
      "avbrott": [
       {
        "namn": "Rana",
@@ -196,13 +203,6 @@
        "nominell_mw": 527,
        "slut": "2027-01-25T23:00Z",
        "orsak": "Turbine rehabilitation"
-      },
-      {
-       "namn": "Nedre Røssåga",
-       "tillganglig_mw": 75.0,
-       "nominell_mw": 369,
-       "slut": "2026-12-19T13:00Z",
-       "orsak": "Work in waterway.\nLimitation in availability due to ramp down 10:00-11:00 and up 13:00-14:00"
       },
       {
        "namn": "Kobbelv",

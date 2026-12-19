@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T12:44Z",
+ "uppdaterad": "2026-12-19T13:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1109,6 +1109,17 @@
      "produktion_mw": 266
     },
     {
+     "namn": "Oksla",
+     "kraftslag": "vattenkraft",
+     "mw": 220,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T14:00Z",
+     "typ": "oplanerat",
+     "orsak": "Trip.",
+     "produktion_mw": 203
+    },
+    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1193,14 +1204,6 @@
      "tillganglig_mw": 220,
      "status": "drift",
      "produktion_mw": 206
-    },
-    {
-     "namn": "Oksla",
-     "kraftslag": "vattenkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
-     "status": "drift",
-     "produktion_mw": 203
     },
     {
      "namn": "Solhom",
@@ -1668,16 +1671,6 @@
      "produktion_mw": 148
     },
     {
-     "namn": "Nedre Røssåga",
-     "kraftslag": "vattenkraft",
-     "mw": 369,
-     "tillganglig_mw": 75.0,
-     "status": "begransad",
-     "slut": "2026-12-19T13:00Z",
-     "typ": "planerat",
-     "orsak": "Work in waterway.\nLimitation in availability due to ramp down 10:00-11:00 and up 13:00-14:00"
-    },
-    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1689,6 +1682,13 @@
      "kraftslag": "vind_land",
      "mw": 400,
      "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Nedre Røssåga",
+     "kraftslag": "vattenkraft",
+     "mw": 369,
+     "tillganglig_mw": 369,
      "status": "drift"
     },
     {
