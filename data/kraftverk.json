@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T13:29Z",
+ "uppdaterad": "2026-12-19T14:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -12,6 +12,16 @@
      "tillganglig_mw": 280.0,
      "status": "begransad",
      "slut": "2026-12-19T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 164.0,
+     "status": "begransad",
+     "slut": "2026-12-20T00:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
@@ -100,13 +110,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 77
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 270,
-     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -4062,31 +4065,17 @@
      "orsak": "Unplanned outage"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 600.0,
-     "status": "begransad",
-     "slut": "2026-12-19T13:30Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-19T13:30Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 600
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4298,6 +4287,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 600
     },
     {
      "namn": "Blachownia",
