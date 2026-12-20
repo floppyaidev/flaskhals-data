@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T08:44Z",
+ "uppdaterad": "2026-12-20T09:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1106,6 +1106,16 @@
      "produktion_mw": 114
     },
     {
+     "namn": "Lysebotn 2",
+     "kraftslag": "vattenkraft",
+     "mw": 372,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T13:30Z",
+     "typ": "planerat",
+     "orsak": "Change of reservoir"
+    },
+    {
      "namn": "Oksla",
      "kraftslag": "vattenkraft",
      "mw": 220,
@@ -1125,6 +1135,16 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+    },
+    {
+     "namn": "Lysebotn",
+     "kraftslag": "vattenkraft",
+     "mw": 124,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T13:30Z",
+     "typ": "planerat",
+     "orsak": "Change of reservoir"
     },
     {
      "namn": "Kvilldal",
@@ -1149,13 +1169,6 @@
      "tillganglig_mw": 379,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Lysebotn 2",
-     "kraftslag": "vattenkraft",
-     "mw": 372,
-     "tillganglig_mw": 372,
-     "status": "drift"
     },
     {
      "namn": "Saurdal Magasin",
@@ -1318,13 +1331,6 @@
      "tillganglig_mw": 136,
      "status": "drift",
      "produktion_mw": 114
-    },
-    {
-     "namn": "Lysebotn",
-     "kraftslag": "vattenkraft",
-     "mw": 124,
-     "tillganglig_mw": 124,
-     "status": "drift"
     },
     {
      "namn": "Tjørhom",
@@ -3023,7 +3029,7 @@
      "mw": 2470,
      "tillganglig_mw": 210.0,
      "status": "begransad",
-     "slut": "2026-12-21T05:00Z",
+     "slut": "2026-12-22T11:00Z",
      "typ": "planerat",
      "orsak": null
     },

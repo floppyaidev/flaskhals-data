@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T08:44Z",
+ "uppdaterad": "2026-12-20T09:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -145,7 +145,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 7454,
+     "tillganglig_mw": 6958,
      "avbrott": [
       {
        "namn": "Tonstad",
@@ -162,11 +162,25 @@
        "orsak": "High storage temperature"
       },
       {
+       "namn": "Lysebotn 2",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 372,
+       "slut": "2026-12-20T13:30Z",
+       "orsak": "Change of reservoir"
+      },
+      {
        "namn": "Oksla",
        "tillganglig_mw": 0.0,
        "nominell_mw": 220,
        "slut": "2026-12-21T14:00Z",
        "orsak": "Trip."
+      },
+      {
+       "namn": "Lysebotn",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 124,
+       "slut": "2026-12-20T13:30Z",
+       "orsak": "Change of reservoir"
       }
      ],
      "produktion_mw": 1858,
