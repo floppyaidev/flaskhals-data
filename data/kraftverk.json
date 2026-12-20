@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T08:14Z",
+ "uppdaterad": "2026-12-20T08:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2928,16 +2928,6 @@
      "orsak": null
     },
     {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
-     "mw": 900,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T08:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Hamm-Uentrop",
      "kraftslag": "gas",
      "mw": 850,
@@ -3141,6 +3131,13 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
+     "mw": 900,
+     "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
