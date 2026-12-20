@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T18:02Z",
+ "uppdaterad": "2026-12-20T18:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3064,6 +3064,16 @@
      "orsak": null
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 680.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Bergkamen",
      "kraftslag": "kol",
      "mw": 717,
@@ -3196,13 +3206,6 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
@@ -3996,6 +3999,16 @@
      "produktion_mw": 112
     },
     {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
+    },
+    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4037,6 +4050,16 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage"
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4070,13 +4093,6 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4489,13 +4505,6 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
