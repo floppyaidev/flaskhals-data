@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T14:45Z",
+ "uppdaterad": "2026-12-20T15:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -219,6 +219,16 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
+     "namn": "Blaiken",
+     "kraftslag": "vind_land",
+     "mw": 237,
+     "tillganglig_mw": 147.0,
+     "status": "begransad",
+     "slut": "2026-12-20T22:59Z",
+     "typ": "oplanerat",
+     "orsak": "Technical unavailability due to weather"
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -297,13 +307,6 @@
      "kraftslag": "vind_land",
      "mw": 241,
      "tillganglig_mw": 241,
-     "status": "drift"
-    },
-    {
-     "namn": "Blaiken",
-     "kraftslag": "vind_land",
-     "mw": 237,
-     "tillganglig_mw": 237,
      "status": "drift"
     },
     {
@@ -2961,6 +2964,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "HKW Reuter West",
+     "kraftslag": "kol",
+     "mw": 564,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3021,6 +3034,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3059,16 +3082,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "HKW Reuter West",
-     "kraftslag": "kol",
-     "mw": 564,
-     "tillganglig_mw": 158.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
     },
     {
      "namn": "Schluchseewerk AG",
@@ -3780,13 +3793,6 @@
      "status": "drift"
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -3900,7 +3906,7 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-27T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 849
@@ -4591,26 +4597,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1419.0,
-     "status": "begransad",
-     "slut": "2026-12-20T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 627.0,
-     "status": "begransad",
-     "slut": "2026-12-20T15:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4635,6 +4621,13 @@
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
+     "status": "drift"
+    },
+    {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
@@ -4664,6 +4657,13 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
+     "status": "drift"
+    },
+    {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
