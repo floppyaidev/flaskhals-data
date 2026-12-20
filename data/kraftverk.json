@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T09:44Z",
+ "uppdaterad": "2026-12-20T10:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3044,16 +3044,6 @@
      "orsak": null
     },
     {
-     "namn": "KMW_GENERATION",
-     "kraftslag": "gas",
-     "mw": 870,
-     "tillganglig_mw": 11.0,
-     "status": "begransad",
-     "slut": "2026-12-20T10:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchsee",
      "kraftslag": "pumpkraft",
      "mw": 870,
@@ -3146,6 +3136,13 @@
      "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
+     "status": "drift"
+    },
+    {
+     "namn": "KMW_GENERATION",
+     "kraftslag": "gas",
+     "mw": 870,
+     "tillganglig_mw": 870,
      "status": "drift"
     },
     {
@@ -4566,7 +4563,7 @@
      "mw": 440,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-20T10:00Z",
+     "slut": "2026-12-20T13:15Z",
      "typ": "oplanerat",
      "orsak": null
     },
@@ -4581,6 +4578,17 @@
      "orsak": null
     },
     {
+     "namn": "Eems 3",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null,
+     "produktion_mw": 0
+    },
+    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4590,6 +4598,16 @@
      "typ": "planerat",
      "orsak": null,
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1419.0,
+     "status": "begransad",
+     "slut": "2026-12-20T15:00Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Windpark Gemini",
@@ -4616,13 +4634,6 @@
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
-     "status": "drift"
-    },
-    {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
@@ -4768,14 +4779,6 @@
     },
     {
      "namn": "Eems 4",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 360,
-     "status": "drift",
-     "produktion_mw": 0
-    },
-    {
-     "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
