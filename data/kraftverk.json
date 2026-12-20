@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-19T23:45Z",
+ "uppdaterad": "2026-12-20T00:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,36 +16,6 @@
      "orsak": "Failure",
      "alv": "Luleälven",
      "produktion_mw": 231
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 210.0,
-     "status": "begransad",
-     "slut": "2026-12-20T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 282.0,
-     "status": "begransad",
-     "slut": "2026-12-20T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 164.0,
-     "status": "begransad",
-     "slut": "2026-12-20T00:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
     {
      "namn": "Harsprånget",
@@ -91,6 +61,20 @@
      "produktion_mw": 288
     },
     {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 374,
+     "status": "drift"
+    },
+    {
      "namn": "Vietas",
      "kraftslag": "vattenkraft",
      "mw": 320,
@@ -116,6 +100,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 60
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 270,
+     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -3909,8 +3900,8 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-27T23:00Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 959
     },
