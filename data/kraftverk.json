@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-20T02:44Z",
+ "uppdaterad": "2026-12-20T03:04Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
-    {
-     "namn": "Ritsem",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T05:00Z",
-     "typ": "oplanerat",
-     "orsak": "Failure",
-     "alv": "Luleälven",
-     "produktion_mw": 231
-    },
     {
      "namn": "Djupdal",
      "kraftslag": "vind_land",
@@ -89,6 +77,15 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
+    },
+    {
+     "namn": "Ritsem",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 231
     },
     {
      "namn": "Vietas",
@@ -3100,16 +3097,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-20T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -3136,16 +3123,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-20T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3272,6 +3249,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3353,6 +3337,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
