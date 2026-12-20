@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T23:01Z",
+ "uppdaterad": "2026-12-20T23:19Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3074,6 +3074,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW West",
+     "kraftslag": "gas",
+     "mw": 273,
+     "tillganglig_mw": 273,
+     "status": "begransad",
+     "slut": "2026-12-21T22:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "PSW Erzhausen",
      "kraftslag": "pumpkraft",
      "mw": 220,
@@ -3515,13 +3525,6 @@
      "kraftslag": "gas",
      "mw": 274,
      "tillganglig_mw": 274,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW West",
-     "kraftslag": "gas",
-     "mw": 273,
-     "tillganglig_mw": 273,
      "status": "drift"
     },
     {
