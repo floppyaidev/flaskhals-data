@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T18:57Z",
+ "uppdaterad": "2026-12-20T19:10Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4060,6 +4060,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 495.0,
+     "status": "begransad",
+     "slut": "2026-12-20T22:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 254
+    },
+    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4079,14 +4090,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 254
     },
     {
      "namn": "EC Siekierki",
