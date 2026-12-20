@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T00:44Z",
+ "uppdaterad": "2026-12-20T01:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -16,6 +16,36 @@
      "orsak": "Failure",
      "alv": "Luleälven",
      "produktion_mw": 231
+    },
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 210.0,
+     "status": "begransad",
+     "slut": "2026-12-20T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 282.0,
+     "status": "begransad",
+     "slut": "2026-12-20T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
+    {
+     "namn": "Gråberget",
+     "kraftslag": "vind_land",
+     "mw": 270,
+     "tillganglig_mw": 164.0,
+     "status": "begransad",
+     "slut": "2026-12-20T11:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
     {
      "namn": "Harsprånget",
@@ -61,20 +91,6 @@
      "produktion_mw": 288
     },
     {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 374,
-     "status": "drift"
-    },
-    {
      "namn": "Vietas",
      "kraftslag": "vattenkraft",
      "mw": 320,
@@ -100,13 +116,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 60
-    },
-    {
-     "namn": "Gråberget",
-     "kraftslag": "vind_land",
-     "mw": 270,
-     "tillganglig_mw": 270,
-     "status": "drift"
     },
     {
      "namn": "Markbygden 2 North",
@@ -3001,6 +3010,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-20T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "GKW Hannover (GKH)",
      "kraftslag": "kol",
      "mw": 272,
@@ -3061,6 +3080,26 @@
      "orsak": null
     },
     {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 640.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 267.5,
+     "status": "begransad",
+     "slut": "2026-12-20T03:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "HKW Reuter West",
      "kraftslag": "kol",
      "mw": 564,
@@ -3087,6 +3126,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 178.4,
+     "status": "begransad",
+     "slut": "2026-12-20T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3192,13 +3241,6 @@
      "status": "drift"
     },
     {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 717,
-     "status": "drift"
-    },
-    {
      "namn": "Weiher",
      "kraftslag": "kol",
      "mw": 656,
@@ -3217,13 +3259,6 @@
      "kraftslag": "gas",
      "mw": 608,
      "tillganglig_mw": 608,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 607,
      "status": "drift"
     },
     {
@@ -3311,13 +3346,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 405,
-     "status": "drift"
-    },
-    {
      "namn": "Offshore-Windpark Veja Mate",
      "kraftslag": "vind_hav",
      "mw": 402,
@@ -3343,13 +3371,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
