@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T20:57Z",
+ "uppdaterad": "2026-12-20T21:05Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3909,17 +3909,6 @@
      "produktion_mw": 1097
     },
     {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T21:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
-     "produktion_mw": 1086
-    },
-    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4066,6 +4055,14 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 254
+    },
+    {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 1674,
+     "status": "drift",
+     "produktion_mw": 1086
     },
     {
      "namn": "Baltic Power",
