@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T09:03Z",
+ "uppdaterad": "2026-12-20T09:14Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 6,
@@ -7,7 +7,7 @@
   "DK": 1,
   "FI": 5,
   "EE": 0,
-  "LV": 2,
+  "LV": 1,
   "LT": 1,
   "NL": 2,
   "PL": 0
@@ -18,8 +18,8 @@
   "DK": "2026-12-20T07:14Z",
   "FI": "2026-12-20T07:44Z",
   "EE": "2026-12-20T07:44Z",
-  "LV": "2026-12-20T06:14Z",
-  "LT": "2026-12-20T06:14Z",
+  "LV": "2026-12-20T09:14Z",
+  "LT": "2026-12-20T09:14Z",
   "PL": "2026-12-20T06:29Z",
   "NL": "2026-12-20T06:29Z"
  },
@@ -1087,62 +1087,62 @@
    ]
   },
   "LV": {
-   "lag_dagar": 2,
-   "data_tid": "2026-12-18T21:00Z",
+   "lag_dagar": 1,
+   "data_tid": "2026-12-19T21:00Z",
    "enheter": [
     {
      "namn": "Block-1, Gas Turbine, RTEC2",
      "kraftslag": "gas",
-     "mw": 134,
-     "t": "2026-12-18T21:00Z"
+     "mw": 137,
+     "t": "2026-12-19T21:00Z"
     },
     {
      "namn": "Block-1, Steam Turbine, RTEC2",
      "kraftslag": "gas",
-     "mw": 79,
-     "t": "2026-12-18T21:00Z"
+     "mw": 78,
+     "t": "2026-12-19T18:00Z"
     },
     {
      "namn": "Generator Nr.4, Plavinas HPP",
      "kraftslag": "stromkraft",
      "mw": 0,
-     "t": "2026-12-18T00:00Z"
+     "t": "2026-12-19T00:00Z"
     },
     {
      "namn": "Block-2, Gas Turbine, RTEC2",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-18T00:00Z"
+     "t": "2026-12-19T00:00Z"
     },
     {
      "namn": "Block-2, Steam Turbine, RTEC2",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-18T00:00Z"
+     "t": "2026-12-19T00:00Z"
     }
    ]
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-19T06:15Z",
+   "data_tid": "2026-12-19T07:30Z",
    "enheter": [
-    {
-     "namn": "KHAE HA3",
-     "kraftslag": "pumpkraft",
-     "mw": 222,
-     "t": "2026-12-19T05:00Z"
-    },
     {
      "namn": "KHAE HA1",
      "kraftslag": "pumpkraft",
-     "mw": 212,
-     "t": "2026-12-19T06:00Z"
+     "mw": 0,
+     "t": "2026-12-19T06:45Z"
     },
     {
      "namn": "KHAE HA2",
      "kraftslag": "pumpkraft",
      "mw": 0,
      "t": "2026-12-19T06:15Z"
+    },
+    {
+     "namn": "KHAE HA3",
+     "kraftslag": "pumpkraft",
+     "mw": 0,
+     "t": "2026-12-19T07:30Z"
     },
     {
      "namn": "KHAE HA4",
