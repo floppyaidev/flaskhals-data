@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T13:44Z",
+ "uppdaterad": "2026-12-20T14:03Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -637,6 +637,16 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Boiler unavailable"
+    },
+    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -671,13 +681,6 @@
      "kraftslag": "karnkraft",
      "mw": 1100,
      "tillganglig_mw": 1100,
-     "status": "drift"
-    },
-    {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 384,
      "status": "drift"
     },
     {
@@ -3989,16 +3992,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4040,16 +4033,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-20T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Baltic Power",
      "kraftslag": "vind_hav",
      "mw": 1140,
@@ -4083,6 +4066,13 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4495,6 +4485,13 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
