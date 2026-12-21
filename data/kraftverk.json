@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T22:48Z",
+ "uppdaterad": "2026-12-21T22:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -222,16 +222,6 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
-     "namn": "Blaiken",
-     "kraftslag": "vind_land",
-     "mw": 237,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T22:59Z",
-     "typ": "oplanerat",
-     "orsak": "Technical unavailability due to weather"
-    },
-    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -310,6 +300,13 @@
      "kraftslag": "vind_land",
      "mw": 241,
      "tillganglig_mw": 241,
+     "status": "drift"
+    },
+    {
+     "namn": "Blaiken",
+     "kraftslag": "vind_land",
+     "mw": 237,
+     "tillganglig_mw": 237,
      "status": "drift"
     },
     {
