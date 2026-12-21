@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T13:59Z",
+ "uppdaterad": "2026-12-21T14:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2936,16 +2936,6 @@
      "orsak": null
     },
     {
-     "namn": "Herne",
-     "kraftslag": "gas",
-     "mw": 608,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T14:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3032,16 +3022,6 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "KW Lünen",
-     "kraftslag": "kol",
-     "mw": 746,
-     "tillganglig_mw": 307.0,
-     "status": "begransad",
-     "slut": "2026-12-21T14:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3194,6 +3174,13 @@
      "status": "drift"
     },
     {
+     "namn": "KW Lünen",
+     "kraftslag": "kol",
+     "mw": 746,
+     "tillganglig_mw": 746,
+     "status": "drift"
+    },
+    {
      "namn": "Kraftwerk Wilhelmshaven",
      "kraftslag": "kol",
      "mw": 726,
@@ -3226,6 +3213,13 @@
      "kraftslag": "sol",
      "mw": 646,
      "tillganglig_mw": 646,
+     "status": "drift"
+    },
+    {
+     "namn": "Herne",
+     "kraftslag": "gas",
+     "mw": 608,
+     "tillganglig_mw": 608,
      "status": "drift"
     },
     {
@@ -3887,9 +3881,9 @@
      "mw": 2049,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
+     "slut": "2027-03-20T21:00Z",
+     "typ": "planerat",
+     "orsak": "Long-term planned overhaul",
      "produktion_mw": 433
     },
     {
@@ -3958,16 +3952,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4007,16 +3991,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T14:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
     },
     {
      "namn": "Płock",
@@ -4086,6 +4060,13 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4499,6 +4480,13 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
