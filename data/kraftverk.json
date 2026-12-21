@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T01:58Z",
+ "uppdaterad": "2026-12-21T02:10Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2048,7 +2048,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-19T22:30Z",
+   "produktion_tid": "2026-12-20T01:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2059,7 +2059,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 179
+     "produktion_mw": 178
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2085,7 +2085,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 271
+     "produktion_mw": 132
     },
     {
      "namn": "Fynsvaerket",
@@ -2123,7 +2123,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 155
+     "produktion_mw": 93
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2139,7 +2139,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 118
+     "produktion_mw": 89
     },
     {
      "namn": "Solar Park Holsted",
@@ -2155,7 +2155,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 124
+     "produktion_mw": 93
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2171,7 +2171,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 98
+     "produktion_mw": 75
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2184,7 +2184,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-19T22:30Z",
+   "produktion_tid": "2026-12-20T01:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2206,7 +2206,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 273
+     "produktion_mw": 236
     },
     {
      "namn": "Asnaesvaerket",
@@ -2236,7 +2236,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 151
+     "produktion_mw": 41
     },
     {
      "namn": "Roedsand 1",
@@ -2244,7 +2244,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 85
+     "produktion_mw": 34
     },
     {
      "namn": "Solar Park Lidsø",
@@ -4025,23 +4025,9 @@
      "namn": "Bełchatów",
      "kraftslag": "brunkol",
      "mw": 4680,
-     "tillganglig_mw": 550.0,
-     "status": "begransad",
-     "slut": "2026-12-21T02:00Z",
-     "typ": "oplanerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "tillganglig_mw": 4680,
+     "status": "drift",
      "produktion_mw": 4048
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 505.0,
-     "status": "begransad",
-     "slut": "2026-12-21T02:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 250
     },
     {
      "namn": "Kozienice 1",
@@ -4086,6 +4072,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 250
     },
     {
      "namn": "EC Siekierki",
