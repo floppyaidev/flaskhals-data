@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T10:45Z",
+ "uppdaterad": "2026-12-21T11:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3003,16 +3003,6 @@
      "orsak": null
     },
     {
-     "namn": "GKW Hannover (GKH)",
-     "kraftslag": "kol",
-     "mw": 272,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3530,6 +3520,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKW Hannover (GKH)",
+     "kraftslag": "kol",
+     "mw": 272,
+     "tillganglig_mw": 272,
+     "status": "drift"
+    },
+    {
      "namn": "GuD Marzahn",
      "kraftslag": "gas",
      "mw": 264,
@@ -3887,9 +3884,9 @@
      "mw": 2049,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
+     "slut": "2027-03-20T21:00Z",
+     "typ": "planerat",
+     "orsak": "Long-term planned overhaul",
      "produktion_mw": 507
     },
     {
@@ -4022,9 +4019,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 505.0,
+     "tillganglig_mw": 510.0,
      "status": "begransad",
-     "slut": "2026-12-21T11:00Z",
+     "slut": "2026-12-21T17:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 394
@@ -4555,17 +4552,6 @@
      "orsak": null
     },
     {
-     "namn": "Eems 3",
-     "kraftslag": "gas",
-     "mw": 360,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T11:00Z",
-     "typ": "oplanerat",
-     "orsak": null,
-     "produktion_mw": 0
-    },
-    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4770,6 +4756,14 @@
     },
     {
      "namn": "Eems 4",
+     "kraftslag": "gas",
+     "mw": 360,
+     "tillganglig_mw": 360,
+     "status": "drift",
+     "produktion_mw": 0
+    },
+    {
+     "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 360,
