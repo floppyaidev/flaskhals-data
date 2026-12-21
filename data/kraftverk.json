@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T07:59Z",
+ "uppdaterad": "2026-12-21T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3043,6 +3043,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Lünen",
+     "kraftslag": "kol",
+     "mw": 746,
+     "tillganglig_mw": 307.0,
+     "status": "begransad",
+     "slut": "2026-12-21T14:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
@@ -3198,13 +3208,6 @@
      "kraftslag": "kol",
      "mw": 778,
      "tillganglig_mw": 778,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Lünen",
-     "kraftslag": "kol",
-     "mw": 746,
-     "tillganglig_mw": 746,
      "status": "drift"
     },
     {
