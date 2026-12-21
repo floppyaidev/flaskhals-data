@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T20:59Z",
+ "uppdaterad": "2026-12-21T21:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2268,7 +2268,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-16T18:00Z",
+   "produktion_tid": "2026-12-16T21:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2279,7 +2279,7 @@
      "slut": "2026-12-22T23:00Z",
      "typ": "planerat",
      "orsak": "The power of OL3 power plant is limited due to the capacity of Fingrid's system protection.",
-     "produktion_mw": 1568
+     "produktion_mw": 1569
     },
     {
      "namn": "Olkiluoto 2",
@@ -2298,7 +2298,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 894
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2322,7 +2322,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 442
+     "produktion_mw": 512
     },
     {
      "namn": "Vuosaari",
@@ -2352,7 +2352,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 38
+     "produktion_mw": 33
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2383,7 +2383,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 103
+     "produktion_mw": 129
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2391,7 +2391,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 205
+     "produktion_mw": 180
     },
     {
      "namn": "Tahkoluoto",
@@ -2471,7 +2471,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 106
+     "produktion_mw": 89
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2500,7 +2500,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 4
     },
     {
      "namn": "Martinlaakso",
@@ -2589,7 +2589,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 90
     },
     {
      "namn": "Olkiluoto kt",
@@ -2604,7 +2604,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 51
+     "produktion_mw": 24
     },
     {
      "namn": "Paskoonharju",
@@ -2619,7 +2619,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 44
     },
     {
      "namn": "Toppila",
@@ -2627,7 +2627,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 42
+     "produktion_mw": 38
     },
     {
      "namn": "Metsälä",
@@ -2667,7 +2667,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-21T17:45Z",
+   "produktion_tid": "2026-12-21T20:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2977,6 +2977,16 @@
      "orsak": "External Factors; Other"
     },
     {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
+     "mw": 400,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3007,6 +3017,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T05:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3023,6 +3043,16 @@
      "tillganglig_mw": 1846.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 300.0,
+     "status": "begransad",
+     "slut": "2026-12-22T01:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3107,13 +3137,6 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
-     "mw": 900,
-     "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
@@ -3324,13 +3347,6 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
-     "mw": 400,
-     "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -3772,13 +3788,6 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
