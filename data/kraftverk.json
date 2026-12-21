@@ -1,10 +1,22 @@
 {
- "uppdaterad": "2026-12-21T12:50Z",
+ "uppdaterad": "2026-12-21T13:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
+    {
+     "namn": "Ritsem",
+     "kraftslag": "vattenkraft",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T16:00Z",
+     "typ": "planerat",
+     "orsak": "Maintenance",
+     "alv": "Luleälven",
+     "produktion_mw": 231
+    },
     {
      "namn": "Djupdal",
      "kraftslag": "vind_land",
@@ -64,15 +76,6 @@
      "mw": 374,
      "tillganglig_mw": 374,
      "status": "drift"
-    },
-    {
-     "namn": "Ritsem",
-     "kraftslag": "vattenkraft",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 231
     },
     {
      "namn": "Vietas",
@@ -222,16 +225,6 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
-     "namn": "Blaiken",
-     "kraftslag": "vind_land",
-     "mw": 237,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T13:00Z",
-     "typ": "oplanerat",
-     "orsak": "Technical unavailability due to weather"
-    },
-    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -310,6 +303,13 @@
      "kraftslag": "vind_land",
      "mw": 241,
      "tillganglig_mw": 241,
+     "status": "drift"
+    },
+    {
+     "namn": "Blaiken",
+     "kraftslag": "vind_land",
+     "mw": 237,
+     "tillganglig_mw": 237,
      "status": "drift"
     },
     {
