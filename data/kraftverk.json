@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T18:14Z",
+ "uppdaterad": "2026-12-21T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1115,17 +1115,6 @@
      "produktion_mw": 432
     },
     {
-     "namn": "Tokke",
-     "kraftslag": "vattenkraft",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T18:00Z",
-     "typ": "planerat",
-     "orsak": "Work in waterway",
-     "produktion_mw": 83
-    },
-    {
      "namn": "Holen",
      "kraftslag": "vattenkraft",
      "mw": 415,
@@ -1156,6 +1145,14 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+    },
+    {
+     "namn": "Tokke",
+     "kraftslag": "vattenkraft",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift",
+     "produktion_mw": 83
     },
     {
      "namn": "Brokke",
