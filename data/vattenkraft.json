@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T06:59Z",
+ "uppdaterad": "2026-12-21T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -145,8 +145,15 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 7014,
+     "tillganglig_mw": 5774,
      "avbrott": [
+      {
+       "namn": "Kvilldal",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 1240,
+       "slut": "2026-12-23T14:00Z",
+       "orsak": "Control of work on runner"
+      },
       {
        "namn": "Tonstad",
        "tillganglig_mw": 0.0,
@@ -325,7 +332,7 @@
        "namn": "Vianden",
        "tillganglig_mw": 0.0,
        "nominell_mw": 1294,
-       "slut": "2026-12-31T23:00Z",
+       "slut": "2026-12-21T15:00Z",
        "orsak": null
       },
       {

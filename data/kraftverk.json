@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T06:59Z",
+ "uppdaterad": "2026-12-21T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1093,6 +1093,17 @@
    "produktion_tid": "2026-12-16T06:30Z",
    "verk": [
     {
+     "namn": "Kvilldal",
+     "kraftslag": "vattenkraft",
+     "mw": 1240,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-23T14:00Z",
+     "typ": "planerat",
+     "orsak": "Control of work on runner",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Tonstad",
      "kraftslag": "vattenkraft",
      "mw": 992,
@@ -1145,14 +1156,6 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
-    },
-    {
-     "namn": "Kvilldal",
-     "kraftslag": "vattenkraft",
-     "mw": 1240,
-     "tillganglig_mw": 1240,
-     "status": "drift",
-     "produktion_mw": 0
     },
     {
      "namn": "Brokke",
@@ -2870,16 +2873,6 @@
      "orsak": null
     },
     {
-     "namn": "KW Lippendorf",
-     "kraftslag": "brunkol",
-     "mw": 1782,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T07:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Weisweiler",
      "kraftslag": "brunkol",
      "mw": 1753,
@@ -2915,7 +2908,7 @@
      "mw": 1294,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-21T15:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3114,6 +3107,13 @@
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
+     "status": "drift"
+    },
+    {
+     "namn": "KW Lippendorf",
+     "kraftslag": "brunkol",
+     "mw": 1782,
+     "tillganglig_mw": 1782,
      "status": "drift"
     },
     {
@@ -3887,9 +3887,9 @@
      "mw": 2049,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T07:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
+     "slut": "2027-03-20T21:00Z",
+     "typ": "planerat",
+     "orsak": "Long-term planned overhaul",
      "produktion_mw": 414
     },
     {
@@ -4577,6 +4577,16 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Borssele Windfarm III and IV",
+     "kraftslag": "vind_hav",
+     "mw": 732,
+     "tillganglig_mw": 606.5,
+     "status": "begransad",
+     "slut": "2026-12-21T16:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4644,13 +4654,6 @@
      "kraftslag": "gas",
      "mw": 750,
      "tillganglig_mw": 750,
-     "status": "drift"
-    },
-    {
-     "namn": "Borssele Windfarm III and IV",
-     "kraftslag": "vind_hav",
-     "mw": 732,
-     "tillganglig_mw": 732,
      "status": "drift"
     },
     {
