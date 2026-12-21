@@ -1,15 +1,15 @@
 {
- "uppdaterad": "2026-12-21T00:18Z",
+ "uppdaterad": "2026-12-21T00:32Z",
  "enhet": "MW",
  "zon_tid": {
   "SE1": "2026-12-20T22:00Z",
-  "SE2": "2026-12-21T00:00Z",
+  "SE2": "2026-12-21T00:15Z",
   "SE3": "2026-12-20T19:30Z",
   "SE4": "2026-12-20T20:45Z",
   "NO1": "2026-12-21T00:00Z",
   "NO2": "2026-12-21T00:00Z",
   "NO3": "2026-12-20T22:00Z",
-  "NO4": "2026-12-20T18:00Z",
+  "NO4": "2026-12-21T00:15Z",
   "NO5": "2026-12-20T22:00Z",
   "DK1": "2026-12-20T19:30Z",
   "DK2": "2026-12-20T22:00Z",
@@ -18,7 +18,7 @@
   "LV": "2026-12-20T20:45Z",
   "LT": "2026-12-20T23:00Z",
   "DE": "2026-12-20T23:00Z",
-  "PL": "2026-12-21T00:00Z",
+  "PL": "2026-12-21T00:15Z",
   "NL": "2026-12-20T20:45Z"
  },
  "zoner": {
@@ -480,6 +480,19 @@
     "kraftslag": "biobransle"
    }
   ],
+  "SE1": [],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
+    "typ": "planerat",
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
   "NO1": [
    {
     "namn": "Vamma",
@@ -544,6 +557,29 @@
     "kraftslag": "vattenkraft"
    }
   ],
+  "NO3": [],
+  "NO5": [
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-04-07T05:00Z",
+    "slut": "2027-04-19T13:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Reconstruction of control systems.",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-11-24T06:00Z",
+    "slut": "2027-01-04T14:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 17.12.2026:\nDue to continued uncertainty regarding the generator, it will run at a fixed load of 140 MW during this period, as this currently appears to ",
+    "kraftslag": "vattenkraft"
+   }
+  ],
   "DK1": [
    {
     "namn": "Skaerbaekvaerket",
@@ -574,42 +610,6 @@
     "tillganglig_mw": 0.0,
     "orsak": "Period 1: Fire in high-voltage distributer. Period 2: Limitation due to repair of high-voltage distributer. Period 3: New available capacity after test. Period ",
     "kraftslag": "kol"
-   }
-  ],
-  "SE1": [],
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
-   }
-  ],
-  "NO3": [],
-  "NO5": [
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-04-07T05:00Z",
-    "slut": "2027-04-19T13:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Reconstruction of control systems.",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-11-24T06:00Z",
-    "slut": "2027-01-04T14:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 17.12.2026:\nDue to continued uncertainty regarding the generator, it will run at a fixed load of 140 MW during this period, as this currently appears to ",
-    "kraftslag": "vattenkraft"
    }
   ],
   "DK2": [
