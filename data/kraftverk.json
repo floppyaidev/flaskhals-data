@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T17:14Z",
+ "uppdaterad": "2026-12-21T17:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -229,6 +229,16 @@
      "orsak": "Technical unavailability due to weather"
     },
     {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 136.0,
+     "status": "begransad",
+     "slut": "2026-12-21T19:03Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -300,13 +310,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -3988,6 +3991,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T19:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 131
+    },
+    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -3997,6 +4011,16 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 332
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 258.0,
+     "status": "begransad",
+     "slut": "2026-12-21T19:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Bełchatów",
@@ -4055,13 +4079,6 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
-     "status": "drift"
-    },
-    {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4476,14 +4493,6 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "drift",
-     "produktion_mw": 131
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
