@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T02:52Z",
+ "uppdaterad": "2026-12-21T03:10Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2667,7 +2667,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-20T23:45Z",
+   "produktion_tid": "2026-12-21T02:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2675,7 +2675,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 105
+     "produktion_mw": 108
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2683,7 +2683,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 114
+     "produktion_mw": 121
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3067,16 +3067,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-21T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3093,16 +3083,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-21T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3260,6 +3240,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3341,6 +3328,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
