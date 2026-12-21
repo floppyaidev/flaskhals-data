@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T11:00Z",
+ "uppdaterad": "2026-12-21T11:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4542,16 +4542,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T11:15Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4687,6 +4677,13 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
