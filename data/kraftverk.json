@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T11:59Z",
+ "uppdaterad": "2026-12-21T12:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2673,7 +2673,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-21T08:45Z",
+   "produktion_tid": "2026-12-21T11:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2689,7 +2689,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 119
+     "produktion_mw": 121
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3955,16 +3955,6 @@
      "orsak": "Long-term planned overhaul"
     },
     {
-     "namn": "EC Żerań 2",
-     "kraftslag": "gas",
-     "mw": 484,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
-    },
-    {
      "namn": "Pątnów 2",
      "kraftslag": "brunkol",
      "mw": 441,
@@ -4004,16 +3994,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "EC Żerań",
-     "kraftslag": "kol",
-     "mw": 0,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage"
     },
     {
      "namn": "Płock",
@@ -4083,6 +4063,13 @@
      "kraftslag": "kol",
      "mw": 534,
      "tillganglig_mw": 534,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań 2",
+     "kraftslag": "gas",
+     "mw": 484,
+     "tillganglig_mw": 484,
      "status": "drift"
     },
     {
@@ -4495,6 +4482,13 @@
     {
      "namn": "Pątnów 1",
      "kraftslag": "brunkol",
+     "mw": 0,
+     "tillganglig_mw": 0,
+     "status": "drift"
+    },
+    {
+     "namn": "EC Żerań",
+     "kraftslag": "kol",
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift"
