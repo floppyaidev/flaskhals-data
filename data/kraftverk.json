@@ -1,10 +1,20 @@
 {
- "uppdaterad": "2026-12-21T06:14Z",
+ "uppdaterad": "2026-12-21T06:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 260.0,
+     "status": "begransad",
+     "slut": "2026-12-21T17:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
     {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
@@ -47,13 +57,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
     },
     {
      "namn": "Kallamossen",
@@ -222,9 +225,9 @@
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
-     "tillganglig_mw": 147.0,
-     "status": "begransad",
-     "slut": "2026-12-21T07:00Z",
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T13:00Z",
      "typ": "oplanerat",
      "orsak": "Technical unavailability due to weather"
     },
@@ -2271,16 +2274,6 @@
    "produktion_tid": "2026-12-16T05:30Z",
    "verk": [
     {
-     "namn": "Kosolankankaan tuulivoimapuisto",
-     "kraftslag": "vind_land",
-     "mw": 430,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T10:00Z",
-     "typ": "oplanerat",
-     "orsak": "Icing."
-    },
-    {
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
@@ -2347,6 +2340,13 @@
      "kraftslag": "kol",
      "mw": 450,
      "tillganglig_mw": 450,
+     "status": "drift"
+    },
+    {
+     "namn": "Kosolankankaan tuulivoimapuisto",
+     "kraftslag": "vind_land",
+     "mw": 430,
+     "tillganglig_mw": 430,
      "status": "drift"
     },
     {
@@ -4545,6 +4545,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T11:15Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
@@ -4688,13 +4698,6 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 440,
-     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
