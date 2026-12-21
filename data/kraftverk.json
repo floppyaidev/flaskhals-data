@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T04:46Z",
+ "uppdaterad": "2026-12-21T05:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1101,6 +1101,17 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Tokke",
+     "kraftslag": "vattenkraft",
+     "mw": 440,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T18:00Z",
+     "typ": "planerat",
+     "orsak": "Work in waterway",
+     "produktion_mw": 0
+    },
+    {
      "namn": "Holen",
      "kraftslag": "vattenkraft",
      "mw": 415,
@@ -1137,14 +1148,6 @@
      "kraftslag": "vattenkraft",
      "mw": 1240,
      "tillganglig_mw": 1240,
-     "status": "drift",
-     "produktion_mw": 0
-    },
-    {
-     "namn": "Tokke",
-     "kraftslag": "vattenkraft",
-     "mw": 440,
-     "tillganglig_mw": 440,
      "status": "drift",
      "produktion_mw": 0
     },
@@ -3017,16 +3020,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3796,6 +3789,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
      "namn": "Radag",
      "kraftslag": "stromkraft",
      "mw": 112,
@@ -4019,6 +4019,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 505.0,
+     "status": "begransad",
+     "slut": "2026-12-21T06:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 294
+    },
+    {
      "namn": "Bełchatów",
      "kraftslag": "brunkol",
      "mw": 4680,
@@ -4069,14 +4080,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 294
     },
     {
      "namn": "EC Siekierki",

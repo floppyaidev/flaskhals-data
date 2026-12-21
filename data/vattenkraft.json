@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T04:46Z",
+ "uppdaterad": "2026-12-21T05:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -145,7 +145,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 7454,
+     "tillganglig_mw": 7014,
      "avbrott": [
       {
        "namn": "Tonstad",
@@ -153,6 +153,13 @@
        "nominell_mw": 992,
        "slut": "2027-09-01T13:00Z",
        "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w"
+      },
+      {
+       "namn": "Tokke",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 440,
+       "slut": "2026-12-22T18:00Z",
+       "orsak": "Work in waterway"
       },
       {
        "namn": "Holen",
@@ -305,7 +312,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4898.0,
+     "tillganglig_mw": 5018.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -354,13 +361,6 @@
        "tillganglig_mw": 110.0,
        "nominell_mw": 220,
        "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Geesthacht",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 120,
-       "slut": "2026-12-21T05:00Z",
        "orsak": null
       }
      ],
