@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T15:44Z",
+ "uppdaterad": "2026-12-21T16:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,16 +9,8 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3605,
-     "avbrott": [
-      {
-       "namn": "Ritsem",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 320,
-       "slut": "2026-12-21T16:00Z",
-       "orsak": "Maintenance"
-      }
-     ],
+     "tillganglig_mw": 3925,
+     "avbrott": [],
      "produktion_mw": 1981,
      "med_produktion": 9
     },
@@ -125,7 +117,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-16T12:45Z",
+   "produktion_tid": "2026-12-16T15:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -141,13 +133,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 250,
+     "produktion_mw": 252,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-16T12:45Z",
+   "produktion_tid": "2026-12-16T15:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -191,7 +183,7 @@
        "orsak": "Trip."
       }
      ],
-     "produktion_mw": 723,
+     "produktion_mw": 1326,
      "med_produktion": 15
     }
    ]
@@ -211,7 +203,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-16T12:45Z",
+   "produktion_tid": "2026-12-16T15:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -234,13 +226,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 594,
+     "produktion_mw": 796,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-16T12:45Z",
+   "produktion_tid": "2026-12-16T15:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -256,7 +248,7 @@
        "orsak": "Reconstruction of control systems."
       }
      ],
-     "produktion_mw": 891,
+     "produktion_mw": 1115,
      "med_produktion": 10
     }
    ]
