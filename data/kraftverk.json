@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T01:44Z",
+ "uppdaterad": "2026-12-21T01:58Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4033,16 +4033,6 @@
      "produktion_mw": 4048
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-21T01:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -4052,17 +4042,6 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 250
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-21T01:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 426
     },
     {
      "namn": "Kozienice 1",
@@ -4093,6 +4072,13 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 305
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4296,6 +4282,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 426
     },
     {
      "namn": "Blachownia",
