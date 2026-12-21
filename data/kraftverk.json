@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T00:00Z",
+ "uppdaterad": "2026-12-21T00:18Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -219,6 +219,16 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
+     "namn": "Blaiken",
+     "kraftslag": "vind_land",
+     "mw": 237,
+     "tillganglig_mw": 147.0,
+     "status": "begransad",
+     "slut": "2026-12-21T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Technical unavailability due to weather"
+    },
+    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -297,13 +307,6 @@
      "kraftslag": "vind_land",
      "mw": 241,
      "tillganglig_mw": 241,
-     "status": "drift"
-    },
-    {
-     "namn": "Blaiken",
-     "kraftslag": "vind_land",
-     "mw": 237,
-     "tillganglig_mw": 237,
      "status": "drift"
     },
     {
@@ -3878,9 +3881,9 @@
      "mw": 2049,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-03-20T21:00Z",
-     "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
+     "slut": "2026-12-21T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
      "produktion_mw": 481
     },
     {
@@ -4010,6 +4013,17 @@
      "orsak": "Unplanned outage"
     },
     {
+     "namn": "Bełchatów",
+     "kraftslag": "brunkol",
+     "mw": 4680,
+     "tillganglig_mw": 550.0,
+     "status": "begransad",
+     "slut": "2026-12-21T02:00Z",
+     "typ": "oplanerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 3432
+    },
+    {
      "namn": "Jaworzno 2 JWCD",
      "kraftslag": "kol",
      "mw": 834,
@@ -4020,6 +4034,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 510.0,
+     "status": "begransad",
+     "slut": "2026-12-21T01:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 433
+    },
+    {
      "namn": "Jaworzno 2",
      "kraftslag": "kol",
      "mw": 162,
@@ -4028,14 +4053,6 @@
      "slut": "2026-12-21T01:45Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Bełchatów",
-     "kraftslag": "brunkol",
-     "mw": 4680,
-     "tillganglig_mw": 4680,
-     "status": "drift",
-     "produktion_mw": 3432
     },
     {
      "namn": "Kozienice 1",
@@ -4073,14 +4090,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 433
     },
     {
      "namn": "EC Siekierki",
