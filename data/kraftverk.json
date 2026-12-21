@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T10:14Z",
+ "uppdaterad": "2026-12-21T10:34Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2282,7 +2282,7 @@
      "mw": 1600,
      "tillganglig_mw": 1470.0,
      "status": "begransad",
-     "slut": "2026-12-21T23:00Z",
+     "slut": "2026-12-22T23:00Z",
      "typ": "planerat",
      "orsak": "The power of OL3 power plant is limited due to the capacity of Fingrid's system protection.",
      "produktion_mw": 1581
@@ -2769,7 +2769,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-20T07:45Z",
+   "produktion_tid": "2026-12-19T23:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -2933,6 +2933,16 @@
      "orsak": null
     },
     {
+     "namn": "Herne",
+     "kraftslag": "gas",
+     "mw": 608,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T14:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -2983,16 +2993,6 @@
      "orsak": null
     },
     {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-21T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "RUHRORT-KW",
      "kraftslag": "kolgas",
      "mw": 320,
@@ -3016,9 +3016,9 @@
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
-     "tillganglig_mw": 210.0,
+     "tillganglig_mw": 187.0,
      "status": "begransad",
-     "slut": "2026-12-22T11:00Z",
+     "slut": "2026-12-23T00:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3049,16 +3049,6 @@
      "tillganglig_mw": 307.0,
      "status": "begransad",
      "slut": "2026-12-21T14:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3218,6 +3208,13 @@
      "status": "drift"
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
@@ -3236,13 +3233,6 @@
      "kraftslag": "sol",
      "mw": 646,
      "tillganglig_mw": 646,
-     "status": "drift"
-    },
-    {
-     "namn": "Herne",
-     "kraftslag": "gas",
-     "mw": 608,
-     "tillganglig_mw": 608,
      "status": "drift"
     },
     {
@@ -3362,6 +3352,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
