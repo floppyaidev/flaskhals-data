@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-21T19:29Z",
+ "uppdaterad": "2026-12-21T19:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2872,7 +2872,7 @@
      "mw": 1753,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-21T20:00Z",
+     "slut": "2026-12-22T15:45Z",
      "typ": "oplanerat",
      "orsak": null
     },
@@ -2984,6 +2984,16 @@
      "status": "still",
      "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-21T23:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3330,13 +3340,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
