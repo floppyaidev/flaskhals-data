@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T14:29Z",
+ "uppdaterad": "2026-12-22T14:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3997,6 +3997,17 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Bełchatów",
+     "kraftslag": "brunkol",
+     "mw": 4680,
+     "tillganglig_mw": 231.0,
+     "status": "begransad",
+     "slut": "2026-12-22T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 4644
+    },
+    {
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
@@ -4006,14 +4017,6 @@
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 403
-    },
-    {
-     "namn": "Bełchatów",
-     "kraftslag": "brunkol",
-     "mw": 4680,
-     "tillganglig_mw": 4680,
-     "status": "drift",
-     "produktion_mw": 4644
     },
     {
      "namn": "Elektrownia Gryfino",
