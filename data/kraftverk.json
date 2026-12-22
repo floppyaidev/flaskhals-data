@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T15:48Z",
+ "uppdaterad": "2026-12-22T16:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -643,16 +643,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Värtaverket",
-     "kraftslag": "biobransle",
-     "mw": 384,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T15:59Z",
-     "typ": "oplanerat",
-     "orsak": "Boiler unavailable"
-    },
-    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -687,6 +677,13 @@
      "kraftslag": "karnkraft",
      "mw": 1100,
      "tillganglig_mw": 1100,
+     "status": "drift"
+    },
+    {
+     "namn": "Värtaverket",
+     "kraftslag": "biobransle",
+     "mw": 384,
+     "tillganglig_mw": 384,
      "status": "drift"
     },
     {
@@ -2268,7 +2265,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-17T12:45Z",
+   "produktion_tid": "2026-12-17T15:45Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2279,7 +2276,7 @@
      "slut": "2026-12-22T23:00Z",
      "typ": "planerat",
      "orsak": "The power of OL3 power plant is limited due to the capacity of Fingrid's system protection.",
-     "produktion_mw": 1564
+     "produktion_mw": 1581
     },
     {
      "namn": "Olkiluoto 2",
@@ -2290,7 +2287,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 740
+     "produktion_mw": 741
     },
     {
      "namn": "Olkiluoto 1",
@@ -2298,7 +2295,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 892
+     "produktion_mw": 895
     },
     {
      "namn": "Meri-Pori",
@@ -2314,7 +2311,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 502
+     "produktion_mw": 503
     },
     {
      "namn": "Loviisa 2",
@@ -2322,7 +2319,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 515
+     "produktion_mw": 514
     },
     {
      "namn": "Vuosaari",
@@ -2330,7 +2327,7 @@
      "mw": 480,
      "tillganglig_mw": 480,
      "status": "drift",
-     "produktion_mw": 349
+     "produktion_mw": 408
     },
     {
      "namn": "Kristiina",
@@ -2352,7 +2349,7 @@
      "mw": 383,
      "tillganglig_mw": 383,
      "status": "drift",
-     "produktion_mw": 133
+     "produktion_mw": 130
     },
     {
      "namn": "Pjelax Windfarm",
@@ -2383,7 +2380,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 146
+     "produktion_mw": 142
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2391,7 +2388,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 144
     },
     {
      "namn": "Tahkoluoto",
@@ -2471,7 +2468,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 154
+     "produktion_mw": 153
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2500,7 +2497,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 6
     },
     {
      "namn": "Martinlaakso",
@@ -2530,7 +2527,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 137
+     "produktion_mw": 138
     },
     {
      "namn": "Haapaniemi",
@@ -2589,7 +2586,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 30
+     "produktion_mw": 46
     },
     {
      "namn": "Olkiluoto kt",
@@ -2604,7 +2601,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 66
+     "produktion_mw": 62
     },
     {
      "namn": "Paskoonharju",
@@ -2619,7 +2616,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 66
+     "produktion_mw": 91
     },
     {
      "namn": "Toppila",
@@ -2627,7 +2624,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 75
+     "produktion_mw": 69
     },
     {
      "namn": "Metsälä",
@@ -2667,7 +2664,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-22T11:45Z",
+   "produktion_tid": "2026-12-22T14:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2675,7 +2672,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 155
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2965,16 +2962,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "External Factors; Other"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
-     "mw": 400,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T16:00Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Voelklingen",
@@ -3331,6 +3318,13 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
+     "mw": 400,
+     "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -4012,9 +4006,9 @@
      "namn": "Płock",
      "kraftslag": "gas",
      "mw": 620,
-     "tillganglig_mw": 515.0,
+     "tillganglig_mw": 520.0,
      "status": "begransad",
-     "slut": "2026-12-22T16:00Z",
+     "slut": "2026-12-22T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 300
