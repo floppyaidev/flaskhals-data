@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T16:29Z",
+ "uppdaterad": "2026-12-22T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -145,7 +145,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 36,
      "nominell_mw": 9081,
-     "tillganglig_mw": 7454,
+     "tillganglig_mw": 7674,
      "avbrott": [
       {
        "namn": "Tonstad",
@@ -160,13 +160,6 @@
        "nominell_mw": 415,
        "slut": "2027-01-15T14:00Z",
        "orsak": "High storage temperature"
-      },
-      {
-       "namn": "Oksla",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 220,
-       "slut": "2026-12-23T11:00Z",
-       "orsak": "Trip."
       }
      ],
      "produktion_mw": 3784,

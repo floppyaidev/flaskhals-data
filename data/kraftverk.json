@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T16:29Z",
+ "uppdaterad": "2026-12-22T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1112,17 +1112,6 @@
      "produktion_mw": 213
     },
     {
-     "namn": "Oksla",
-     "kraftslag": "vattenkraft",
-     "mw": 220,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-23T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "Trip.",
-     "produktion_mw": 205
-    },
-    {
      "namn": "Tonstad Vindpark",
      "kraftslag": "vind_land",
      "mw": 213,
@@ -1207,6 +1196,14 @@
      "tillganglig_mw": 220,
      "status": "drift",
      "produktion_mw": 206
+    },
+    {
+     "namn": "Oksla",
+     "kraftslag": "vattenkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift",
+     "produktion_mw": 205
     },
     {
      "namn": "Solhom",
@@ -4533,7 +4530,7 @@
      "mw": 750,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-23T22:59Z",
+     "slut": "2026-12-24T22:59Z",
      "typ": "planerat",
      "orsak": null
     },
