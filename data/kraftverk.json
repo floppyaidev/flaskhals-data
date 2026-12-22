@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T04:14Z",
+ "uppdaterad": "2026-12-22T04:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4559,16 +4559,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Rijnmond 1",
-     "kraftslag": "gas",
-     "mw": 750,
-     "tillganglig_mw": 125.0,
-     "status": "begransad",
-     "slut": "2026-12-22T04:29Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4629,6 +4619,13 @@
      "kraftslag": "vind_hav",
      "mw": 760,
      "tillganglig_mw": 760,
+     "status": "drift"
+    },
+    {
+     "namn": "Rijnmond 1",
+     "kraftslag": "gas",
+     "mw": 750,
+     "tillganglig_mw": 750,
      "status": "drift"
     },
     {
