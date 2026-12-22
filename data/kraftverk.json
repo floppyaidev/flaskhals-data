@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T05:29Z",
+ "uppdaterad": "2026-12-22T05:50Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2993,6 +2993,16 @@
      "orsak": null
     },
     {
+     "namn": "HAMBORN-KW",
+     "kraftslag": "kolgas",
+     "mw": 385,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "RUHRORT-KW",
      "kraftslag": "kolgas",
      "mw": 320,
@@ -3029,6 +3039,16 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Bergkamen",
+     "kraftslag": "kol",
+     "mw": 717,
+     "tillganglig_mw": 640.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3189,13 +3209,6 @@
      "status": "drift"
     },
     {
-     "namn": "Bergkamen",
-     "kraftslag": "kol",
-     "mw": 717,
-     "tillganglig_mw": 717,
-     "status": "drift"
-    },
-    {
      "namn": "Weiher",
      "kraftslag": "kol",
      "mw": 656,
@@ -3333,13 +3346,6 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
-     "status": "drift"
-    },
-    {
-     "namn": "HAMBORN-KW",
-     "kraftslag": "kolgas",
-     "mw": 385,
-     "tillganglig_mw": 385,
      "status": "drift"
     },
     {
@@ -3856,7 +3862,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-22T01:45Z",
+   "produktion_tid": "2026-12-22T04:45Z",
    "verk": [
     {
      "namn": "Opole",
@@ -3867,7 +3873,7 @@
      "slut": "2026-12-29T19:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1410
+     "produktion_mw": 1365
     },
     {
      "namn": "Kozienice 2",
@@ -3878,7 +3884,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 790
+     "produktion_mw": 865
     },
     {
      "namn": "Turów",
@@ -3889,7 +3895,7 @@
      "slut": "2026-12-27T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 507
+     "produktion_mw": 508
     },
     {
      "namn": "Kozienice 1",
@@ -3900,7 +3906,7 @@
      "slut": "2026-12-23T21:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1319
+     "produktion_mw": 1139
     },
     {
      "namn": "Połaniec",
@@ -3911,7 +3917,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 409
+     "produktion_mw": 587
     },
     {
      "namn": "Jaworzno 3",
@@ -3922,7 +3928,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 311
+     "produktion_mw": 265
     },
     {
      "namn": "Rybnik",
@@ -3994,7 +4000,7 @@
      "slut": "2026-12-22T07:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 318
+     "produktion_mw": 317
     },
     {
      "namn": "Bełchatów",
@@ -4002,7 +4008,7 @@
      "mw": 4680,
      "tillganglig_mw": 4680,
      "status": "drift",
-     "produktion_mw": 4622
+     "produktion_mw": 4604
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4024,7 +4030,7 @@
      "mw": 849,
      "tillganglig_mw": 849,
      "status": "drift",
-     "produktion_mw": 598
+     "produktion_mw": 527
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4046,7 +4052,7 @@
      "mw": 651,
      "tillganglig_mw": 651,
      "status": "drift",
-     "produktion_mw": 336
+     "produktion_mw": 367
     },
     {
      "namn": "EC Siekierki",
@@ -4082,7 +4088,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 230
+     "produktion_mw": 298
     },
     {
      "namn": "Kraków Łęg",
@@ -4147,7 +4153,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 156
+     "produktion_mw": 179
     },
     {
      "namn": "Wrocław",
@@ -4162,7 +4168,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 98
+     "produktion_mw": 118
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4191,7 +4197,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 188
+     "produktion_mw": 189
     },
     {
      "namn": "Mondi Świecie",
@@ -4256,7 +4262,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 376
+     "produktion_mw": 762
     },
     {
      "namn": "Blachownia",
@@ -4320,7 +4326,7 @@
      "mw": 117,
      "tillganglig_mw": 117,
      "status": "drift",
-     "produktion_mw": 85
+     "produktion_mw": 91
     },
     {
      "namn": "Azoty Tarnów",
@@ -4482,7 +4488,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 342
+     "produktion_mw": 256
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
