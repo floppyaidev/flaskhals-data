@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T15:29Z",
+ "uppdaterad": "2026-12-22T15:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2872,8 +2872,8 @@
      "mw": 1753,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-22T20:45Z",
-     "typ": "oplanerat",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -2967,6 +2967,16 @@
      "orsak": "External Factors; Other"
     },
     {
+     "namn": "Sued GuD2",
+     "kraftslag": "gas",
+     "mw": 400,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T16:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Voelklingen",
      "kraftslag": "kol",
      "mw": 390,
@@ -3023,16 +3033,6 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3189,6 +3189,13 @@
      "status": "drift"
     },
     {
+     "namn": "Bexbach",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
      "namn": "Walsum",
      "kraftslag": "kol",
      "mw": 725,
@@ -3324,13 +3331,6 @@
     {
      "namn": "Bard Offshore 1",
      "kraftslag": "vind_hav",
-     "mw": 400,
-     "tillganglig_mw": 400,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD2",
-     "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
      "status": "drift"
@@ -4576,16 +4576,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Hollandse Kust Zuid",
-     "kraftslag": "vind_hav",
-     "mw": 1420,
-     "tillganglig_mw": 1409.0,
-     "status": "begransad",
-     "slut": "2026-12-22T15:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
@@ -4610,6 +4600,13 @@
      "kraftslag": "kol",
      "mw": 1580,
      "tillganglig_mw": 1580,
+     "status": "drift"
+    },
+    {
+     "namn": "Hollandse Kust Zuid",
+     "kraftslag": "vind_hav",
+     "mw": 1420,
+     "tillganglig_mw": 1420,
      "status": "drift"
     },
     {
