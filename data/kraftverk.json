@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T09:31Z",
+ "uppdaterad": "2026-12-22T09:51Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -11,7 +11,7 @@
      "mw": 380,
      "tillganglig_mw": 248.0,
      "status": "begransad",
-     "slut": "2026-12-22T15:00Z",
+     "slut": "2026-12-23T15:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by "
     },
@@ -21,7 +21,7 @@
      "mw": 374,
      "tillganglig_mw": 292.0,
      "status": "begransad",
-     "slut": "2026-12-22T15:00Z",
+     "slut": "2026-12-23T15:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
@@ -228,9 +228,9 @@
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
-     "tillganglig_mw": 47.0,
-     "status": "begransad",
-     "slut": "2026-12-22T11:00Z",
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T22:59Z",
      "typ": "oplanerat",
      "orsak": "Technical unavailability due to weather, severe icing"
     },
