@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T10:29Z",
+ "uppdaterad": "2026-12-22T10:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1134,7 +1134,7 @@
      "mw": 220,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-22T14:00Z",
+     "slut": "2026-12-23T11:00Z",
      "typ": "oplanerat",
      "orsak": "Trip.",
      "produktion_mw": 206
@@ -2953,16 +2953,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Waldeck II",
-     "kraftslag": "pumpkraft",
-     "mw": 480,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T10:30Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Sued GuD1",
      "kraftslag": "gas",
      "mw": 444,
@@ -3279,6 +3269,13 @@
      "kraftslag": "vind_hav",
      "mw": 497,
      "tillganglig_mw": 497,
+     "status": "drift"
+    },
+    {
+     "namn": "Waldeck II",
+     "kraftslag": "pumpkraft",
+     "mw": 480,
+     "tillganglig_mw": 480,
      "status": "drift"
     },
     {
@@ -4545,7 +4542,7 @@
      "mw": 750,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-22T22:59Z",
+     "slut": "2026-12-23T22:59Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4565,7 +4562,7 @@
      "mw": 360,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-22T11:00Z",
+     "slut": "2027-01-03T23:00Z",
      "typ": "oplanerat",
      "orsak": null,
      "produktion_mw": 0
