@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T12:59Z",
+ "uppdaterad": "2026-12-22T13:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,16 +9,8 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3451,
-     "avbrott": [
-      {
-       "namn": "Letsi",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 474,
-       "slut": "2026-12-22T13:00Z",
-       "orsak": "unplanned failure"
-      }
-     ],
+     "tillganglig_mw": 3925,
+     "avbrott": [],
      "produktion_mw": 1981,
      "med_produktion": 9
     },

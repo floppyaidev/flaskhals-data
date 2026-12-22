@@ -1,22 +1,10 @@
 {
- "uppdaterad": "2026-12-22T12:59Z",
+ "uppdaterad": "2026-12-22T13:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
-    {
-     "namn": "Letsi",
-     "kraftslag": "vattenkraft",
-     "mw": 474,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T13:00Z",
-     "typ": "oplanerat",
-     "orsak": "unplanned failure",
-     "alv": "Luleälven",
-     "produktion_mw": 0
-    },
     {
      "namn": "Djupdal",
      "kraftslag": "vind_land",
@@ -52,6 +40,15 @@
      "mw": 645,
      "tillganglig_mw": 645,
      "status": "drift"
+    },
+    {
+     "namn": "Letsi",
+     "kraftslag": "vattenkraft",
+     "mw": 474,
+     "tillganglig_mw": 474,
+     "status": "drift",
+     "alv": "Luleälven",
+     "produktion_mw": 0
     },
     {
      "namn": "Messaure",
