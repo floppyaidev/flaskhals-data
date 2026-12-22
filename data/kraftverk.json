@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T13:29Z",
+ "uppdaterad": "2026-12-22T13:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -225,16 +225,6 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
-     "namn": "Blaiken",
-     "kraftslag": "vind_land",
-     "mw": 237,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T22:59Z",
-     "typ": "oplanerat",
-     "orsak": "Technical unavailability due to weather, severe icing"
-    },
-    {
      "namn": "Stornorrfors",
      "kraftslag": "vattenkraft",
      "mw": 602,
@@ -313,6 +303,13 @@
      "kraftslag": "vind_land",
      "mw": 241,
      "tillganglig_mw": 241,
+     "status": "drift"
+    },
+    {
+     "namn": "Blaiken",
+     "kraftslag": "vind_land",
+     "mw": 237,
+     "tillganglig_mw": 237,
      "status": "drift"
     },
     {
@@ -4546,12 +4543,22 @@
      "orsak": null
     },
     {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-22T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-01-03T23:00Z",
+     "slut": "2027-01-04T05:00Z",
      "typ": "oplanerat",
      "orsak": null,
      "produktion_mw": 0
@@ -4685,13 +4692,6 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 427
-    },
-    {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 440,
-     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
