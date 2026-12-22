@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T18:30Z",
+ "uppdaterad": "2026-12-22T18:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3999,17 +3999,6 @@
      "produktion_mw": 4539
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 520.0,
-     "status": "begransad",
-     "slut": "2026-12-22T23:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 249
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4044,6 +4033,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 249
     },
     {
      "namn": "EC Siekierki",
