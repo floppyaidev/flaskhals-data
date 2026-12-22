@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T02:59Z",
+ "uppdaterad": "2026-12-22T03:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2054,7 +2054,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-20T23:30Z",
+   "produktion_tid": "2026-12-21T02:45Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2091,7 +2091,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 230
+     "produktion_mw": 218
     },
     {
      "namn": "Fynsvaerket",
@@ -2145,7 +2145,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 1
+     "produktion_mw": 2
     },
     {
      "namn": "Solar Park Holsted",
@@ -2161,7 +2161,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 3
+     "produktion_mw": 2
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2177,7 +2177,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 8
+     "produktion_mw": 1
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2190,7 +2190,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-20T23:30Z",
+   "produktion_tid": "2026-12-21T02:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2212,7 +2212,7 @@
      "slut": "2026-12-23T14:00Z",
      "typ": "planerat",
      "orsak": "Condenser maintenance",
-     "produktion_mw": 265
+     "produktion_mw": 281
     },
     {
      "namn": "Asnaesvaerket",
@@ -2242,7 +2242,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 1
+     "produktion_mw": 2
     },
     {
      "namn": "Roedsand 1",
@@ -2271,7 +2271,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-17T00:00Z",
+   "produktion_tid": "2026-12-17T03:15Z",
    "verk": [
     {
      "namn": "Olkiluoto 3",
@@ -2282,7 +2282,7 @@
      "slut": "2026-12-22T23:00Z",
      "typ": "planerat",
      "orsak": "The power of OL3 power plant is limited due to the capacity of Fingrid's system protection.",
-     "produktion_mw": 1567
+     "produktion_mw": 1564
     },
     {
      "namn": "Olkiluoto 2",
@@ -2301,7 +2301,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 892
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2317,7 +2317,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 502
+     "produktion_mw": 503
     },
     {
      "namn": "Loviisa 2",
@@ -2333,7 +2333,7 @@
      "mw": 480,
      "tillganglig_mw": 480,
      "status": "drift",
-     "produktion_mw": 54
+     "produktion_mw": 146
     },
     {
      "namn": "Kristiina",
@@ -2386,7 +2386,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 165
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2394,7 +2394,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 163
     },
     {
      "namn": "Tahkoluoto",
@@ -2474,7 +2474,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 96
+     "produktion_mw": 136
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2533,7 +2533,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 112
     },
     {
      "namn": "Haapaniemi",
@@ -2592,7 +2592,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 89
     },
     {
      "namn": "Olkiluoto kt",
@@ -2607,7 +2607,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 27
+     "produktion_mw": 72
     },
     {
      "namn": "Paskoonharju",
@@ -2630,7 +2630,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 38
+     "produktion_mw": 51
     },
     {
      "namn": "Metsälä",
@@ -2930,16 +2930,6 @@
      "orsak": null
     },
     {
-     "namn": "Herne",
-     "kraftslag": "gas",
-     "mw": 608,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-22T03:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3050,16 +3040,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-22T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3076,16 +3056,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-22T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3247,6 +3217,20 @@
      "status": "drift"
     },
     {
+     "namn": "Herne",
+     "kraftslag": "gas",
+     "mw": 608,
+     "tillganglig_mw": 608,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3328,6 +3312,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
