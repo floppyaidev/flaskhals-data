@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T09:29Z",
+ "uppdaterad": "2026-12-23T09:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2276,6 +2276,16 @@
      "produktion_mw": 741
     },
     {
+     "namn": "Pjelax Windfarm",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 142.0,
+     "status": "begransad",
+     "slut": "2026-12-23T23:00Z",
+     "typ": "oplanerat",
+     "orsak": "Weather conditions is causing icing on wind park."
+    },
+    {
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
@@ -2344,13 +2354,6 @@
      "tillganglig_mw": 383,
      "status": "drift",
      "produktion_mw": 29
-    },
-    {
-     "namn": "Pjelax Windfarm",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
     },
     {
      "namn": "Suomenoja",
