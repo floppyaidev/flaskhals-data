@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T22:59Z",
+ "uppdaterad": "2026-12-23T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2256,7 +2256,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-18T20:00Z",
+   "produktion_tid": "2026-12-18T23:00Z",
    "verk": [
     {
      "namn": "Pjelax Windfarm",
@@ -2277,7 +2277,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation",
-     "produktion_mw": 741
+     "produktion_mw": 742
     },
     {
      "namn": "Olkiluoto 3",
@@ -2285,7 +2285,7 @@
      "mw": 1600,
      "tillganglig_mw": 1600,
      "status": "drift",
-     "produktion_mw": 1581
+     "produktion_mw": 1586
     },
     {
      "namn": "Olkiluoto 1",
@@ -2293,7 +2293,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 893
+     "produktion_mw": 894
     },
     {
      "namn": "Meri-Pori",
@@ -2371,7 +2371,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 169
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2379,7 +2379,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 135
+     "produktion_mw": 131
     },
     {
      "namn": "Tahkoluoto",
@@ -2488,7 +2488,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 6
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2518,7 +2518,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 71
+     "produktion_mw": 39
     },
     {
      "namn": "Haapaniemi",
@@ -2577,7 +2577,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 84
     },
     {
      "namn": "Olkiluoto kt",
@@ -2592,7 +2592,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 36
+     "produktion_mw": 29
     },
     {
      "namn": "Paskoonharju",
@@ -2615,7 +2615,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 38
+     "produktion_mw": 35
     },
     {
      "namn": "Metsälä",
@@ -2855,6 +2855,16 @@
      "orsak": null
     },
     {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T22:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -2921,6 +2931,16 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Schkopau",
+     "kraftslag": "brunkol",
+     "mw": 900,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-27T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3005,16 +3025,6 @@
      "orsak": null
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-23T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Geesthacht",
      "kraftslag": "pumpkraft",
      "mw": 120,
@@ -3055,16 +3065,6 @@
      "orsak": null
     },
     {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 35.0,
-     "status": "begransad",
-     "slut": "2026-12-23T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3085,6 +3085,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW Lichterfelde",
+     "kraftslag": "gas",
+     "mw": 300,
+     "tillganglig_mw": 150.0,
+     "status": "begransad",
+     "slut": "2026-12-29T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "PSW Erzhausen",
      "kraftslag": "pumpkraft",
      "mw": 220,
@@ -3093,13 +3103,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 2011,
-     "status": "drift"
     },
     {
      "namn": "Irsching",
@@ -3125,13 +3128,6 @@
     {
      "namn": "Windpark He Dreiht",
      "kraftslag": "vind_hav",
-     "mw": 900,
-     "tillganglig_mw": 900,
-     "status": "drift"
-    },
-    {
-     "namn": "Schkopau",
-     "kraftslag": "brunkol",
      "mw": 900,
      "tillganglig_mw": 900,
      "status": "drift"
@@ -3190,6 +3186,13 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 725,
      "status": "drift"
     },
     {
@@ -3403,6 +3406,13 @@
      "status": "drift"
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift"
+    },
+    {
      "namn": "PSW Hohenwarte II",
      "kraftslag": "pumpkraft",
      "mw": 320,
@@ -3442,13 +3452,6 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
@@ -3933,6 +3936,17 @@
      "produktion_mw": 272
     },
     {
+     "namn": "Łaziska 3",
+     "kraftslag": "kol",
+     "mw": 849,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-27T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 393
+    },
+    {
      "namn": "Rybnik",
      "kraftslag": "kol",
      "mw": 835,
@@ -4017,14 +4031,6 @@
      "mw": 1140,
      "tillganglig_mw": 1140,
      "status": "drift"
-    },
-    {
-     "namn": "Łaziska 3",
-     "kraftslag": "kol",
-     "mw": 849,
-     "tillganglig_mw": 849,
-     "status": "drift",
-     "produktion_mw": 393
     },
     {
      "namn": "Jaworzno 2 JWCD",
