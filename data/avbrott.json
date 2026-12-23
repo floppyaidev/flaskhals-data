@@ -1,39 +1,27 @@
 {
- "uppdaterad": "2026-12-23T21:48Z",
+ "uppdaterad": "2026-12-23T22:48Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-12-23T17:30Z",
+  "SE1": "2026-12-23T22:30Z",
   "SE2": "2026-12-23T19:30Z",
   "SE3": "2026-12-23T19:30Z",
   "SE4": "2026-12-23T21:30Z",
-  "NO1": "2026-12-23T18:30Z",
-  "NO2": "2026-12-23T18:30Z",
+  "NO1": "2026-12-23T22:30Z",
+  "NO2": "2026-12-23T22:30Z",
   "NO3": "2026-12-23T21:30Z",
   "NO4": "2026-12-23T20:30Z",
-  "NO5": "2026-12-23T18:30Z",
+  "NO5": "2026-12-23T22:30Z",
   "DK1": "2026-12-23T21:30Z",
   "DK2": "2026-12-23T20:30Z",
   "FI": "2026-12-23T19:30Z",
   "EE": "2026-12-23T21:30Z",
-  "LV": "2026-12-23T18:30Z",
+  "LV": "2026-12-23T22:30Z",
   "LT": "2026-12-23T20:30Z",
   "DE": "2026-12-23T18:30Z",
   "PL": "2026-12-23T20:30Z",
   "NL": "2026-12-23T18:30Z"
  },
  "zoner": {
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
-   }
-  ],
   "SE1": [
    {
     "namn": "Djupdal",
@@ -44,63 +32,6 @@
     "tillganglig_mw": 248.0,
     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by ",
     "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Kallamossen",
-    "typ": "oplanerat",
-    "start": "2026-12-22T01:50Z",
-    "slut": "2026-12-23T21:00Z",
-    "nominell_mw": 374.0,
-    "tillganglig_mw": 292.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
-    "kraftslag": "vind_land"
-   }
-  ],
-  "NO3": [],
-  "DK1": [
-   {
-    "namn": "Skaerbaekvaerket",
-    "typ": "oplanerat",
-    "start": "2026-10-21T06:35Z",
-    "slut": "2027-02-28T22:59Z",
-    "nominell_mw": 392.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Nordjyllandsvaerket",
-    "typ": "planerat",
-    "start": "2026-09-03T21:59Z",
-    "slut": "2027-08-13T21:59Z",
-    "nominell_mw": 380.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Limitation extended, due to risk assessment on production unit.",
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Nordjyllandsvaerket",
-    "typ": "oplanerat",
-    "start": "2026-06-12T08:40Z",
-    "slut": "2027-02-28T22:59Z",
-    "nominell_mw": 380.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Period 1: Fire in high-voltage distributer. Period 2: Limitation due to repair of high-voltage distributer. Period 3: New available capacity after test. Period ",
-    "kraftslag": "kol"
-   }
-  ],
-  "EE": [],
-  "SE2": [],
-  "SE3": [
-   {
-    "namn": "Ringhals 3",
-    "typ": "planerat",
-    "start": "2026-05-04T03:00Z",
-    "slut": "2026-12-28T22:59Z",
-    "nominell_mw": 1081.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Delayed startup after yearly maintenance.",
-    "kraftslag": "karnkraft"
    }
   ],
   "NO1": [
@@ -137,6 +68,55 @@
     "kraftslag": "vattenkraft"
    }
   ],
+  "NO5": [
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-04-07T05:00Z",
+    "slut": "2027-04-19T13:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Reconstruction of control systems.",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-11-24T06:00Z",
+    "slut": "2027-01-04T14:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "LV": [],
+  "SE2": [],
+  "SE3": [
+   {
+    "namn": "Ringhals 3",
+    "typ": "planerat",
+    "start": "2026-05-04T03:00Z",
+    "slut": "2026-12-28T22:59Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
+    "typ": "planerat",
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
+  "NO3": [],
   "NO4": [
    {
     "namn": "Kobbelv",
@@ -159,26 +139,36 @@
     "kraftslag": "vattenkraft"
    }
   ],
-  "NO5": [
+  "DK1": [
    {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-04-07T05:00Z",
-    "slut": "2027-04-19T13:00Z",
-    "nominell_mw": 280.0,
+    "namn": "Skaerbaekvaerket",
+    "typ": "oplanerat",
+    "start": "2026-10-21T06:35Z",
+    "slut": "2027-02-28T22:59Z",
+    "nominell_mw": 392.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Reconstruction of control systems.",
-    "kraftslag": "vattenkraft"
+    "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
+    "kraftslag": "gas"
    },
    {
-    "namn": "Aurland1",
+    "namn": "Nordjyllandsvaerket",
     "typ": "planerat",
-    "start": "2026-11-24T06:00Z",
-    "slut": "2027-01-04T14:00Z",
-    "nominell_mw": 280.0,
+    "start": "2026-09-03T21:59Z",
+    "slut": "2027-08-13T21:59Z",
+    "nominell_mw": 380.0,
     "tillganglig_mw": 0.0,
-    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
-    "kraftslag": "vattenkraft"
+    "orsak": "Limitation extended, due to risk assessment on production unit.",
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Nordjyllandsvaerket",
+    "typ": "oplanerat",
+    "start": "2026-06-12T08:40Z",
+    "slut": "2027-02-28T22:59Z",
+    "nominell_mw": 380.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Period 1: Fire in high-voltage distributer. Period 2: Limitation due to repair of high-voltage distributer. Period 3: New available capacity after test. Period ",
+    "kraftslag": "kol"
    }
   ],
   "DK2": [
@@ -225,7 +215,7 @@
     "kraftslag": "karnkraft"
    }
   ],
-  "LV": [],
+  "EE": [],
   "LT": [
    {
     "namn": "Lietuvos elektrine",
