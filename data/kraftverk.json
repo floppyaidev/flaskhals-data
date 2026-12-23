@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T00:30Z",
+ "uppdaterad": "2026-12-23T00:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2993,7 +2993,7 @@
      "mw": 2470,
      "tillganglig_mw": 174.0,
      "status": "begransad",
-     "slut": "2026-12-23T02:00Z",
+     "slut": "2026-12-23T06:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3014,16 +3014,6 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Bexbach",
-     "kraftslag": "kol",
-     "mw": 726,
-     "tillganglig_mw": 680.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3167,6 +3157,13 @@
     },
     {
      "namn": "Kraftwerk Wilhelmshaven",
+     "kraftslag": "kol",
+     "mw": 726,
+     "tillganglig_mw": 726,
+     "status": "drift"
+    },
+    {
+     "namn": "Bexbach",
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
@@ -4576,9 +4573,9 @@
      "namn": "Windpark Gemini",
      "kraftslag": "vind_hav",
      "mw": 600,
-     "tillganglig_mw": 442.0,
+     "tillganglig_mw": 370.0,
      "status": "begransad",
-     "slut": "2026-12-23T14:30Z",
+     "slut": "2026-12-23T13:30Z",
      "typ": "planerat",
      "orsak": null
     },
