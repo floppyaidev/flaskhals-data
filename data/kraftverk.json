@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T23:31Z",
+ "uppdaterad": "2026-12-23T23:51Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2655,7 +2655,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-19T23:45Z",
+   "produktion_tid": "2026-12-20T23:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2663,7 +2663,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 105
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2671,7 +2671,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 123
+     "produktion_mw": 114
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3005,6 +3005,16 @@
      "orsak": null
     },
     {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3277,13 +3287,6 @@
      "kraftslag": "vind_hav",
      "mw": 450,
      "tillganglig_mw": 450,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
