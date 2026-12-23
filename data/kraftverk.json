@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T20:59Z",
+ "uppdaterad": "2026-12-23T21:16Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -14,16 +14,6 @@
      "slut": "2026-12-24T09:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by "
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 292.0,
-     "status": "begransad",
-     "slut": "2026-12-23T21:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
     {
      "namn": "Harsprånget",
@@ -67,6 +57,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 374,
+     "status": "drift"
     },
     {
      "namn": "Ritsem",
@@ -2754,7 +2751,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-22T17:30Z",
+   "produktion_tid": "2026-12-22T20:30Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
