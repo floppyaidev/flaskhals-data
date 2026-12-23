@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T04:48Z",
+ "uppdaterad": "2026-12-23T05:02Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2998,16 +2998,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-23T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Boxberg",
      "kraftslag": "brunkol",
      "mw": 2470,
@@ -3776,6 +3766,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
