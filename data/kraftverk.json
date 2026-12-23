@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T03:30Z",
+ "uppdaterad": "2026-12-23T03:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3013,7 +3013,7 @@
      "mw": 2470,
      "tillganglig_mw": 174.0,
      "status": "begransad",
-     "slut": "2026-12-23T06:00Z",
+     "slut": "2026-12-23T07:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4005,27 +4005,6 @@
      "produktion_mw": 4532
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-23T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-23T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 375
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4046,6 +4025,13 @@
      "tillganglig_mw": 849,
      "status": "drift",
      "produktion_mw": 484
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
+     "status": "drift"
     },
     {
      "namn": "Żarnowiec",
@@ -4263,6 +4249,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 375
     },
     {
      "namn": "Blachownia",
