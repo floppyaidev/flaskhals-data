@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T10:59Z",
+ "uppdaterad": "2026-12-23T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3051,6 +3051,16 @@
      "orsak": null
     },
     {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 540.0,
+     "status": "begransad",
+     "slut": "2026-12-23T14:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3176,13 +3186,6 @@
      "kraftslag": "kol",
      "mw": 726,
      "tillganglig_mw": 726,
-     "status": "drift"
-    },
-    {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 725,
      "status": "drift"
     },
     {
