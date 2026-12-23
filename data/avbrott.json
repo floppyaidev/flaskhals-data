@@ -1,23 +1,23 @@
 {
- "uppdaterad": "2026-12-23T13:48Z",
+ "uppdaterad": "2026-12-23T14:48Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2026-12-23T05:30Z",
+  "SE1": "2026-12-23T14:30Z",
   "SE2": "2026-12-23T10:30Z",
   "SE3": "2026-12-23T12:30Z",
   "SE4": "2026-12-23T12:30Z",
   "NO1": "2026-12-23T12:30Z",
   "NO2": "2026-12-23T13:30Z",
-  "NO3": "2026-12-23T05:30Z",
+  "NO3": "2026-12-23T14:30Z",
   "NO4": "2026-12-23T10:30Z",
   "NO5": "2026-12-23T13:30Z",
   "DK1": "2026-12-23T11:30Z",
   "DK2": "2026-12-23T11:30Z",
   "FI": "2026-12-23T09:30Z",
-  "EE": "2026-12-23T08:30Z",
-  "LV": "2026-12-23T08:30Z",
+  "EE": "2026-12-23T14:30Z",
+  "LV": "2026-12-23T14:30Z",
   "LT": "2026-12-23T06:30Z",
-  "DE": "2026-12-23T07:30Z",
+  "DE": "2026-12-23T14:30Z",
   "PL": "2026-12-23T11:30Z",
   "NL": "2026-12-23T13:30Z"
  },
@@ -27,7 +27,7 @@
     "namn": "Djupdal",
     "typ": "oplanerat",
     "start": "2026-12-21T19:00Z",
-    "slut": "2026-12-23T15:00Z",
+    "slut": "2026-12-23T21:00Z",
     "nominell_mw": 380.0,
     "tillganglig_mw": 248.0,
     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by ",
@@ -37,7 +37,7 @@
     "namn": "Kallamossen",
     "typ": "oplanerat",
     "start": "2026-12-22T01:50Z",
-    "slut": "2026-12-23T15:00Z",
+    "slut": "2026-12-23T21:00Z",
     "nominell_mw": 374.0,
     "tillganglig_mw": 292.0,
     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
@@ -78,6 +78,16 @@
    }
   ],
   "DE": [
+   {
+    "namn": "Neurath",
+    "typ": "planerat",
+    "start": "2026-12-23T23:00Z",
+    "slut": "2026-12-29T22:00Z",
+    "nominell_mw": 1058.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "brunkol"
+   },
    {
     "namn": "KW Lippendorf",
     "typ": "planerat",
@@ -132,7 +142,7 @@
     "namn": "Kraftwerk Rostock",
     "typ": "planerat",
     "start": "2026-12-23T06:30Z",
-    "slut": "2026-12-24T23:00Z",
+    "slut": "2026-12-26T23:00Z",
     "nominell_mw": 514.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -169,6 +179,26 @@
     "kraftslag": "kol"
    },
    {
+    "namn": "Schkopau",
+    "typ": "planerat",
+    "start": "2026-12-23T23:00Z",
+    "slut": "2026-12-27T23:00Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "brunkol"
+   },
+   {
+    "namn": "GKB Mittelsbueren",
+    "typ": "oplanerat",
+    "start": "2026-12-23T12:30Z",
+    "slut": "2026-12-29T17:00Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
     "namn": "KW Hamm-Uentrop",
     "typ": "planerat",
     "start": "2026-12-23T00:00Z",
@@ -182,7 +212,7 @@
     "namn": "Emsland",
     "typ": "oplanerat",
     "start": "2026-12-22T01:50Z",
-    "slut": "2026-12-25T22:00Z",
+    "slut": "2026-12-28T22:00Z",
     "nominell_mw": 870.0,
     "tillganglig_mw": 447.5,
     "orsak": null,
@@ -262,7 +292,7 @@
     "namn": "KW Boxberg",
     "typ": "planerat",
     "start": "2026-12-22T02:30Z",
-    "slut": "2026-12-23T23:00Z",
+    "slut": "2026-12-27T23:00Z",
     "nominell_mw": 500.0,
     "tillganglig_mw": 211.0,
     "orsak": null,
@@ -299,9 +329,19 @@
     "kraftslag": "pumpkraft"
    },
    {
+    "namn": "KMW_GENERATION",
+    "typ": "oplanerat",
+    "start": "2026-12-23T19:15Z",
+    "slut": "2027-01-17T23:00Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 10.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
     "namn": "Schluchsee",
-    "typ": "planerat",
-    "start": "2026-12-20T23:00Z",
+    "typ": "oplanerat",
+    "start": "2026-12-23T08:08Z",
     "slut": "2026-12-27T23:00Z",
     "nominell_mw": 455.0,
     "tillganglig_mw": 227.5,
@@ -347,16 +387,6 @@
     "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "brunkol"
-   },
-   {
-    "namn": "Walsum",
-    "typ": "planerat",
-    "start": "2026-12-23T11:00Z",
-    "slut": "2026-12-23T14:00Z",
-    "nominell_mw": 725.0,
-    "tillganglig_mw": 540.0,
-    "orsak": "External Factors",
-    "kraftslag": "kol"
    },
    {
     "namn": "Voelklingen",
@@ -409,6 +439,16 @@
     "kraftslag": "gas"
    },
    {
+    "namn": "HKW Lichterfelde",
+    "typ": "planerat",
+    "start": "2026-12-23T23:00Z",
+    "slut": "2026-12-29T23:00Z",
+    "nominell_mw": 300.0,
+    "tillganglig_mw": 150.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
     "namn": "PSW Geesthacht",
     "typ": "planerat",
     "start": "2026-12-23T13:00Z",
@@ -437,182 +477,30 @@
     "tillganglig_mw": 0.0,
     "orsak": "External Factors",
     "kraftslag": "gas"
-   },
+   }
+  ],
+  "EE": [],
+  "LV": [],
+  "FI": [
    {
-    "namn": "Vianden",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 100.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "pumpkraft"
-   },
-   {
-    "namn": "Vianden",
-    "typ": "planerat",
-    "start": "2026-05-04T06:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 100.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "pumpkraft"
-   },
-   {
-    "namn": "Kraftwerk Lausward",
+    "namn": "Pjelax Windfarm",
     "typ": "oplanerat",
-    "start": "2026-12-23T07:30Z",
-    "slut": "2026-12-23T15:30Z",
-    "nominell_mw": 100.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "RUHRORT-KW",
-    "typ": "oplanerat",
-    "start": "2026-12-23T01:30Z",
+    "start": "2026-12-23T06:36Z",
     "slut": "2026-12-23T23:00Z",
-    "nominell_mw": 95.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "kolgas"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-11-20T07:30Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
+    "nominell_mw": 380.0,
+    "tillganglig_mw": 142.0,
+    "orsak": "Weather conditions is causing icing on wind park.",
+    "kraftslag": "vind_land"
    },
    {
-    "namn": "Hemweg",
+    "namn": "Olkiluoto 2",
     "typ": "planerat",
-    "start": "2026-12-23T10:15Z",
-    "slut": "2026-12-28T11:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 5",
-    "typ": "oplanerat",
-    "start": "2026-12-23T09:00Z",
-    "slut": "2027-01-04T05:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-12-05T00:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2025-12-31T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Rijnmond 1",
-    "typ": "planerat",
-    "start": "2026-12-22T02:30Z",
-    "slut": "2026-12-24T22:59Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Rijnmond 1",
-    "typ": "planerat",
-    "start": "2026-12-22T04:30Z",
-    "slut": "2026-12-24T22:59Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2028-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "TNZ150 ELSTA",
-    "typ": "planerat",
-    "start": "2026-12-15T15:00Z",
-    "slut": "2026-12-24T16:00Z",
-    "nominell_mw": 455.0,
-    "tillganglig_mw": 332.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   }
-  ],
-  "NO2": [
-   {
-    "namn": "Tonstad",
-    "typ": "oplanerat",
-    "start": "2025-04-05T09:00Z",
-    "slut": "2027-09-01T13:00Z",
-    "nominell_mw": 168.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Holen",
-    "typ": "oplanerat",
-    "start": "2026-10-09T05:30Z",
-    "slut": "2027-01-15T14:00Z",
-    "nominell_mw": 120.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "High storage temperature",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "NO5": [
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-04-07T05:00Z",
-    "slut": "2027-04-19T13:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Reconstruction of control systems.",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-11-24T06:00Z",
-    "slut": "2027-01-04T14:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
-    "kraftslag": "vattenkraft"
+    "start": "2026-10-15T11:15Z",
+    "slut": "2027-04-18T15:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 735.0,
+    "orsak": "Generator rotor limitation",
+    "kraftslag": "karnkraft"
    }
   ],
   "SE2": [],
@@ -652,6 +540,28 @@
     "kraftslag": "stromkraft"
    }
   ],
+  "NO2": [
+   {
+    "namn": "Tonstad",
+    "typ": "oplanerat",
+    "start": "2025-04-05T09:00Z",
+    "slut": "2027-09-01T13:00Z",
+    "nominell_mw": 168.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "oplanerat",
+    "start": "2026-10-09T05:30Z",
+    "slut": "2027-01-15T14:00Z",
+    "nominell_mw": 120.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "High storage temperature",
+    "kraftslag": "vattenkraft"
+   }
+  ],
   "NO4": [
    {
     "namn": "Kobbelv",
@@ -671,6 +581,28 @@
     "nominell_mw": 133.3,
     "tillganglig_mw": 0.0,
     "orsak": "Turbine rehabilitation",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "NO5": [
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-04-07T05:00Z",
+    "slut": "2027-04-19T13:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Reconstruction of control systems.",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-11-24T06:00Z",
+    "slut": "2027-01-04T14:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
     "kraftslag": "vattenkraft"
    }
   ],
@@ -718,30 +650,6 @@
     "kraftslag": "kol"
    }
   ],
-  "FI": [
-   {
-    "namn": "Pjelax Windfarm",
-    "typ": "oplanerat",
-    "start": "2026-12-23T06:36Z",
-    "slut": "2026-12-23T23:00Z",
-    "nominell_mw": 380.0,
-    "tillganglig_mw": 142.0,
-    "orsak": "Weather conditions is causing icing on wind park.",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Olkiluoto 2",
-    "typ": "planerat",
-    "start": "2026-10-15T11:15Z",
-    "slut": "2027-04-18T15:00Z",
-    "nominell_mw": 890.0,
-    "tillganglig_mw": 735.0,
-    "orsak": "Generator rotor limitation",
-    "kraftslag": "karnkraft"
-   }
-  ],
-  "EE": [],
-  "LV": [],
   "PL": [
    {
     "namn": "Opole",
@@ -1142,6 +1050,98 @@
     "tillganglig_mw": 231.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
     "kraftslag": "brunkol"
+   }
+  ],
+  "NL": [
+   {
+    "namn": "Hollandse Kust West VI",
+    "typ": "planerat",
+    "start": "2026-11-20T07:30Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 760.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "Hemweg",
+    "typ": "planerat",
+    "start": "2026-12-23T10:15Z",
+    "slut": "2026-12-28T11:00Z",
+    "nominell_mw": 440.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 5",
+    "typ": "oplanerat",
+    "start": "2026-12-23T09:00Z",
+    "slut": "2027-01-04T05:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-12-05T00:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2025-12-31T23:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Rijnmond 1",
+    "typ": "planerat",
+    "start": "2026-12-22T02:30Z",
+    "slut": "2026-12-24T22:59Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Rijnmond 1",
+    "typ": "planerat",
+    "start": "2026-12-22T04:30Z",
+    "slut": "2026-12-24T22:59Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2028-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "TNZ150 ELSTA",
+    "typ": "planerat",
+    "start": "2026-12-15T15:00Z",
+    "slut": "2026-12-24T16:00Z",
+    "nominell_mw": 455.0,
+    "tillganglig_mw": 332.0,
+    "orsak": null,
+    "kraftslag": "gas"
    }
   ]
  }

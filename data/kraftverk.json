@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T14:29Z",
+ "uppdaterad": "2026-12-23T14:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -11,7 +11,7 @@
      "mw": 380,
      "tillganglig_mw": 248.0,
      "status": "begransad",
-     "slut": "2026-12-23T15:00Z",
+     "slut": "2026-12-23T21:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by "
     },
@@ -21,7 +21,7 @@
      "mw": 374,
      "tillganglig_mw": 292.0,
      "status": "begransad",
-     "slut": "2026-12-23T15:00Z",
+     "slut": "2026-12-23T21:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
@@ -2898,16 +2898,6 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -2938,16 +2928,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Kraftwerk Lausward",
-     "kraftslag": "gas",
-     "mw": 845,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-23T15:30Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -2973,8 +2953,18 @@
      "mw": 514,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-24T23:00Z",
+     "slut": "2026-12-26T23:00Z",
      "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKB Mittelsbueren",
+     "kraftslag": "gas",
+     "mw": 450,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T17:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3033,7 +3023,7 @@
      "mw": 2470,
      "tillganglig_mw": 211.0,
      "status": "begransad",
-     "slut": "2026-12-23T23:00Z",
+     "slut": "2026-12-27T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3064,7 +3054,7 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "planerat",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3074,7 +3064,7 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "planerat",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3112,6 +3102,13 @@
      "status": "drift"
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
+     "status": "drift"
+    },
+    {
      "namn": "Datteln",
      "kraftslag": "kol",
      "mw": 1052,
@@ -3137,6 +3134,13 @@
      "kraftslag": "gas",
      "mw": 866,
      "tillganglig_mw": 866,
+     "status": "drift"
+    },
+    {
+     "namn": "Kraftwerk Lausward",
+     "kraftslag": "gas",
+     "mw": 845,
+     "tillganglig_mw": 845,
      "status": "drift"
     },
     {
@@ -3275,13 +3279,6 @@
     {
      "namn": "Borkum Riffgrund II",
      "kraftslag": "vind_hav",
-     "mw": 450,
-     "tillganglig_mw": 450,
-     "status": "drift"
-    },
-    {
-     "namn": "GKB Mittelsbueren",
-     "kraftslag": "gas",
      "mw": 450,
      "tillganglig_mw": 450,
      "status": "drift"
