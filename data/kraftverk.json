@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T20:29Z",
+ "uppdaterad": "2026-12-23T20:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2938,6 +2938,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Franken I",
+     "kraftslag": "gas",
+     "mw": 823,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3148,13 +3158,6 @@
      "kraftslag": "kol",
      "mw": 842,
      "tillganglig_mw": 842,
-     "status": "drift"
-    },
-    {
-     "namn": "Franken I",
-     "kraftslag": "gas",
-     "mw": 823,
-     "tillganglig_mw": 823,
      "status": "drift"
     },
     {
@@ -3862,7 +3865,7 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-25T23:00Z",
-     "typ": "planerat",
+     "typ": "oplanerat",
      "orsak": "Short-term planned outage",
      "produktion_mw": 4183
     },
