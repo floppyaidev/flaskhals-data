@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T23:59Z",
+ "uppdaterad": "2026-12-23T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2918,6 +2918,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Hamm-Uentrop",
+     "kraftslag": "gas",
+     "mw": 850,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3111,13 +3121,6 @@
      "kraftslag": "gas",
      "mw": 866,
      "tillganglig_mw": 866,
-     "status": "drift"
-    },
-    {
-     "namn": "KW Hamm-Uentrop",
-     "kraftslag": "gas",
-     "mw": 850,
-     "tillganglig_mw": 850,
      "status": "drift"
     },
     {
