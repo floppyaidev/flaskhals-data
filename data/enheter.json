@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T05:29Z",
+ "uppdaterad": "2026-12-23T05:51Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 7,
@@ -18,8 +18,8 @@
   "DK": "2026-12-23T04:14Z",
   "FI": "2026-12-23T04:14Z",
   "EE": "2026-12-23T04:15Z",
-  "LV": "2026-12-23T02:30Z",
-  "LT": "2026-12-23T02:48Z",
+  "LV": "2026-12-23T05:50Z",
+  "LT": "2026-12-23T05:51Z",
   "PL": "2026-12-23T02:59Z",
   "NL": "2026-12-23T03:14Z"
  },
@@ -1124,19 +1124,19 @@
   },
   "LT": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-22T01:30Z",
+   "data_tid": "2026-12-22T05:15Z",
    "enheter": [
-    {
-     "namn": "KHAE HA2",
-     "kraftslag": "pumpkraft",
-     "mw": 4,
-     "t": "2026-12-22T01:30Z"
-    },
     {
      "namn": "KHAE HA1",
      "kraftslag": "pumpkraft",
-     "mw": 0,
+     "mw": 1,
      "t": "2026-12-22T00:00Z"
+    },
+    {
+     "namn": "KHAE HA2",
+     "kraftslag": "pumpkraft",
+     "mw": 0,
+     "t": "2026-12-22T05:15Z"
     },
     {
      "namn": "KHAE HA3",

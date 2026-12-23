@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T05:29Z",
+ "uppdaterad": "2026-12-23T05:51Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2754,7 +2754,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-22T01:30Z",
+   "produktion_tid": "2026-12-22T05:15Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4555,16 +4555,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "RoCa",
-     "kraftslag": "gas",
-     "mw": 220,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-23T05:30Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 128,
@@ -4788,6 +4778,13 @@
      "tillganglig_mw": 225,
      "status": "drift",
      "produktion_mw": 68
+    },
+    {
+     "namn": "RoCa",
+     "kraftslag": "gas",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
     },
     {
      "namn": "WP NOP Agrowind",
