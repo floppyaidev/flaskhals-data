@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-23T08:49Z",
+ "uppdaterad": "2026-12-23T09:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2707,7 +2707,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-21T21:00Z",
+   "produktion_tid": "2026-12-22T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -2754,7 +2754,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-22T05:15Z",
+   "produktion_tid": "2026-12-22T08:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -4534,6 +4534,16 @@
      "orsak": null
     },
     {
+     "namn": "Diemen",
+     "kraftslag": "gas",
+     "mw": 684,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-23T15:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Eems 3",
      "kraftslag": "gas",
      "mw": 360,
@@ -4632,13 +4642,6 @@
      "tillganglig_mw": 731,
      "status": "drift",
      "produktion_mw": 718
-    },
-    {
-     "namn": "Diemen",
-     "kraftslag": "gas",
-     "mw": 684,
-     "tillganglig_mw": 684,
-     "status": "drift"
     },
     {
      "namn": "Amer",
