@@ -1,12 +1,12 @@
 {
- "uppdaterad": "2026-12-23T06:48Z",
+ "uppdaterad": "2026-12-23T07:48Z",
  "enhet": "MW",
  "zon_tid": {
   "SE1": "2026-12-23T05:30Z",
   "SE2": "2026-12-23T06:30Z",
   "SE3": "2026-12-23T05:30Z",
-  "SE4": "2026-12-23T04:30Z",
-  "NO1": "2026-12-23T04:30Z",
+  "SE4": "2026-12-23T07:30Z",
+  "NO1": "2026-12-23T07:30Z",
   "NO2": "2026-12-23T04:30Z",
   "NO3": "2026-12-23T05:30Z",
   "NO4": "2026-12-23T05:30Z",
@@ -17,66 +17,12 @@
   "EE": "2026-12-23T04:30Z",
   "LV": "2026-12-23T03:30Z",
   "LT": "2026-12-23T06:30Z",
-  "DE": "2026-12-23T03:30Z",
+  "DE": "2026-12-23T07:30Z",
   "PL": "2026-12-23T04:30Z",
-  "NL": "2026-12-23T03:30Z"
+  "NL": "2026-12-23T07:30Z"
  },
  "zoner": {
-  "DK2": [
-   {
-    "namn": "Avedoerevaerket",
-    "typ": "planerat",
-    "start": "2026-12-14T06:00Z",
-    "slut": "2026-12-23T14:00Z",
-    "nominell_mw": 565.0,
-    "tillganglig_mw": 268.0,
-    "orsak": "Condenser maintenance",
-    "kraftslag": "biobransle"
-   },
-   {
-    "namn": "Amagervaerket",
-    "typ": "oplanerat",
-    "start": "2026-10-23T13:00Z",
-    "slut": "2027-06-13T22:00Z",
-    "nominell_mw": 149.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-    "kraftslag": "kol"
-   }
-  ],
   "LV": [],
-  "LT": [
-   {
-    "namn": "Lietuvos elektrine",
-    "typ": "planerat",
-    "start": "2026-10-22T22:00Z",
-    "slut": "2026-12-23T22:59Z",
-    "nominell_mw": 445.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Technical maintenance.",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Lietuvos elektrine",
-    "typ": "planerat",
-    "start": "2025-08-11T05:00Z",
-    "slut": "2027-02-07T22:59Z",
-    "nominell_mw": 300.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance.",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "KruonioHAE",
-    "typ": "planerat",
-    "start": "2026-05-26T05:00Z",
-    "slut": "2027-04-02T21:59Z",
-    "nominell_mw": 225.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance",
-    "kraftslag": "pumpkraft"
-   }
-  ],
   "DE": [
    {
     "namn": "KW Lippendorf",
@@ -102,7 +48,7 @@
     "namn": "KW Schwarze Pumpe",
     "typ": "planerat",
     "start": "2026-12-17T11:30Z",
-    "slut": "2026-12-27T23:00Z",
+    "slut": "2026-12-27T11:00Z",
     "nominell_mw": 755.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -117,6 +63,26 @@
     "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "brunkol"
+   },
+   {
+    "namn": "Irsching",
+    "typ": "planerat",
+    "start": "2026-12-24T07:00Z",
+    "slut": "2026-12-30T23:00Z",
+    "nominell_mw": 576.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Kraftwerk Rostock",
+    "typ": "planerat",
+    "start": "2026-12-23T06:30Z",
+    "slut": "2026-12-24T23:00Z",
+    "nominell_mw": 514.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "kol"
    },
    {
     "namn": "KW Jänschwalde",
@@ -209,16 +175,6 @@
     "kraftslag": "kol"
    },
    {
-    "namn": "KW Boxberg",
-    "typ": "planerat",
-    "start": "2026-12-17T12:00Z",
-    "slut": "2026-12-23T07:00Z",
-    "nominell_mw": 500.0,
-    "tillganglig_mw": 174.0,
-    "orsak": null,
-    "kraftslag": "brunkol"
-   },
-   {
     "namn": "HKW Mitte",
     "typ": "planerat",
     "start": "2026-11-01T09:00Z",
@@ -257,16 +213,6 @@
     "tillganglig_mw": 211.0,
     "orsak": null,
     "kraftslag": "brunkol"
-   },
-   {
-    "namn": "HKW Reuter West",
-    "typ": "planerat",
-    "start": "2026-12-07T23:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 282.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "kol"
    },
    {
     "namn": "HKW Reuter West",
@@ -316,6 +262,16 @@
     "nominell_mw": 404.8,
     "tillganglig_mw": 178.4,
     "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "HKW Reuter West",
+    "typ": "planerat",
+    "start": "2026-12-23T06:00Z",
+    "slut": "2026-12-31T23:00Z",
+    "nominell_mw": 282.0,
+    "tillganglig_mw": 70.0,
+    "orsak": "Other",
     "kraftslag": "kol"
    },
    {
@@ -389,14 +345,14 @@
     "kraftslag": "pumpkraft"
    },
    {
-    "namn": "PSW Geesthacht",
+    "namn": "Sued GuD1",
     "typ": "planerat",
-    "start": "2026-12-22T21:00Z",
-    "slut": "2026-12-23T05:00Z",
-    "nominell_mw": 120.0,
+    "start": "2026-12-24T07:00Z",
+    "slut": "2026-12-24T19:00Z",
+    "nominell_mw": 157.2,
     "tillganglig_mw": 0.0,
     "orsak": null,
-    "kraftslag": "pumpkraft"
+    "kraftslag": "gas"
    },
    {
     "namn": "PSW Geesthacht",
@@ -449,31 +405,21 @@
     "kraftslag": "pumpkraft"
    },
    {
+    "namn": "Kraftwerk Lausward",
+    "typ": "oplanerat",
+    "start": "2026-12-23T07:30Z",
+    "slut": "2026-12-23T15:30Z",
+    "nominell_mw": 100.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
     "namn": "RUHRORT-KW",
     "typ": "oplanerat",
     "start": "2026-12-23T01:30Z",
     "slut": "2026-12-23T23:00Z",
     "nominell_mw": 95.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "kolgas"
-   },
-   {
-    "namn": "Bergkamen",
-    "typ": "planerat",
-    "start": "2025-09-17T22:00Z",
-    "slut": "2026-12-31T23:00Z",
-    "nominell_mw": 717.0,
-    "tillganglig_mw": 640.0,
-    "orsak": null,
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "HAMBORN-KW",
-    "typ": "oplanerat",
-    "start": "2026-12-23T01:00Z",
-    "slut": "2026-12-23T23:00Z",
-    "nominell_mw": 60.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "kolgas"
@@ -494,7 +440,7 @@
     "namn": "Hemweg",
     "typ": "oplanerat",
     "start": "2026-12-22T12:15Z",
-    "slut": "2026-12-23T07:00Z",
+    "slut": "2026-12-23T07:45Z",
     "nominell_mw": 440.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -571,16 +517,6 @@
     "kraftslag": "vind_hav"
    },
    {
-    "namn": "RoCa",
-    "typ": "planerat",
-    "start": "2026-12-22T23:00Z",
-    "slut": "2026-12-23T05:30Z",
-    "nominell_mw": 220.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
     "namn": "NAM Schoonebeek",
     "typ": "planerat",
     "start": "2024-12-31T23:00Z",
@@ -599,51 +535,6 @@
     "tillganglig_mw": 332.0,
     "orsak": null,
     "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust Zuid",
-    "typ": "planerat",
-    "start": "2026-12-23T07:30Z",
-    "slut": "2026-12-23T15:30Z",
-    "nominell_mw": 1420.0,
-    "tillganglig_mw": 1409.0,
-    "orsak": null,
-    "kraftslag": "vind_hav"
-   }
-  ],
-  "SE2": [],
-  "SE1": [
-   {
-    "namn": "Djupdal",
-    "typ": "oplanerat",
-    "start": "2026-12-21T19:00Z",
-    "slut": "2026-12-23T15:00Z",
-    "nominell_mw": 380.0,
-    "tillganglig_mw": 248.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by ",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Kallamossen",
-    "typ": "oplanerat",
-    "start": "2026-12-22T01:50Z",
-    "slut": "2026-12-23T15:00Z",
-    "nominell_mw": 374.0,
-    "tillganglig_mw": 292.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
-    "kraftslag": "vind_land"
-   }
-  ],
-  "SE3": [
-   {
-    "namn": "Ringhals 3",
-    "typ": "planerat",
-    "start": "2026-05-04T03:00Z",
-    "slut": "2026-12-28T22:59Z",
-    "nominell_mw": 1081.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Delayed startup after yearly maintenance.",
-    "kraftslag": "karnkraft"
    }
   ],
   "SE4": [
@@ -668,6 +559,41 @@
     "tillganglig_mw": 0.0,
     "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
     "kraftslag": "stromkraft"
+   }
+  ],
+  "SE1": [
+   {
+    "namn": "Djupdal",
+    "typ": "oplanerat",
+    "start": "2026-12-21T19:00Z",
+    "slut": "2026-12-23T15:00Z",
+    "nominell_mw": 380.0,
+    "tillganglig_mw": 248.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by ",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Kallamossen",
+    "typ": "oplanerat",
+    "start": "2026-12-22T01:50Z",
+    "slut": "2026-12-23T15:00Z",
+    "nominell_mw": 374.0,
+    "tillganglig_mw": 292.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "SE2": [],
+  "SE3": [
+   {
+    "namn": "Ringhals 3",
+    "typ": "planerat",
+    "start": "2026-05-04T03:00Z",
+    "slut": "2026-12-28T22:59Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
    }
   ],
   "NO2": [
@@ -769,6 +695,28 @@
     "kraftslag": "kol"
    }
   ],
+  "DK2": [
+   {
+    "namn": "Avedoerevaerket",
+    "typ": "planerat",
+    "start": "2026-12-14T06:00Z",
+    "slut": "2026-12-23T14:00Z",
+    "nominell_mw": 565.0,
+    "tillganglig_mw": 268.0,
+    "orsak": "Condenser maintenance",
+    "kraftslag": "biobransle"
+   },
+   {
+    "namn": "Amagervaerket",
+    "typ": "oplanerat",
+    "start": "2026-10-23T13:00Z",
+    "slut": "2027-06-13T22:00Z",
+    "nominell_mw": 149.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
+    "kraftslag": "kol"
+   }
+  ],
   "FI": [
    {
     "namn": "Olkiluoto 2",
@@ -782,6 +730,38 @@
    }
   ],
   "EE": [],
+  "LT": [
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2026-10-22T22:00Z",
+    "slut": "2026-12-23T22:59Z",
+    "nominell_mw": 445.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Technical maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2025-08-11T05:00Z",
+    "slut": "2027-02-07T22:59Z",
+    "nominell_mw": 300.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "KruonioHAE",
+    "typ": "planerat",
+    "start": "2026-05-26T05:00Z",
+    "slut": "2027-04-02T21:59Z",
+    "nominell_mw": 225.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance",
+    "kraftslag": "pumpkraft"
+   }
+  ],
   "PL": [
    {
     "namn": "Opole",
