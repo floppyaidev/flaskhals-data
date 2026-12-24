@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T16:59Z",
+ "uppdaterad": "2026-12-24T17:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2213,6 +2213,17 @@
      "produktion_mw": 147
     },
     {
+     "namn": "Roedsand 2",
+     "kraftslag": "vind_hav",
+     "mw": 207,
+     "tillganglig_mw": 207,
+     "status": "begransad",
+     "slut": "2026-12-24T18:00Z",
+     "typ": "planerat",
+     "orsak": "Test",
+     "produktion_mw": 139
+    },
+    {
      "namn": "Avedoerevaerket",
      "kraftslag": "biobransle",
      "mw": 815,
@@ -2241,14 +2252,6 @@
      "mw": 604,
      "tillganglig_mw": 604,
      "status": "drift"
-    },
-    {
-     "namn": "Roedsand 2",
-     "kraftslag": "vind_hav",
-     "mw": 207,
-     "tillganglig_mw": 207,
-     "status": "drift",
-     "produktion_mw": 139
     },
     {
      "namn": "Roedsand 1",
