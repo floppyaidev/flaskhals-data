@@ -81,7 +81,7 @@ def fetch(code, start, end, doc="A75", proc="A16"):
     }
     url = API + "?" + urllib.parse.urlencode(params)
     try:
-        with urllib.request.urlopen(url, timeout=60) as r:
+        with urllib.request.urlopen(url, timeout=30) as r:
             return r.read()
     except urllib.error.HTTPError as e:
         if e.code == 429:
@@ -244,7 +244,7 @@ def parse_avbrott(body, stats, psr_keep=("B14",)):
 # Reaktorerna i zonerna (namn som i ENTSO-E:s avbrottsmeddelanden, ungefärlig nettoeffekt i MW).
 # Produktion per reaktor (A73) publiceras först dagar i efterhand, så statusen bygger på avbrotten.
 REAKTORER = {
-    "SE3": [("Forsmark block 1", 984), ("Forsmark block 2", 1120), ("Forsmark block 3", 1167),
+    "SE3": [("Forsmark block 1", 1100), ("Forsmark block 2", 1120), ("Forsmark block 3", 1167),
             ("Oskarshamn 3", 1400), ("Ringhals 3", 1074), ("Ringhals 4", 1130)],
     "FI": [("Loviisa 1", 507), ("Loviisa 2", 507), ("Olkiluoto 1", 890), ("Olkiluoto 2", 890), ("Olkiluoto 3", 1600)],
     "NL": [("Borssele", 485)],
@@ -822,69 +822,90 @@ def energinet_serier(zone, start, end):
 
 
 def main():
+    """Produktion per zon först (det appen och sidan visar), sedan kärnkraft och kapacitet.
+    Ett fel i en zon stoppar aldrig de andra, och jobbet slutar i tid så att det hinner spara."""
     t_start = time.time()
+    SLUT = 600  # sekunder; jobbet stoppas efter 14 min och måste hinna committa
+    kvar = lambda: SLUT - (time.time() - t_start)
     now = datetime.now(timezone.utc).replace(second=0, microsecond=0)
     now = now - timedelta(minutes=now.minute % 15)
     start = now - timedelta(hours=HOURS_BACK)
     end = now
 
-    try:
-        uppdatera_kapacitet()
-    except RateLimit:
-        print("429 vid kapacitet, försöker nästa körning")
-    try:
-        uppdatera_karnkraft(now)
-    except RateLimit:
-        print("429 vid kärnkraft, försöker nästa körning")
-    except Exception as e:
-        print(f"kärnkraft: fel {e!r}")
     for zone, code in ZONES.items():
+        if kvar() < 60:
+            print(f"{zone}: tiden räcker inte, tar resten nästa körning")
+            break
         try:
             body = fetch(code, start, end)
+            try:
+                data = parse(body)
+            except ET.ParseError:
+                print(f"{zone}: svaret är inte XML: {body[:300]!r}")
+                time.sleep(2)
+                continue
+
+            if "ack" in data and zone.startswith("DK"):
+                try:
+                    ser = energinet_serier(zone, start, end + timedelta(minutes=15))
+                    if ser:
+                        data = {"serier": ser}
+                        print(f"{zone}: ENTSO-E saknar data, använder Energinet")
+                except Exception as e:
+                    print(f"{zone}: Energinet fel {e!r}")
+            if "ack" in data:
+                print(f"{zone}: inget data ännu {data['ack']}")
+                time.sleep(2)
+                continue
+
+            try:
+                prognos = hamta_serier(code, start, end + timedelta(hours=1), "A69", "A01")  # vind- och solprognos
+            except RateLimit:
+                raise
+            except Exception as e:
+                print(f"{zone}: prognos fel {e!r}")
+                prognos = {}
+            time.sleep(1)
+            payload = {
+                "zon": zone,
+                "uppdaterad": iso(datetime.now(timezone.utc)),
+                "fönster": [iso(start), iso(end)],
+                "serier": data["serier"],
+                "prognos": prognos,
+            }
+            tmp = OUT / f"{zone}.json.tmp"
+            tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+            tmp.replace(OUT / f"{zone}.json")
+            try:
+                spara_historik(zone, data["serier"])
+            except Exception as e:
+                print(f"{zone}: historik fel {e!r}")
+            antal = sum(len(s) for s in data["serier"].values())
+            print(f"{zone}: sparade {antal} värden")
         except RateLimit:
             print("429: för många anrop, avbryter. Försök igen om ca 10 minuter.")
             break
         except Exception as e:
-            print(f"{zone}: nätverksfel: {e}")
-            time.sleep(2)
-            continue
-
-        try:
-            data = parse(body)
-        except ET.ParseError:
-            print(f"{zone}: svaret är inte XML: {body[:300]!r}")
-            time.sleep(2)
-            continue
-
-        if "ack" in data and zone.startswith("DK"):
-            try:
-                ser = energinet_serier(zone, start, end + timedelta(minutes=15))
-                if ser:
-                    data = {"serier": ser}
-                    print(f"{zone}: ENTSO-E saknar data, använder Energinet")
-            except Exception as e:
-                print(f"{zone}: Energinet fel {e!r}")
-        if "ack" in data:
-            print(f"{zone}: inget data ännu {data['ack']}")
-            time.sleep(2)
-            continue
-
-        prognos = hamta_serier(code, start, end + timedelta(hours=1), "A69", "A01")  # vind- och solprognos
-        time.sleep(1)
-        payload = {
-            "zon": zone,
-            "uppdaterad": iso(datetime.now(timezone.utc)),
-            "fönster": [iso(start), iso(end)],
-            "serier": data["serier"],
-            "prognos": prognos,
-        }
-        tmp = OUT / f"{zone}.json.tmp"
-        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-        tmp.replace(OUT / f"{zone}.json")
-        spara_historik(zone, data["serier"])
-        antal = sum(len(s) for s in data["serier"].values())
-        print(f"{zone}: sparade {antal} värden")
+            print(f"{zone}: fel {e!r}, hoppar över zonen")
         time.sleep(2)
+
+    if kvar() > 150:
+        try:
+            uppdatera_karnkraft(now)
+        except RateLimit:
+            print("429 vid kärnkraft, försöker nästa körning")
+        except Exception as e:
+            print(f"kärnkraft: fel {e!r}")
+    else:
+        print("kärnkraft: för lite tid kvar, tar det nästa körning")
+    if kvar() > 150:
+        try:
+            uppdatera_kapacitet()
+        except RateLimit:
+            print("429 vid kapacitet, försöker nästa körning")
+        except Exception as e:
+            print(f"kapacitet: fel {e!r}")
+    print(f"klart på {int(time.time() - t_start)} s")
 
 
 def main_extra():
