@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T02:59Z",
+ "uppdaterad": "2026-12-24T03:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3075,16 +3075,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-24T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3101,16 +3091,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-24T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3254,6 +3234,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3321,6 +3308,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -4029,6 +4023,27 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-24T04:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-24T04:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 782
+    },
+    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4040,13 +4055,6 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4266,14 +4274,6 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 782
     },
     {
      "namn": "Blachownia",
