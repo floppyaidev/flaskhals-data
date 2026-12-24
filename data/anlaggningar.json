@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-17T13:18Z",
+ "uppdaterad": "2026-12-24T13:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": [
@@ -404,6 +404,16 @@
     "namn": "Hammarforsen",
     "kraftslag": "stromkraft",
     "mw": 80
+   },
+   {
+    "namn": "Fjällberg Vindkraftspark",
+    "kraftslag": "vind_land",
+    "mw": 70
+   },
+   {
+    "namn": "Vinliden Vindkraftspark",
+    "kraftslag": "vind_land",
+    "mw": 70
    }
   ],
   "SE3": [
@@ -430,7 +440,7 @@
    {
     "namn": "Forsmark block 1",
     "kraftslag": "karnkraft",
-    "mw": 1100
+    "mw": 1103
    },
    {
     "namn": "Ringhals 3",
@@ -531,6 +541,11 @@
     "namn": "Hultsfred",
     "kraftslag": "sol",
     "mw": 91
+   },
+   {
+    "namn": "Rödene Vindkraftspark",
+    "kraftslag": "vind_land",
+    "mw": 86
    },
    {
     "namn": "Kronoberget",
