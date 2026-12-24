@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T06:59Z",
+ "uppdaterad": "2026-12-24T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2259,16 +2259,6 @@
    "produktion_tid": "2026-12-19T05:15Z",
    "verk": [
     {
-     "namn": "Pjelax Windfarm",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-24T07:00Z",
-     "typ": "oplanerat",
-     "orsak": "Weather conditions is causing icing on wind park."
-    },
-    {
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
@@ -2348,6 +2338,13 @@
      "tillganglig_mw": 383,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Pjelax Windfarm",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
     },
     {
      "namn": "Suomenoja",
@@ -2915,6 +2912,16 @@
      "orsak": null
     },
     {
+     "namn": "Irsching",
+     "kraftslag": "gas",
+     "mw": 1422,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-30T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
@@ -3010,9 +3017,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2026-12-24T19:00Z",
      "typ": "planerat",
-     "orsak": "External Factors"
+     "orsak": null
     },
     {
      "namn": "Gersteinwerk",
@@ -3113,13 +3120,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Irsching",
-     "kraftslag": "gas",
-     "mw": 1422,
-     "tillganglig_mw": 1422,
-     "status": "drift"
     },
     {
      "namn": "Vianden",
