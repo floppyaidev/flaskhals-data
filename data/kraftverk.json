@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T16:14Z",
+ "uppdaterad": "2026-12-24T16:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3080,16 +3080,6 @@
      "orsak": null
     },
     {
-     "namn": "Datteln",
-     "kraftslag": "kol",
-     "mw": 1052,
-     "tillganglig_mw": 180.0,
-     "status": "begransad",
-     "slut": "2026-12-24T16:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3144,6 +3134,13 @@
      "kraftslag": "pumpkraft",
      "mw": 1294,
      "tillganglig_mw": 1294,
+     "status": "drift"
+    },
+    {
+     "namn": "Datteln",
+     "kraftslag": "kol",
+     "mw": 1052,
+     "tillganglig_mw": 1052,
      "status": "drift"
     },
     {
