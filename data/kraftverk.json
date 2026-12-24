@@ -1,20 +1,10 @@
 {
- "uppdaterad": "2026-12-24T08:59Z",
+ "uppdaterad": "2026-12-24T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 248.0,
-     "status": "begransad",
-     "slut": "2026-12-24T09:00Z",
-     "typ": "oplanerat",
-     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate. Due to forecast uncertainty, the actual unavailability may deviate by "
-    },
     {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
@@ -57,6 +47,13 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
+    },
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 380,
+     "status": "drift"
     },
     {
      "namn": "Kallamossen",
@@ -2652,7 +2649,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-22T23:45Z",
+   "produktion_tid": "2026-12-23T23:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2660,7 +2657,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 146
+     "produktion_mw": 22
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2668,7 +2665,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 166
+     "produktion_mw": 126
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
