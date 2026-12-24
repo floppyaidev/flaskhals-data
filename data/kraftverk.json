@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T18:29Z",
+ "uppdaterad": "2026-12-24T18:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3133,6 +3133,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Vianden",
      "kraftslag": "pumpkraft",
      "mw": 1294,
@@ -3585,13 +3595,6 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
      "status": "drift"
     },
     {

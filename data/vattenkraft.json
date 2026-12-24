@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T18:29Z",
+ "uppdaterad": "2026-12-24T18:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -298,7 +298,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 6422.0,
+     "tillganglig_mw": 6312.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -333,6 +333,13 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-27T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Erzhausen",
+       "tillganglig_mw": 110.0,
+       "nominell_mw": 220,
+       "slut": "2026-12-31T23:00Z",
        "orsak": null
       }
      ],
