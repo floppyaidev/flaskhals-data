@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T16:29Z",
+ "uppdaterad": "2026-12-24T16:48Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 7,
@@ -9,7 +9,7 @@
   "EE": 0,
   "LV": 1,
   "LT": 2,
-  "NL": 2,
+  "NL": 1,
   "PL": 0
  },
  "land_tid": {
@@ -21,7 +21,7 @@
   "LV": "2026-12-24T15:59Z",
   "LT": "2026-12-24T16:14Z",
   "PL": "2026-12-24T16:14Z",
-  "NL": "2026-12-24T13:34Z"
+  "NL": "2026-12-24T16:48Z"
  },
  "zoner": {
   "SE3": {
@@ -1177,140 +1177,140 @@
    ]
   },
   "NL": {
-   "lag_dagar": 2,
-   "data_tid": "2026-12-22T22:45Z",
+   "lag_dagar": 1,
+   "data_tid": "2026-12-23T22:00Z",
    "enheter": [
-    {
-     "namn": "ENECOGEN-U10",
-     "kraftslag": "gas",
-     "mw": 898,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "NLROTTETH__1",
-     "kraftslag": "kol",
-     "mw": 716,
-     "t": "2026-12-22T22:00Z"
-    },
     {
      "namn": "Borssele 30",
      "kraftslag": "karnkraft",
      "mw": 484,
-     "t": "2026-12-22T22:00Z"
+     "t": "2026-12-23T22:00Z"
     },
     {
      "namn": "FLEVO 5",
      "kraftslag": "gas",
-     "mw": 461,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Unit 10",
-     "kraftslag": "gas",
-     "mw": 456,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Unit 20",
-     "kraftslag": "gas",
-     "mw": 453,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "FLEVO 4",
-     "kraftslag": "gas",
-     "mw": 433,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Maasstroom Energie",
-     "kraftslag": "gas",
-     "mw": 418,
-     "t": "2026-12-22T22:45Z"
-    },
-    {
-     "namn": "Eems 6",
-     "kraftslag": "gas",
-     "mw": 364,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Eems 5",
-     "kraftslag": "gas",
-     "mw": 362,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Eems 4",
-     "kraftslag": "gas",
-     "mw": 360,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Eems 7",
-     "kraftslag": "gas",
-     "mw": 357,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Lage Weide 6",
-     "kraftslag": "gas",
-     "mw": 220,
-     "t": "2026-12-22T22:00Z"
-    },
-    {
-     "namn": "Pergen 1",
-     "kraftslag": "gas",
-     "mw": 68,
-     "t": "2026-12-22T22:00Z"
+     "mw": 102,
+     "t": "2026-12-23T22:00Z"
     },
     {
      "namn": "Pergen 2",
      "kraftslag": "gas",
-     "mw": 67,
-     "t": "2026-12-22T22:00Z"
+     "mw": 70,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Eems 7",
+     "kraftslag": "gas",
+     "mw": 3,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Eems 4",
+     "kraftslag": "gas",
+     "mw": 3,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Eems 6",
+     "kraftslag": "gas",
+     "mw": 2,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Eems 5",
+     "kraftslag": "gas",
+     "mw": 2,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Eems 3",
+     "kraftslag": "gas",
+     "mw": 1,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Lage Weide 6",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T20:00Z"
     },
     {
      "namn": "Merwedekanaal 12",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T00:00Z"
+     "t": "2026-12-23T00:00Z"
     },
     {
      "namn": "NAM Schoonebeek",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T00:00Z"
+     "t": "2026-12-23T00:00Z"
     },
     {
-     "namn": "Eems 3",
+     "namn": "Unit 10",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T00:00Z"
+     "t": "2026-12-23T03:00Z"
+    },
+    {
+     "namn": "Unit 20",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T11:00Z"
+    },
+    {
+     "namn": "ENECOGEN-U10",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T11:00Z"
+    },
+    {
+     "namn": "FLEVO 4",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T14:00Z"
+    },
+    {
+     "namn": "NLROTTETH__1",
+     "kraftslag": "kol",
+     "mw": 0,
+     "t": "2026-12-23T22:00Z"
+    },
+    {
+     "namn": "Pergen 1",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T09:00Z"
     },
     {
      "namn": "Eems 20",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T00:00Z"
+     "t": "2026-12-23T00:00Z"
+    },
+    {
+     "namn": "Maasstroom Energie",
+     "kraftslag": "gas",
+     "mw": 0,
+     "t": "2026-12-23T01:30Z"
     },
     {
      "namn": "REC-B",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T03:00Z"
+     "t": "2026-12-23T00:00Z"
     },
     {
      "namn": "REC-X",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T05:00Z"
+     "t": "2026-12-23T00:00Z"
     },
     {
      "namn": "Delesto 2",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T00:00Z"
+     "t": "2026-12-23T00:00Z"
     }
    ]
   },
