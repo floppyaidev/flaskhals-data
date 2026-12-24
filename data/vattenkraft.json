@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T20:48Z",
+ "uppdaterad": "2026-12-24T21:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -117,7 +117,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-19T17:45Z",
+   "produktion_tid": "2026-12-19T21:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -133,13 +133,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 238,
+     "produktion_mw": 242,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-19T17:45Z",
+   "produktion_tid": "2026-12-19T21:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -162,7 +162,7 @@
        "orsak": "High storage temperature"
       }
      ],
-     "produktion_mw": 921,
+     "produktion_mw": 624,
      "med_produktion": 15
     }
    ]
@@ -182,7 +182,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-19T17:45Z",
+   "produktion_tid": "2026-12-19T21:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -205,13 +205,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 661,
+     "produktion_mw": 567,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-19T17:45Z",
+   "produktion_tid": "2026-12-19T21:00Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -227,13 +227,13 @@
        "orsak": "Reconstruction of control systems."
       }
      ],
-     "produktion_mw": 833,
+     "produktion_mw": 482,
      "med_produktion": 10
     }
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-19T17:45Z",
+   "produktion_tid": "2026-12-19T21:00Z",
    "alvar": [
     {
      "alv": "Kemijoki",
@@ -298,7 +298,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 6312.0,
+     "tillganglig_mw": 6192.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -340,6 +340,13 @@
        "tillganglig_mw": 110.0,
        "nominell_mw": 220,
        "slut": "2026-12-31T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Geesthacht",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 120,
+       "slut": "2026-12-25T05:00Z",
        "orsak": null
       }
      ],
