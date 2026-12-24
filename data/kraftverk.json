@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T17:59Z",
+ "uppdaterad": "2026-12-24T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2213,17 +2213,6 @@
      "produktion_mw": 148
     },
     {
-     "namn": "Roedsand 2",
-     "kraftslag": "vind_hav",
-     "mw": 207,
-     "tillganglig_mw": 207,
-     "status": "begransad",
-     "slut": "2026-12-24T18:00Z",
-     "typ": "planerat",
-     "orsak": "Test",
-     "produktion_mw": 193
-    },
-    {
      "namn": "Avedoerevaerket",
      "kraftslag": "biobransle",
      "mw": 815,
@@ -2252,6 +2241,14 @@
      "mw": 604,
      "tillganglig_mw": 604,
      "status": "drift"
+    },
+    {
+     "namn": "Roedsand 2",
+     "kraftslag": "vind_hav",
+     "mw": 207,
+     "tillganglig_mw": 207,
+     "status": "drift",
+     "produktion_mw": 193
     },
     {
      "namn": "Roedsand 1",
@@ -2676,7 +2673,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-24T14:45Z",
+   "produktion_tid": "2026-12-24T17:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2684,7 +2681,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 20
+     "produktion_mw": 19
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2692,7 +2689,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 155
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
