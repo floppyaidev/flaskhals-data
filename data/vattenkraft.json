@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-25T16:29Z",
+ "uppdaterad": "2026-12-25T16:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -91,8 +91,16 @@
      "alv": "Dalälven",
      "verk": 2,
      "nominell_mw": 450,
-     "tillganglig_mw": 450,
-     "avbrott": [],
+     "tillganglig_mw": 120,
+     "avbrott": [
+      {
+       "namn": "Trängslet",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 330,
+       "slut": "2026-12-28T11:00Z",
+       "orsak": "Technical faliure."
+      }
+     ],
      "produktion_mw": 184,
      "med_produktion": 1
     },
@@ -298,7 +306,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 6312.0,
+     "tillganglig_mw": 6422.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -333,13 +341,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-27T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Erzhausen",
-       "tillganglig_mw": 110.0,
-       "nominell_mw": 220,
-       "slut": "2026-12-31T23:00Z",
        "orsak": null
       }
      ],
