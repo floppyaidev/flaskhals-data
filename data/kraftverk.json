@@ -1,10 +1,20 @@
 {
- "uppdaterad": "2026-12-25T07:29Z",
+ "uppdaterad": "2026-12-25T07:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 287.0,
+     "status": "begransad",
+     "slut": "2026-12-25T16:00Z",
+     "typ": "oplanerat",
+     "orsak": "Weather conditions are causing icing on the windfarm, leading to reduced availability. The duration of the event remains highly uncertain, and both available ca"
+    },
     {
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
@@ -47,13 +57,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 288
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
     },
     {
      "namn": "Kallamossen",
@@ -2766,7 +2769,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-24T05:00Z",
+   "produktion_tid": "2026-12-23T23:45Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3028,6 +3031,16 @@
      "slut": "2026-12-29T17:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
     },
     {
      "namn": "Gersteinwerk",
@@ -3295,13 +3308,6 @@
      "kraftslag": "vind_hav",
      "mw": 450,
      "tillganglig_mw": 450,
-     "status": "drift"
-    },
-    {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
      "status": "drift"
     },
     {
@@ -4608,8 +4614,11 @@
      "namn": "Hollandse Kust Zuid",
      "kraftslag": "vind_hav",
      "mw": 1420,
-     "tillganglig_mw": 1420,
-     "status": "drift"
+     "tillganglig_mw": 1409.0,
+     "status": "begransad",
+     "slut": "2026-12-25T15:30Z",
+     "typ": "planerat",
+     "orsak": null
     },
     {
      "namn": "Claus",
