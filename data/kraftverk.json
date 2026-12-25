@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-25T02:59Z",
+ "uppdaterad": "2026-12-25T03:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -961,7 +961,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-20T00:00Z",
+   "produktion_tid": "2026-12-20T03:00Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -1043,7 +1043,7 @@
      "mw": 100,
      "tillganglig_mw": 100,
      "status": "drift",
-     "produktion_mw": 87
+     "produktion_mw": 91
     },
     {
      "namn": "Solberg2",
@@ -1105,7 +1105,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-20T00:00Z",
+   "produktion_tid": "2026-12-20T03:00Z",
    "verk": [
     {
      "namn": "Tonstad",
@@ -1116,7 +1116,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 139
+     "produktion_mw": 80
     },
     {
      "namn": "Holen",
@@ -1127,7 +1127,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 59
+     "produktion_mw": 47
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1153,7 +1153,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 6
+     "produktion_mw": 0
     },
     {
      "namn": "Brokke",
@@ -1245,7 +1245,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 171
+     "produktion_mw": 192
     },
     {
      "namn": "Duge",
@@ -1381,7 +1381,7 @@
      "mw": 113,
      "tillganglig_mw": 113,
      "status": "drift",
-     "produktion_mw": 20
+     "produktion_mw": 15
     },
     {
      "namn": "Egersund Vindkrv",
@@ -1664,7 +1664,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-20T00:00Z",
+   "produktion_tid": "2026-12-20T03:00Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1675,7 +1675,7 @@
      "slut": "2027-01-25T23:00Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 388
+     "produktion_mw": 381
     },
     {
      "namn": "Kobbelv",
@@ -1715,7 +1715,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 92
+     "produktion_mw": 75
     },
     {
      "namn": "Melkøya",
@@ -1848,7 +1848,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-20T00:00Z",
+   "produktion_tid": "2026-12-20T03:00Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1859,7 +1859,7 @@
      "slut": "2027-04-19T13:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 211
+     "produktion_mw": 223
     },
     {
      "namn": "Sy Sima",
@@ -1881,7 +1881,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 22
+     "produktion_mw": 15
     },
     {
      "namn": "Evanger",
@@ -1889,7 +1889,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 44
+     "produktion_mw": 45
     },
     {
      "namn": "Jostedal",
@@ -1941,7 +1941,7 @@
      "mw": 214,
      "tillganglig_mw": 214,
      "status": "drift",
-     "produktion_mw": 47
+     "produktion_mw": 99
     },
     {
      "namn": "Borgund",
@@ -3103,16 +3103,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-25T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3129,16 +3119,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-25T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3265,6 +3245,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3339,6 +3326,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
