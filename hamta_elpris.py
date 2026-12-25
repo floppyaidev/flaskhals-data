@@ -832,6 +832,18 @@ def main():
     start = now - timedelta(hours=HOURS_BACK)
     end = now
 
+    # Kärnkraften först (den hoppar själv över om den hämtades för under en timme sedan),
+    # men högst 150 sekunder så att produktionen alltid hinner med
+    global EXTRA_DEADLINE
+    EXTRA_DEADLINE = t_start + 150
+    try:
+        uppdatera_karnkraft(now)
+    except RateLimit:
+        print("429 vid kärnkraft, försöker nästa körning")
+    except Exception as e:
+        print(f"kärnkraft: fel eller tiden slut {e!r}, försöker nästa körning")
+    EXTRA_DEADLINE = None
+
     for zone, code in ZONES.items():
         if kvar() < 60:
             print(f"{zone}: tiden räcker inte, tar resten nästa körning")
@@ -889,15 +901,6 @@ def main():
             print(f"{zone}: fel {e!r}, hoppar över zonen")
         time.sleep(2)
 
-    if kvar() > 150:
-        try:
-            uppdatera_karnkraft(now)
-        except RateLimit:
-            print("429 vid kärnkraft, försöker nästa körning")
-        except Exception as e:
-            print(f"kärnkraft: fel {e!r}")
-    else:
-        print("kärnkraft: för lite tid kvar, tar det nästa körning")
     if kvar() > 150:
         try:
             uppdatera_kapacitet()
