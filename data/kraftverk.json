@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-25T03:29Z",
+ "uppdaterad": "2026-12-25T03:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4576,17 +4576,6 @@
      "orsak": null
     },
     {
-     "namn": "FLEVO 4",
-     "kraftslag": "gas",
-     "mw": 443,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-25T04:30Z",
-     "typ": "oplanerat",
-     "orsak": null,
-     "produktion_mw": 424
-    },
-    {
      "namn": "Hemweg",
      "kraftslag": "gas",
      "mw": 440,
@@ -4712,6 +4701,14 @@
      "mw": 455,
      "tillganglig_mw": 455,
      "status": "drift"
+    },
+    {
+     "namn": "FLEVO 4",
+     "kraftslag": "gas",
+     "mw": 443,
+     "tillganglig_mw": 443,
+     "status": "drift",
+     "produktion_mw": 424
     },
     {
      "namn": "Sloe Centrale 20",
