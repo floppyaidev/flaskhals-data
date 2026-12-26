@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T09:29Z",
+ "uppdaterad": "2026-12-26T09:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2066,6 +2066,17 @@
    "produktion_tid": "2026-12-25T07:00Z",
    "verk": [
     {
+     "namn": "Studstrupvaerket",
+     "kraftslag": "kol",
+     "mw": 730,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Boiler leakage.",
+     "produktion_mw": 130
+    },
+    {
      "namn": "Nordjyllandsvaerket",
      "kraftslag": "kol",
      "mw": 412,
@@ -2093,14 +2104,6 @@
      "mw": 1000,
      "tillganglig_mw": 1000,
      "status": "drift"
-    },
-    {
-     "namn": "Studstrupvaerket",
-     "kraftslag": "kol",
-     "mw": 730,
-     "tillganglig_mw": 730,
-     "status": "drift",
-     "produktion_mw": 130
     },
     {
      "namn": "Fynsvaerket",
