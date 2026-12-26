@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-25T23:59Z",
+ "uppdaterad": "2026-12-26T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2996,6 +2996,16 @@
      "orsak": "External Factors"
     },
     {
+     "namn": "Walsum",
+     "kraftslag": "kol",
+     "mw": 725,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-27T15:00Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Huckingen (HKM)",
      "kraftslag": "kolgas",
      "mw": 600,
@@ -3092,16 +3102,6 @@
      "tillganglig_mw": 227.5,
      "status": "begransad",
      "slut": "2026-12-27T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "Walsum",
-     "kraftslag": "kol",
-     "mw": 725,
-     "tillganglig_mw": 35.0,
-     "status": "begransad",
-     "slut": "2026-12-26T00:00Z",
      "typ": "oplanerat",
      "orsak": null
     },
