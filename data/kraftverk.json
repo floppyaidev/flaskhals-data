@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T20:30Z",
+ "uppdaterad": "2026-12-26T20:50Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2725,7 +2725,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-24T19:00Z",
+   "produktion_tid": "2026-12-25T20:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -2772,7 +2772,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-25T17:30Z",
+   "produktion_tid": "2026-12-25T21:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3880,7 +3880,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-26T16:30Z",
+   "produktion_tid": "2026-12-26T20:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3891,7 +3891,7 @@
      "slut": "2026-12-26T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 1793
+     "produktion_mw": 1722
     },
     {
      "namn": "Opole",
@@ -3902,7 +3902,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 581
+     "produktion_mw": 579
     },
     {
      "namn": "Kozienice 2",
@@ -3913,7 +3913,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 970
+     "produktion_mw": 754
     },
     {
      "namn": "Turów",
@@ -3924,7 +3924,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 948
+     "produktion_mw": 632
     },
     {
      "namn": "Połaniec",
@@ -3935,7 +3935,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 410
+     "produktion_mw": 405
     },
     {
      "namn": "Jaworzno 3",
@@ -3946,7 +3946,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 185
+     "produktion_mw": 152
     },
     {
      "namn": "Łaziska 3",
@@ -3957,7 +3957,7 @@
      "slut": "2026-12-27T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 143
+     "produktion_mw": 154
     },
     {
      "namn": "Rybnik",
@@ -3968,7 +3968,7 @@
      "slut": "2026-12-28T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 124
+     "produktion_mw": 123
     },
     {
      "namn": "Ostrołęka B",
@@ -3989,8 +3989,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 121
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "Pątnów 2",
@@ -4038,7 +4037,7 @@
      "mw": 1674,
      "tillganglig_mw": 1674,
      "status": "drift",
-     "produktion_mw": 789
+     "produktion_mw": 662
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4074,7 +4073,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 344
+     "produktion_mw": 271
     },
     {
      "namn": "EC Siekierki",
@@ -4110,7 +4109,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 333
+     "produktion_mw": 231
     },
     {
      "namn": "Kraków Łęg",
@@ -4176,7 +4175,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 172
+     "produktion_mw": 120
     },
     {
      "namn": "Wrocław",
@@ -4191,7 +4190,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 84
+     "produktion_mw": 80
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4220,7 +4219,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 147
+     "produktion_mw": 148
     },
     {
      "namn": "Mondi Świecie",
@@ -4249,7 +4248,7 @@
      "mw": 171,
      "tillganglig_mw": 171,
      "status": "drift",
-     "produktion_mw": 157
+     "produktion_mw": 152
     },
     {
      "namn": "Żydowo",
@@ -4285,7 +4284,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 735
+     "produktion_mw": 834
     },
     {
      "namn": "Blachownia",
@@ -4511,7 +4510,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 461
+     "produktion_mw": 297
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
