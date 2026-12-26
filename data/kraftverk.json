@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T12:31Z",
+ "uppdaterad": "2026-12-26T12:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2783,7 +2783,7 @@
      "mw": 1045,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-26T22:59Z",
+     "slut": "2026-12-27T22:59Z",
      "typ": "oplanerat",
      "orsak": "Failure"
     },
@@ -3029,16 +3029,6 @@
      "orsak": null
     },
     {
-     "namn": "Kraftwerk Rostock",
-     "kraftslag": "kol",
-     "mw": 514,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-26T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "GKB Mittelsbueren",
      "kraftslag": "gas",
      "mw": 450,
@@ -3137,6 +3127,16 @@
      "slut": "2026-12-29T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
     },
     {
      "namn": "Vianden",
@@ -3262,6 +3262,13 @@
      "kraftslag": "gas",
      "mw": 562,
      "tillganglig_mw": 562,
+     "status": "drift"
+    },
+    {
+     "namn": "Kraftwerk Rostock",
+     "kraftslag": "kol",
+     "mw": 514,
+     "tillganglig_mw": 514,
      "status": "drift"
     },
     {
@@ -3591,13 +3598,6 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
