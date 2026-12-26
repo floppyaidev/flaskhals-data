@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T02:29Z",
+ "uppdaterad": "2026-12-26T02:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3046,6 +3046,16 @@
      "orsak": null
     },
     {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-26T11:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3066,13 +3076,13 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-26T07:00Z",
-     "typ": "planerat",
+     "slut": "2026-12-26T23:00Z",
+     "typ": "oplanerat",
      "orsak": null
     },
     {
@@ -3144,16 +3154,6 @@
      "slut": "2026-12-26T03:00Z",
      "typ": "planerat",
      "orsak": null
-    },
-    {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 150.0,
-     "status": "begransad",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
     },
     {
      "namn": "Vianden",
@@ -3310,13 +3310,6 @@
      "status": "drift"
     },
     {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
-     "status": "drift"
-    },
-    {
      "namn": "Knapsack 2",
      "kraftslag": "gas",
      "mw": 426,
@@ -3429,13 +3422,6 @@
      "status": "drift"
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
-     "status": "drift"
-    },
-    {
      "namn": "PSW Hohenwarte II",
      "kraftslag": "pumpkraft",
      "mw": 320,
@@ -3475,6 +3461,13 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Lichterfelde",
+     "kraftslag": "gas",
+     "mw": 300,
+     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
@@ -3809,6 +3802,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
