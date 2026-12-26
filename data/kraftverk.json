@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T17:31Z",
+ "uppdaterad": "2026-12-26T17:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2679,16 +2679,6 @@
    "produktion_tid": "2026-12-26T16:45Z",
    "verk": [
     {
-     "namn": "Auvere kondensatsioonielektrijaam",
-     "kraftslag": "oljeskiffer",
-     "mw": 270,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T23:00Z",
-     "typ": "planerat",
-     "orsak": "Required maintenance of the induced draft fan of the boiler"
-    },
-    {
      "namn": "Eesti Elektrijaam",
      "kraftslag": "oljeskiffer",
      "mw": 1369,
@@ -2703,6 +2693,13 @@
      "tillganglig_mw": 472,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Auvere kondensatsioonielektrijaam",
+     "kraftslag": "oljeskiffer",
+     "mw": 270,
+     "tillganglig_mw": 270,
+     "status": "drift"
     },
     {
      "namn": "IRU Elektrijaam",
@@ -4526,7 +4523,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-24T22:00Z",
+   "produktion_tid": "2026-12-25T22:00Z",
    "verk": [
     {
      "namn": "Eemshaven",
@@ -4659,7 +4656,7 @@
      "mw": 731,
      "tillganglig_mw": 731,
      "status": "drift",
-     "produktion_mw": 619
+     "produktion_mw": 167
     },
     {
      "namn": "Diemen",
@@ -4688,7 +4685,7 @@
      "mw": 485,
      "tillganglig_mw": 485,
      "status": "drift",
-     "produktion_mw": 475
+     "produktion_mw": 477
     },
     {
      "namn": "FLEVO 5",
@@ -4696,7 +4693,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 131
+     "produktion_mw": 125
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4868,7 +4865,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 68
+     "produktion_mw": 89
     },
     {
      "namn": "Prinses Alexia Windpark",
