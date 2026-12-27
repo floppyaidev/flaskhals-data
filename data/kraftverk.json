@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T23:49Z",
+ "uppdaterad": "2026-12-27T00:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2772,7 +2772,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-25T21:00Z",
+   "produktion_tid": "2026-12-26T00:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3877,7 +3877,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-26T20:00Z",
+   "produktion_tid": "2026-12-26T22:45Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3888,7 +3888,7 @@
      "slut": "2027-01-03T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1722
+     "produktion_mw": 1009
     },
     {
      "namn": "Opole",
@@ -3899,7 +3899,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 579
+     "produktion_mw": 592
     },
     {
      "namn": "Kozienice 2",
@@ -3910,7 +3910,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 754
+     "produktion_mw": 584
     },
     {
      "namn": "Turów",
@@ -3921,7 +3921,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 632
+     "produktion_mw": 493
     },
     {
      "namn": "Połaniec",
@@ -3932,7 +3932,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 405
+     "produktion_mw": 407
     },
     {
      "namn": "Jaworzno 3",
@@ -3943,7 +3943,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 152
+     "produktion_mw": 151
     },
     {
      "namn": "Łaziska 3",
@@ -3976,7 +3976,7 @@
      "slut": "2027-01-01T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 130
+     "produktion_mw": 131
     },
     {
      "namn": "Porąbka Żar",
@@ -4006,7 +4006,8 @@
      "status": "still",
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
-     "orsak": "Medium-term planned overhaul"
+     "orsak": "Medium-term planned overhaul",
+     "produktion_mw": 0
     },
     {
      "namn": "Siersza",
@@ -4034,7 +4035,7 @@
      "mw": 1674,
      "tillganglig_mw": 1674,
      "status": "drift",
-     "produktion_mw": 662
+     "produktion_mw": 668
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4070,7 +4071,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 271
+     "produktion_mw": 274
     },
     {
      "namn": "EC Siekierki",
@@ -4106,7 +4107,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 231
+     "produktion_mw": 227
     },
     {
      "namn": "Kraków Łęg",
@@ -4172,7 +4173,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 120
+     "produktion_mw": 109
     },
     {
      "namn": "Wrocław",
@@ -4187,7 +4188,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 80
+     "produktion_mw": 66
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4216,7 +4217,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 147
     },
     {
      "namn": "Mondi Świecie",
@@ -4245,7 +4246,7 @@
      "mw": 171,
      "tillganglig_mw": 171,
      "status": "drift",
-     "produktion_mw": 152
+     "produktion_mw": 142
     },
     {
      "namn": "Żydowo",
@@ -4281,7 +4282,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 834
+     "produktion_mw": 590
     },
     {
      "namn": "Blachownia",
@@ -4507,7 +4508,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 297
+     "produktion_mw": 323
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
