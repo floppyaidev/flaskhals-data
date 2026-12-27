@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T19:29Z",
+ "uppdaterad": "2026-12-27T19:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3056,6 +3056,16 @@
      "orsak": null
     },
     {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
+     "mw": 120,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T13:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3790,13 +3800,6 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
-     "mw": 120,
-     "tillganglig_mw": 120,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
