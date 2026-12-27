@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T06:59Z",
+ "uppdaterad": "2026-12-27T07:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4608,17 +4608,20 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 435.0,
+     "status": "begransad",
+     "slut": "2026-12-30T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Hollandse Kust Zuid",
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
-     "status": "drift"
-    },
-    {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
