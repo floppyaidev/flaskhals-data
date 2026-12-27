@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T17:59Z",
+ "uppdaterad": "2026-12-27T18:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2676,7 +2676,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-27T14:45Z",
+   "produktion_tid": "2026-12-27T17:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2684,7 +2684,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 21
+     "produktion_mw": 20
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2916,16 +2916,6 @@
      "orsak": null
     },
     {
-     "namn": "KW Schwarze Pumpe",
-     "kraftslag": "brunkol",
-     "mw": 1510,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-27T18:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -3124,6 +3114,13 @@
      "slut": "2026-12-29T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "KW Schwarze Pumpe",
+     "kraftslag": "brunkol",
+     "mw": 1510,
+     "tillganglig_mw": 1510,
+     "status": "drift"
     },
     {
      "namn": "Vianden",
