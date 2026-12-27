@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T06:30Z",
+ "uppdaterad": "2026-12-27T06:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3036,6 +3036,16 @@
      "orsak": null
     },
     {
+     "namn": "GuD Ludwigshafen Mitte",
+     "kraftslag": "gas",
+     "mw": 412,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T15:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3114,6 +3124,16 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
+    },
+    {
+     "namn": "HKW Lichterfelde",
+     "kraftslag": "gas",
+     "mw": 300,
+     "tillganglig_mw": 150.0,
+     "status": "begransad",
+     "slut": "2026-12-29T23:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Vianden",
@@ -3305,13 +3325,6 @@
      "status": "drift"
     },
     {
-     "namn": "GuD Ludwigshafen Mitte",
-     "kraftslag": "gas",
-     "mw": 412,
-     "tillganglig_mw": 412,
-     "status": "drift"
-    },
-    {
      "namn": "GKM AG Amprion",
      "kraftslag": "kol",
      "mw": 405,
@@ -3449,13 +3462,6 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
