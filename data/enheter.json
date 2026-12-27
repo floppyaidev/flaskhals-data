@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T23:48Z",
+ "uppdaterad": "2026-12-27T23:59Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 7,
@@ -16,7 +16,7 @@
   "SE": "2026-12-27T22:14Z",
   "NO": "2026-12-27T22:59Z",
   "DK": "2026-12-27T23:14Z",
-  "FI": "2026-12-27T20:59Z",
+  "FI": "2026-12-27T23:59Z",
   "EE": "2026-12-27T21:14Z",
   "LV": "2026-12-27T21:59Z",
   "LT": "2026-12-27T22:00Z",
@@ -854,109 +854,103 @@
   },
   "FI": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-22T20:45Z",
+   "data_tid": "2026-12-22T23:45Z",
    "enheter": [
     {
      "namn": "Olkiluoto 3 B3",
      "kraftslag": "karnkraft",
-     "mw": 1483,
-     "t": "2026-12-22T20:45Z"
+     "mw": 1516,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Olkiluoto 1 B1",
      "kraftslag": "karnkraft",
-     "mw": 893,
-     "t": "2026-12-22T20:45Z"
+     "mw": 894,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Olkiluoto 2 B2",
      "kraftslag": "karnkraft",
      "mw": 741,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Loviisa 2 G21",
      "kraftslag": "karnkraft",
      "mw": 258,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:30Z"
     },
     {
      "namn": "Loviisa 2 G22",
      "kraftslag": "karnkraft",
      "mw": 257,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Loviisa 1 G11",
      "kraftslag": "karnkraft",
      "mw": 252,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Loviisa 1 G12",
      "kraftslag": "karnkraft",
      "mw": 250,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Äänekoski G1",
      "kraftslag": "biobransle",
-     "mw": 151,
-     "t": "2026-12-22T20:45Z"
+     "mw": 147,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Metsä Fibre Kemi G1",
      "kraftslag": "biobransle",
-     "mw": 143,
-     "t": "2026-12-22T20:45Z"
-    },
-    {
-     "namn": "Naantali B4",
-     "kraftslag": "biobransle",
-     "mw": 137,
-     "t": "2026-12-22T20:45Z"
-    },
-    {
-     "namn": "Alholmens B2",
-     "kraftslag": "torv",
-     "mw": 103,
-     "t": "2026-12-22T20:45Z"
+     "mw": 145,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Raahen Voima",
      "kraftslag": "ovrigt",
-     "mw": 93,
-     "t": "2026-12-22T20:45Z"
+     "mw": 96,
+     "t": "2026-12-22T23:45Z"
+    },
+    {
+     "namn": "Naantali B4",
+     "kraftslag": "biobransle",
+     "mw": 94,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Keljonlahti B1",
      "kraftslag": "torv",
-     "mw": 80,
-     "t": "2026-12-22T20:45Z"
-    },
-    {
-     "namn": "Toppila B2",
-     "kraftslag": "torv",
-     "mw": 53,
-     "t": "2026-12-22T20:45Z"
+     "mw": 45,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Seinäjoki B1",
      "kraftslag": "torv",
-     "mw": 45,
-     "t": "2026-12-22T20:45Z"
+     "mw": 43,
+     "t": "2026-12-22T23:45Z"
+    },
+    {
+     "namn": "Toppila B2",
+     "kraftslag": "torv",
+     "mw": 42,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Kaukaan Voima G10",
      "kraftslag": "biobransle",
-     "mw": 27,
-     "t": "2026-12-22T20:45Z"
+     "mw": 24,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Kymijärvi B1",
      "kraftslag": "kol",
-     "mw": 6,
-     "t": "2026-12-22T20:45Z"
+     "mw": 5,
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Meri-Pori B1",
@@ -968,7 +962,7 @@
      "namn": "Vuosaari VuB6",
      "kraftslag": "gas",
      "mw": 1,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
     },
     {
      "namn": "Forssa GT1",
@@ -1028,7 +1022,13 @@
      "namn": "Vuosaari VuB5",
      "kraftslag": "gas",
      "mw": 0,
-     "t": "2026-12-22T20:45Z"
+     "t": "2026-12-22T23:45Z"
+    },
+    {
+     "namn": "Alholmens B2",
+     "kraftslag": "torv",
+     "mw": 0,
+     "t": "2026-12-22T21:15Z"
     }
    ]
   },
