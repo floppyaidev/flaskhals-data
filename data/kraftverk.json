@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T00:14Z",
+ "uppdaterad": "2026-12-27T00:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3106,16 +3106,6 @@
      "orsak": null
     },
     {
-     "namn": "Merkur Offshore GmbH",
-     "kraftslag": "vind_hav",
-     "mw": 396,
-     "tillganglig_mw": 271.0,
-     "status": "begransad",
-     "slut": "2026-12-27T00:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Lichterfelde",
      "kraftslag": "gas",
      "mw": 300,
@@ -3347,6 +3337,13 @@
      "kraftslag": "gas",
      "mw": 400,
      "tillganglig_mw": 400,
+     "status": "drift"
+    },
+    {
+     "namn": "Merkur Offshore GmbH",
+     "kraftslag": "vind_hav",
+     "mw": 396,
+     "tillganglig_mw": 396,
      "status": "drift"
     },
     {
