@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-27T01:29Z",
+ "uppdaterad": "2026-12-27T01:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3126,16 +3126,6 @@
      "orsak": null
     },
     {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 150.0,
-     "status": "begransad",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Vianden",
      "kraftslag": "pumpkraft",
      "mw": 1294,
@@ -3462,6 +3452,13 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Lichterfelde",
+     "kraftslag": "gas",
+     "mw": 300,
+     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
