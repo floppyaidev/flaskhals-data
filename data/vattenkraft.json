@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T12:29Z",
+ "uppdaterad": "2026-12-28T12:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -217,7 +217,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5574.0,
+     "tillganglig_mw": 5682,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -225,13 +225,6 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
-      },
-      {
-       "namn": "Borgund",
-       "tillganglig_mw": 105.0,
-       "nominell_mw": 213,
-       "slut": "2026-12-28T14:00Z",
-       "orsak": "Checking the oil level on the generator bearing and change the carbon brushes"
       }
      ],
      "produktion_mw": 762,
