@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T15:59Z",
+ "uppdaterad": "2026-12-28T16:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -860,17 +860,6 @@
    "produktion_tid": "2026-12-14T22:00Z",
    "verk": [
     {
-     "namn": "Karlshamn",
-     "kraftslag": "olja",
-     "mw": 670,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T16:00Z",
-     "typ": "planerat",
-     "orsak": "Maintenance in fluegassystem",
-     "produktion_mw": 4
-    },
-    {
      "namn": "Öresundsverket CHP",
      "kraftslag": "gas",
      "mw": 450,
@@ -880,6 +869,14 @@
      "typ": "planerat",
      "orsak": "Outage",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Karlshamn",
+     "kraftslag": "olja",
+     "mw": 670,
+     "tillganglig_mw": 670,
+     "status": "drift",
+     "produktion_mw": 4
     },
     {
      "namn": "Gasturbiner Halmstad",
