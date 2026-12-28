@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T20:14Z",
+ "uppdaterad": "2026-12-28T20:29Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2061,7 +2061,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-27T17:00Z",
+   "produktion_tid": "2026-12-27T20:00Z",
    "verk": [
     {
      "namn": "Studstrupvaerket",
@@ -2094,7 +2094,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 5
+     "produktion_mw": 4
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2139,7 +2139,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 193
+     "produktion_mw": 195
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2187,7 +2187,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 134
+     "produktion_mw": 147
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2200,7 +2200,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-27T17:00Z",
+   "produktion_tid": "2026-12-27T20:00Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2211,7 +2211,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 149
+     "produktion_mw": 72
     },
     {
      "namn": "Avedoerevaerket",
@@ -2219,7 +2219,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 217
+     "produktion_mw": 156
     },
     {
      "namn": "Asnaesvaerket",
@@ -2249,7 +2249,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 178
+     "produktion_mw": 187
     },
     {
      "namn": "Roedsand 1",
@@ -2257,7 +2257,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 144
+     "produktion_mw": 138
     },
     {
      "namn": "Solar Park Lidsø",
@@ -4589,22 +4589,22 @@
      "produktion_mw": 0
     },
     {
-     "namn": "BESS Maxima",
-     "kraftslag": "ovrigt",
-     "mw": 35,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T20:15Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Claus",
      "kraftslag": "gas",
      "mw": 1304,
      "tillganglig_mw": 435.0,
      "status": "begransad",
      "slut": "2026-12-30T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "BESS Maxima",
+     "kraftslag": "ovrigt",
+     "mw": 35,
+     "tillganglig_mw": 31.5,
+     "status": "begransad",
+     "slut": "2026-12-28T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
