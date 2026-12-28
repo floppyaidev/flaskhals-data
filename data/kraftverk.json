@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T09:59Z",
+ "uppdaterad": "2026-12-28T10:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2211,17 +2211,6 @@
    "produktion_tid": "2026-12-27T08:00Z",
    "verk": [
     {
-     "namn": "Avedoerevaerket",
-     "kraftslag": "biobransle",
-     "mw": 815,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T10:15Z",
-     "typ": "oplanerat",
-     "orsak": "Boiler trip",
-     "produktion_mw": 155
-    },
-    {
      "namn": "Amagervaerket",
      "kraftslag": "kol",
      "mw": 479,
@@ -2231,6 +2220,14 @@
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
      "produktion_mw": 49
+    },
+    {
+     "namn": "Avedoerevaerket",
+     "kraftslag": "biobransle",
+     "mw": 815,
+     "tillganglig_mw": 815,
+     "status": "drift",
+     "produktion_mw": 155
     },
     {
      "namn": "Asnaesvaerket",
