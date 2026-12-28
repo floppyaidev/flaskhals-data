@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T07:33Z",
+ "uppdaterad": "2026-12-28T07:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2211,6 +2211,17 @@
    "produktion_tid": "2026-12-27T04:45Z",
    "verk": [
     {
+     "namn": "Avedoerevaerket",
+     "kraftslag": "biobransle",
+     "mw": 815,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T10:15Z",
+     "typ": "oplanerat",
+     "orsak": "Boiler trip",
+     "produktion_mw": 104
+    },
+    {
      "namn": "Amagervaerket",
      "kraftslag": "kol",
      "mw": 479,
@@ -2220,14 +2231,6 @@
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
      "produktion_mw": 16
-    },
-    {
-     "namn": "Avedoerevaerket",
-     "kraftslag": "biobransle",
-     "mw": 815,
-     "tillganglig_mw": 815,
-     "status": "drift",
-     "produktion_mw": 104
     },
     {
      "namn": "Asnaesvaerket",
@@ -2292,11 +2295,11 @@
      "namn": "Olkiluoto 2",
      "kraftslag": "karnkraft",
      "mw": 890,
-     "tillganglig_mw": 735.0,
+     "tillganglig_mw": 470.0,
      "status": "begransad",
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
-     "orsak": "Generator rotor limitation",
+     "orsak": "Generator rotor limitation. Periodic tests",
      "produktion_mw": 740
     },
     {
