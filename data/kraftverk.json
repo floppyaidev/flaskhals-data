@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T06:29Z",
+ "uppdaterad": "2026-12-28T06:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,8 +9,11 @@
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
      "mw": 811,
-     "tillganglig_mw": 811,
-     "status": "drift",
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T08:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unknown",
      "alv": "Luleälven",
      "produktion_mw": 514
     },
