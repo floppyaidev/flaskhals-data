@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T03:29Z",
+ "uppdaterad": "2026-12-28T03:49Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4032,27 +4032,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 377.0,
-     "status": "begransad",
-     "slut": "2026-12-28T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "begransad",
-     "slut": "2026-12-28T03:45Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 441
-    },
-    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4072,6 +4051,13 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
+     "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4291,6 +4277,14 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "drift",
+     "produktion_mw": 441
     },
     {
      "namn": "Blachownia",
@@ -4613,22 +4607,22 @@
      "produktion_mw": 0
     },
     {
+     "namn": "BESS Maxima",
+     "kraftslag": "ovrigt",
+     "mw": 35,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T04:30Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Claus",
      "kraftslag": "gas",
      "mw": 1304,
      "tillganglig_mw": 435.0,
      "status": "begransad",
      "slut": "2026-12-30T17:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "BESS Maxima",
-     "kraftslag": "ovrigt",
-     "mw": 35,
-     "tillganglig_mw": 31.5,
-     "status": "begransad",
-     "slut": "2026-12-28T06:15Z",
      "typ": "planerat",
      "orsak": null
     },
