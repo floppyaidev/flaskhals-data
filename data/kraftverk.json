@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T01:29Z",
+ "uppdaterad": "2026-12-28T01:48Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4610,22 +4610,22 @@
      "produktion_mw": 0
     },
     {
-     "namn": "BESS Maxima",
-     "kraftslag": "ovrigt",
-     "mw": 35,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T01:45Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Claus",
      "kraftslag": "gas",
      "mw": 1304,
      "tillganglig_mw": 435.0,
      "status": "begransad",
      "slut": "2026-12-30T17:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "BESS Maxima",
+     "kraftslag": "ovrigt",
+     "mw": 35,
+     "tillganglig_mw": 31.5,
+     "status": "begransad",
+     "slut": "2026-12-28T06:15Z",
      "typ": "planerat",
      "orsak": null
     },
