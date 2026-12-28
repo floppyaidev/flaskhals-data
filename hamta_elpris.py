@@ -878,6 +878,17 @@ def main():
                 print(f"{zone}: prognos fel {e!r}")
                 prognos = {}
             time.sleep(1)
+            # ENTSO-E svarar ibland med bara ett eller några kraftslag (t.ex. bara gas för Tyskland).
+            # Behåll då den förra filen i stället för att visa en orimligt låg produktion.
+            try:
+                gammal = json.loads((OUT / f"{zone}.json").read_text(encoding="utf-8"))
+                n_gammal, n_ny = len(gammal.get("serier", {})), len(data["serier"])
+                if n_gammal >= 4 and n_ny < n_gammal / 2:
+                    print(f"{zone}: ofullständigt svar ({n_ny} av {n_gammal} kraftslag), behåller förra datan")
+                    time.sleep(1)
+                    continue
+            except (OSError, ValueError):
+                pass
             payload = {
                 "zon": zone,
                 "uppdaterad": iso(datetime.now(timezone.utc)),
