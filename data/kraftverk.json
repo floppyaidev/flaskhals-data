@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T01:59Z",
+ "uppdaterad": "2026-12-28T02:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2066,7 +2066,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-26T22:45Z",
+   "produktion_tid": "2026-12-27T01:45Z",
    "verk": [
     {
      "namn": "Studstrupvaerket",
@@ -2144,7 +2144,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 138
+     "produktion_mw": 195
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2160,7 +2160,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 73
+     "produktion_mw": 60
     },
     {
      "namn": "Solar Park Holsted",
@@ -2176,7 +2176,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 60
+     "produktion_mw": 173
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2192,7 +2192,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 148
+     "produktion_mw": 0
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2205,7 +2205,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-26T22:45Z",
+   "produktion_tid": "2026-12-27T01:45Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2216,7 +2216,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 18
+     "produktion_mw": 17
     },
     {
      "namn": "Avedoerevaerket",
@@ -2224,7 +2224,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 102
+     "produktion_mw": 108
     },
     {
      "namn": "Asnaesvaerket",
@@ -2254,7 +2254,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 126
+     "produktion_mw": 0
     },
     {
      "namn": "Roedsand 1",
@@ -2262,7 +2262,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 0
     },
     {
      "namn": "Solar Park Lidsø",
@@ -3049,6 +3049,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-28T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "PSW Geesthacht",
      "kraftslag": "pumpkraft",
      "mw": 120,
@@ -3423,13 +3433,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -4035,6 +4038,27 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-28T03:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-28T03:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 441
+    },
+    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4054,13 +4078,6 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4280,14 +4297,6 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 441
     },
     {
      "namn": "Blachownia",
