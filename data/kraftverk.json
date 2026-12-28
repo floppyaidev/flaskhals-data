@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T10:59Z",
+ "uppdaterad": "2026-12-28T11:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -651,18 +651,6 @@
      "orsak": "Delayed startup after yearly maintenance."
     },
     {
-     "namn": "Trängslet",
-     "kraftslag": "vattenkraft",
-     "mw": 330,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T11:00Z",
-     "typ": "oplanerat",
-     "orsak": "Technical faliure.",
-     "alv": "Dalälven",
-     "produktion_mw": 184
-    },
-    {
      "namn": "Oskarshamn 3",
      "kraftslag": "karnkraft",
      "mw": 1400,
@@ -705,6 +693,15 @@
      "mw": 384,
      "tillganglig_mw": 384,
      "status": "drift"
+    },
+    {
+     "namn": "Trängslet",
+     "kraftslag": "vattenkraft",
+     "mw": 330,
+     "tillganglig_mw": 330,
+     "status": "drift",
+     "alv": "Dalälven",
+     "produktion_mw": 184
     },
     {
      "namn": "Stenungsund B3",
@@ -3075,6 +3072,16 @@
      "orsak": null
     },
     {
+     "namn": "KW Schwarze Pumpe",
+     "kraftslag": "brunkol",
+     "mw": 1510,
+     "tillganglig_mw": 569.0,
+     "status": "begransad",
+     "slut": "2026-12-28T12:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3123,13 +3130,6 @@
      "slut": "2026-12-30T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "KW Schwarze Pumpe",
-     "kraftslag": "brunkol",
-     "mw": 1510,
-     "tillganglig_mw": 1510,
-     "status": "drift"
     },
     {
      "namn": "Vianden",
@@ -4578,16 +4578,6 @@
      "orsak": null
     },
     {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eems 5",
      "kraftslag": "gas",
      "mw": 360,
@@ -4714,6 +4704,13 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
