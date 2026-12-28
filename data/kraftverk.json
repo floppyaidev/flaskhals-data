@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T11:59Z",
+ "uppdaterad": "2026-12-28T12:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2679,7 +2679,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-28T08:45Z",
+   "produktion_tid": "2026-12-28T11:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2695,7 +2695,7 @@
      "mw": 472,
      "tillganglig_mw": 472,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 7
     },
     {
      "namn": "Auvere kondensatsioonielektrijaam",
@@ -3069,16 +3069,6 @@
      "orsak": null
     },
     {
-     "namn": "KW Schwarze Pumpe",
-     "kraftslag": "brunkol",
-     "mw": 1510,
-     "tillganglig_mw": 569.0,
-     "status": "begransad",
-     "slut": "2026-12-28T12:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KMW_GENERATION",
      "kraftslag": "gas",
      "mw": 870,
@@ -3127,6 +3117,13 @@
      "slut": "2026-12-30T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
+    },
+    {
+     "namn": "KW Schwarze Pumpe",
+     "kraftslag": "brunkol",
+     "mw": 1510,
+     "tillganglig_mw": 1510,
+     "status": "drift"
     },
     {
      "namn": "Vianden",
@@ -3921,9 +3918,9 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-28T12:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unplanned outage",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 619
     },
     {
