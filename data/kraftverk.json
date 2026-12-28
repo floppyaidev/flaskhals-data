@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T20:00Z",
+ "uppdaterad": "2026-12-28T20:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -959,7 +959,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-23T17:00Z",
+   "produktion_tid": "2026-12-23T20:00Z",
    "verk": [
     {
      "namn": "Vamma",
@@ -1103,7 +1103,7 @@
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-23T17:00Z",
+   "produktion_tid": "2026-12-23T20:00Z",
    "verk": [
     {
      "namn": "Tonstad",
@@ -1114,7 +1114,7 @@
      "slut": "2027-09-01T13:00Z",
      "typ": "oplanerat",
      "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-     "produktion_mw": 227
+     "produktion_mw": 0
     },
     {
      "namn": "Holen",
@@ -1125,7 +1125,7 @@
      "slut": "2027-01-15T14:00Z",
      "typ": "oplanerat",
      "orsak": "High storage temperature",
-     "produktion_mw": 113
+     "produktion_mw": 0
     },
     {
      "namn": "Tonstad Vindpark",
@@ -1151,7 +1151,7 @@
      "mw": 440,
      "tillganglig_mw": 440,
      "status": "drift",
-     "produktion_mw": 81
+     "produktion_mw": 45
     },
     {
      "namn": "Brokke",
@@ -1196,7 +1196,7 @@
      "mw": 275,
      "tillganglig_mw": 275,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 0
     },
     {
      "namn": "Blåfal.V",
@@ -1211,7 +1211,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 106
+     "produktion_mw": 2
     },
     {
      "namn": "Oksla",
@@ -1219,7 +1219,7 @@
      "mw": 220,
      "tillganglig_mw": 220,
      "status": "drift",
-     "produktion_mw": 186
+     "produktion_mw": 132
     },
     {
      "namn": "Solhom",
@@ -1243,7 +1243,7 @@
      "mw": 204,
      "tillganglig_mw": 204,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 116
     },
     {
      "namn": "Duge",
@@ -1251,7 +1251,7 @@
      "mw": 202,
      "tillganglig_mw": 202,
      "status": "drift",
-     "produktion_mw": 1
+     "produktion_mw": 90
     },
     {
      "namn": "Suldal 1",
@@ -1662,7 +1662,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-23T17:00Z",
+   "produktion_tid": "2026-12-23T20:00Z",
    "verk": [
     {
      "namn": "Rana",
@@ -1673,7 +1673,7 @@
      "slut": "2027-01-25T23:00Z",
      "typ": "planerat",
      "orsak": "Turbine rehabilitation",
-     "produktion_mw": 322
+     "produktion_mw": 262
     },
     {
      "namn": "Kobbelv",
@@ -1713,7 +1713,7 @@
      "mw": 309,
      "tillganglig_mw": 309,
      "status": "drift",
-     "produktion_mw": 65
+     "produktion_mw": 45
     },
     {
      "namn": "Melkøya",
@@ -1846,7 +1846,7 @@
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-23T17:00Z",
+   "produktion_tid": "2026-12-23T20:00Z",
    "verk": [
     {
      "namn": "Aurland1",
@@ -1857,7 +1857,7 @@
      "slut": "2027-04-19T13:00Z",
      "typ": "planerat",
      "orsak": "Reconstruction of control systems.",
-     "produktion_mw": 367
+     "produktion_mw": 64
     },
     {
      "namn": "Sy Sima",
@@ -1879,7 +1879,7 @@
      "mw": 390,
      "tillganglig_mw": 390,
      "status": "drift",
-     "produktion_mw": 29
+     "produktion_mw": 30
     },
     {
      "namn": "Evanger",
@@ -1887,7 +1887,7 @@
      "mw": 330,
      "tillganglig_mw": 330,
      "status": "drift",
-     "produktion_mw": 175
+     "produktion_mw": 105
     },
     {
      "namn": "Jostedal",
@@ -1991,7 +1991,7 @@
      "mw": 144,
      "tillganglig_mw": 144,
      "status": "drift",
-     "produktion_mw": 112
+     "produktion_mw": 1
     },
     {
      "namn": "Aurland2",
@@ -4514,7 +4514,7 @@
    ]
   },
   "NL": {
-   "produktion_tid": "2026-12-25T23:00Z",
+   "produktion_tid": "2026-12-26T23:00Z",
    "verk": [
     {
      "namn": "Eemshaven",
@@ -4687,7 +4687,7 @@
      "mw": 464,
      "tillganglig_mw": 464,
      "status": "drift",
-     "produktion_mw": 117
+     "produktion_mw": 105
     },
     {
      "namn": "TNZ150 ELSTA",
@@ -4759,7 +4759,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 3
     },
     {
      "namn": "Eems 6",
@@ -4767,7 +4767,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 1
     },
     {
      "namn": "Eems 4",
@@ -4783,7 +4783,7 @@
      "mw": 360,
      "tillganglig_mw": 360,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 1
     },
     {
      "namn": "Delesto 2",
@@ -4866,7 +4866,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 69
+     "produktion_mw": 67
     },
     {
      "namn": "Prinses Alexia Windpark",
