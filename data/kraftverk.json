@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T00:59Z",
+ "uppdaterad": "2026-12-28T01:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2775,7 +2775,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-25T23:45Z",
+   "produktion_tid": "2026-12-27T01:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3089,6 +3089,16 @@
      "orsak": null
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 267.5,
+     "status": "begransad",
+     "slut": "2026-12-28T03:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3105,6 +3115,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 178.4,
+     "status": "begransad",
+     "slut": "2026-12-28T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3238,13 +3258,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 607,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3319,13 +3332,6 @@
      "kraftslag": "gas",
      "mw": 424,
      "tillganglig_mw": 424,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -3877,7 +3883,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-26T23:45Z",
+   "produktion_tid": "2026-12-28T00:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3888,7 +3894,7 @@
      "slut": "2027-01-03T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1000
+     "produktion_mw": 941
     },
     {
      "namn": "Opole",
@@ -3899,7 +3905,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 530
+     "produktion_mw": 579
     },
     {
      "namn": "Kozienice 2",
@@ -3910,7 +3916,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 722
+     "produktion_mw": 598
     },
     {
      "namn": "Turów",
@@ -3921,7 +3927,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 492
+     "produktion_mw": 469
     },
     {
      "namn": "Połaniec",
@@ -3932,7 +3938,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 393
+     "produktion_mw": 364
     },
     {
      "namn": "Jaworzno 3",
@@ -3943,7 +3949,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 152
+     "produktion_mw": 131
     },
     {
      "namn": "Łaziska 3",
@@ -3954,7 +3960,7 @@
      "slut": "2026-12-29T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 155
+     "produktion_mw": 284
     },
     {
      "namn": "Rybnik",
@@ -3964,8 +3970,7 @@
      "status": "still",
      "slut": "2026-12-28T23:00Z",
      "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 123
+     "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
      "namn": "Ostrołęka B",
@@ -3976,7 +3981,7 @@
      "slut": "2027-01-01T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 140
+     "produktion_mw": 130
     },
     {
      "namn": "Porąbka Żar",
@@ -4035,7 +4040,7 @@
      "mw": 1674,
      "tillganglig_mw": 1674,
      "status": "drift",
-     "produktion_mw": 580
+     "produktion_mw": 741
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4071,7 +4076,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 272
+     "produktion_mw": 285
     },
     {
      "namn": "EC Siekierki",
@@ -4107,7 +4112,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 218
+     "produktion_mw": 231
     },
     {
      "namn": "Kraków Łęg",
@@ -4130,7 +4135,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 48
+     "produktion_mw": 47
     },
     {
      "namn": "Karolin 2",
@@ -4246,7 +4251,7 @@
      "mw": 171,
      "tillganglig_mw": 171,
      "status": "drift",
-     "produktion_mw": 140
+     "produktion_mw": 166
     },
     {
      "namn": "Żydowo",
@@ -4282,7 +4287,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 818
+     "produktion_mw": 441
     },
     {
      "namn": "Blachownia",
@@ -4508,7 +4513,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 298
+     "produktion_mw": 301
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
