@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T07:59Z",
+ "uppdaterad": "2026-12-28T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,11 +9,8 @@
      "namn": "Harsprånget",
      "kraftslag": "vattenkraft",
      "mw": 811,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-28T08:00Z",
-     "typ": "oplanerat",
-     "orsak": "Unknown",
+     "tillganglig_mw": 811,
+     "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 514
     },
@@ -1868,6 +1865,17 @@
      "produktion_mw": 246
     },
     {
+     "namn": "Borgund",
+     "kraftslag": "vattenkraft",
+     "mw": 213,
+     "tillganglig_mw": 105.0,
+     "status": "begransad",
+     "slut": "2026-12-28T14:00Z",
+     "typ": "planerat",
+     "orsak": "Checking the oil level on the generator bearing and change the carbon brushes",
+     "produktion_mw": 140
+    },
+    {
      "namn": "Sy Sima",
      "kraftslag": "vattenkraft",
      "mw": 630,
@@ -1948,14 +1956,6 @@
      "tillganglig_mw": 214,
      "status": "drift",
      "produktion_mw": 172
-    },
-    {
-     "namn": "Borgund",
-     "kraftslag": "vattenkraft",
-     "mw": 213,
-     "tillganglig_mw": 213,
-     "status": "drift",
-     "produktion_mw": 140
     },
     {
      "namn": "Nore 1",

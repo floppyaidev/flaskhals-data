@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-28T07:59Z",
+ "uppdaterad": "2026-12-28T08:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,16 +9,8 @@
      "alv": "Luleälven",
      "verk": 11,
      "nominell_mw": 3925,
-     "tillganglig_mw": 3114,
-     "avbrott": [
-      {
-       "namn": "Harsprånget",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 811,
-       "slut": "2026-12-28T08:00Z",
-       "orsak": "Unknown"
-      }
-     ],
+     "tillganglig_mw": 3925,
+     "avbrott": [],
      "produktion_mw": 1981,
      "med_produktion": 9
     },
@@ -233,7 +225,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 27,
      "nominell_mw": 6522,
-     "tillganglig_mw": 5682,
+     "tillganglig_mw": 5574.0,
      "avbrott": [
       {
        "namn": "Aurland1",
@@ -241,6 +233,13 @@
        "nominell_mw": 840,
        "slut": "2027-04-19T13:00Z",
        "orsak": "Reconstruction of control systems."
+      },
+      {
+       "namn": "Borgund",
+       "tillganglig_mw": 105.0,
+       "nominell_mw": 213,
+       "slut": "2026-12-28T14:00Z",
+       "orsak": "Checking the oil level on the generator bearing and change the carbon brushes"
       }
      ],
      "produktion_mw": 1099,
