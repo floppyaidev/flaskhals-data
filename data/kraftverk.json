@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T02:44Z",
+ "uppdaterad": "2026-12-29T03:01Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2278,7 +2278,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-24T00:00Z",
+   "produktion_tid": "2026-12-24T03:00Z",
    "verk": [
     {
      "namn": "Olkiluoto 2",
@@ -2297,7 +2297,7 @@
      "mw": 1600,
      "tillganglig_mw": 1600,
      "status": "drift",
-     "produktion_mw": 1505
+     "produktion_mw": 1518
     },
     {
      "namn": "Olkiluoto 1",
@@ -2321,7 +2321,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 502
+     "produktion_mw": 503
     },
     {
      "namn": "Loviisa 2",
@@ -2390,7 +2390,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 166
+     "produktion_mw": 163
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2398,7 +2398,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 165
+     "produktion_mw": 157
     },
     {
      "namn": "Tahkoluoto",
@@ -2478,7 +2478,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 46
+     "produktion_mw": 45
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2507,7 +2507,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 4
     },
     {
      "namn": "Martinlaakso",
@@ -2537,7 +2537,7 @@
      "mw": 146,
      "tillganglig_mw": 146,
      "status": "drift",
-     "produktion_mw": 80
+     "produktion_mw": 95
     },
     {
      "namn": "Haapaniemi",
@@ -2596,7 +2596,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 91
     },
     {
      "namn": "Olkiluoto kt",
@@ -2611,7 +2611,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 20
+     "produktion_mw": 21
     },
     {
      "namn": "Paskoonharju",
@@ -3074,16 +3074,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-29T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3100,16 +3090,6 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 178.4,
-     "status": "begransad",
-     "slut": "2026-12-29T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3260,6 +3240,13 @@
      "status": "drift"
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
+     "status": "drift"
+    },
+    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3341,6 +3328,13 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
@@ -4030,6 +4024,27 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
+     "namn": "Jaworzno 2 JWCD",
+     "kraftslag": "kol",
+     "mw": 834,
+     "tillganglig_mw": 377.0,
+     "status": "begransad",
+     "slut": "2026-12-29T04:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure"
+    },
+    {
+     "namn": "Jaworzno 2",
+     "kraftslag": "kol",
+     "mw": 162,
+     "tillganglig_mw": 162,
+     "status": "begransad",
+     "slut": "2026-12-29T04:45Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 420
+    },
+    {
      "namn": "Kozienice 1",
      "kraftslag": "kol",
      "mw": 1674,
@@ -4049,13 +4064,6 @@
      "kraftslag": "vind_hav",
      "mw": 1140,
      "tillganglig_mw": 1140,
-     "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2 JWCD",
-     "kraftslag": "kol",
-     "mw": 834,
-     "tillganglig_mw": 834,
      "status": "drift"
     },
     {
@@ -4275,14 +4283,6 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift"
-    },
-    {
-     "namn": "Jaworzno 2",
-     "kraftslag": "kol",
-     "mw": 162,
-     "tillganglig_mw": 162,
-     "status": "drift",
-     "produktion_mw": 420
     },
     {
      "namn": "Blachownia",
