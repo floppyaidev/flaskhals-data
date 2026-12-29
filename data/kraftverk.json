@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T10:44Z",
+ "uppdaterad": "2026-12-29T10:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3991,16 +3991,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Łagisza",
-     "kraftslag": "kol",
-     "mw": 430,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T10:45Z",
-     "typ": "planerat",
-     "orsak": "Medium-term planned overhaul"
-    },
-    {
      "namn": "Siersza",
      "kraftslag": "kol",
      "mw": 278,
@@ -4099,6 +4089,13 @@
      "tillganglig_mw": 444,
      "status": "drift",
      "produktion_mw": 303
+    },
+    {
+     "namn": "Łagisza",
+     "kraftslag": "kol",
+     "mw": 430,
+     "tillganglig_mw": 430,
+     "status": "drift"
     },
     {
      "namn": "Kraków Łęg",
