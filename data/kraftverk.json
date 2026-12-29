@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T11:45Z",
+ "uppdaterad": "2026-12-29T12:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1687,17 +1687,6 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Siso",
-     "kraftslag": "vattenkraft",
-     "mw": 180,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T12:00Z",
-     "typ": "planerat",
-     "orsak": "Oil test",
-     "produktion_mw": 99
-    },
-    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1732,6 +1721,14 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift"
+    },
+    {
+     "namn": "Siso",
+     "kraftslag": "vattenkraft",
+     "mw": 180,
+     "tillganglig_mw": 180,
+     "status": "drift",
+     "produktion_mw": 99
     },
     {
      "namn": "Øvre Røssåga",
@@ -2064,7 +2061,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-28T08:15Z",
+   "produktion_tid": "2026-12-28T11:30Z",
    "verk": [
     {
      "namn": "Studstrupvaerket",
@@ -2097,7 +2094,7 @@
      "slut": "2027-02-28T22:59Z",
      "typ": "oplanerat",
      "orsak": "Period 1: Limitation on the turbine. 21.10.26 8:35 to 21.11.26 12:00.\nPeriod 2: Turbine repair.  21.11.26 12:00 to 30.11.26 23:59. \nPeriod 3: Limitation on the ",
-     "produktion_mw": 7
+     "produktion_mw": 6
     },
     {
      "namn": "Thor Havvindmøllepark",
@@ -2134,7 +2131,7 @@
      "mw": 303,
      "tillganglig_mw": 303,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 15
     },
     {
      "namn": "Horns Rev B",
@@ -2142,7 +2139,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 195
+     "produktion_mw": 197
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2150,7 +2147,7 @@
      "mw": 200,
      "tillganglig_mw": 200,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 36
     },
     {
      "namn": "Vesterhav Nord",
@@ -2158,7 +2155,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 184
+     "produktion_mw": 66
     },
     {
      "namn": "Solar Park Holsted",
@@ -2166,7 +2163,7 @@
      "mw": 175,
      "tillganglig_mw": 175,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 12
     },
     {
      "namn": "Vesterhav Syd",
@@ -2174,7 +2171,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 174
+     "produktion_mw": 153
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2182,7 +2179,7 @@
      "mw": 165,
      "tillganglig_mw": 165,
      "status": "drift",
-     "produktion_mw": 2
+     "produktion_mw": 19
     },
     {
      "namn": "Horns Rev A",
@@ -2203,7 +2200,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-28T08:15Z",
+   "produktion_tid": "2026-12-28T11:30Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2214,7 +2211,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 16
+     "produktion_mw": 15
     },
     {
      "namn": "Avedoerevaerket",
@@ -2222,7 +2219,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 3
+     "produktion_mw": 80
     },
     {
      "namn": "Asnaesvaerket",
@@ -2252,7 +2249,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 194
+     "produktion_mw": 196
     },
     {
      "namn": "Roedsand 1",
@@ -2260,7 +2257,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 143
+     "produktion_mw": 149
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2268,7 +2265,7 @@
      "mw": 149,
      "tillganglig_mw": 149,
      "status": "drift",
-     "produktion_mw": 5
+     "produktion_mw": 35
     },
     {
      "namn": "Solar Park Vedde",
@@ -2276,7 +2273,7 @@
      "mw": 90,
      "tillganglig_mw": 90,
      "status": "drift",
-     "produktion_mw": 2
+     "produktion_mw": 18
     }
    ]
   },
@@ -3869,7 +3866,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2026-12-29T07:45Z",
+   "produktion_tid": "2026-12-29T11:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3880,7 +3877,7 @@
      "slut": "2027-01-03T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1486
+     "produktion_mw": 1855
     },
     {
      "namn": "Opole",
@@ -3891,7 +3888,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 337
+     "produktion_mw": 334
     },
     {
      "namn": "Kozienice 2",
@@ -3902,7 +3899,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 542
+     "produktion_mw": 913
     },
     {
      "namn": "Turów",
@@ -3913,7 +3910,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 721
+     "produktion_mw": 783
     },
     {
      "namn": "Połaniec",
@@ -3924,7 +3921,7 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 379
+     "produktion_mw": 376
     },
     {
      "namn": "Jaworzno 3",
@@ -3935,7 +3932,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 154
+     "produktion_mw": 152
     },
     {
      "namn": "Łaziska 3",
@@ -3946,7 +3943,7 @@
      "slut": "2026-12-29T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 285
+     "produktion_mw": 286
     },
     {
      "namn": "Rybnik",
@@ -3967,7 +3964,7 @@
      "slut": "2027-01-01T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 142
+     "produktion_mw": 133
     },
     {
      "namn": "Porąbka Żar",
@@ -3977,8 +3974,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 78
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "Pątnów 2",
@@ -4016,7 +4012,7 @@
      "mw": 1674,
      "tillganglig_mw": 1674,
      "status": "drift",
-     "produktion_mw": 751
+     "produktion_mw": 758
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4052,7 +4048,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 271
+     "produktion_mw": 274
     },
     {
      "namn": "EC Siekierki",
@@ -4088,14 +4084,15 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 303
+     "produktion_mw": 300
     },
     {
      "namn": "Łagisza",
      "kraftslag": "kol",
      "mw": 430,
      "tillganglig_mw": 430,
-     "status": "drift"
+     "status": "drift",
+     "produktion_mw": 0
     },
     {
      "namn": "Kraków Łęg",
@@ -4118,7 +4115,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 48
+     "produktion_mw": 49
     },
     {
      "namn": "Karolin 2",
@@ -4161,7 +4158,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 109
+     "produktion_mw": 120
     },
     {
      "namn": "Wrocław",
@@ -4205,7 +4202,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 168
+     "produktion_mw": 147
     },
     {
      "namn": "Mondi Świecie",
@@ -4270,7 +4267,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 469
+     "produktion_mw": 419
     },
     {
      "namn": "Blachownia",
@@ -4496,7 +4493,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 327
+     "produktion_mw": 323
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
