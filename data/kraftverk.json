@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T00:59Z",
+ "uppdaterad": "2026-12-29T01:09Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3074,6 +3074,16 @@
      "orsak": null
     },
     {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 267.5,
+     "status": "begransad",
+     "slut": "2026-12-29T03:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3090,6 +3100,16 @@
      "tillganglig_mw": 121.0,
      "status": "begransad",
      "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "GKM AG Amprion",
+     "kraftslag": "kol",
+     "mw": 405,
+     "tillganglig_mw": 178.4,
+     "status": "begransad",
+     "slut": "2026-12-29T03:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3240,13 +3260,6 @@
      "status": "drift"
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 607,
-     "status": "drift"
-    },
-    {
      "namn": "HKW Altbach/Deizisau",
      "kraftslag": "kol",
      "mw": 595,
@@ -3328,13 +3341,6 @@
      "kraftslag": "gas",
      "mw": 412,
      "tillganglig_mw": 412,
-     "status": "drift"
-    },
-    {
-     "namn": "GKM AG Amprion",
-     "kraftslag": "kol",
-     "mw": 405,
-     "tillganglig_mw": 405,
      "status": "drift"
     },
     {
