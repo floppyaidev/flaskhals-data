@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T22:59Z",
+ "uppdaterad": "2026-12-29T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3024,16 +3024,6 @@
      "orsak": null
     },
     {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Geesthacht",
      "kraftslag": "pumpkraft",
      "mw": 120,
@@ -3416,6 +3406,13 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
+     "status": "drift"
+    },
+    {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
@@ -3938,17 +3935,6 @@
      "produktion_mw": 154
     },
     {
-     "namn": "Łaziska 3",
-     "kraftslag": "kol",
-     "mw": 849,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "planerat",
-     "orsak": "Short-term planned outage",
-     "produktion_mw": 286
-    },
-    {
      "namn": "Rybnik",
      "kraftslag": "kol",
      "mw": 835,
@@ -4030,6 +4016,14 @@
      "mw": 1140,
      "tillganglig_mw": 1140,
      "status": "drift"
+    },
+    {
+     "namn": "Łaziska 3",
+     "kraftslag": "kol",
+     "mw": 849,
+     "tillganglig_mw": 849,
+     "status": "drift",
+     "produktion_mw": 286
     },
     {
      "namn": "Jaworzno 2 JWCD",
@@ -4593,20 +4587,17 @@
      "produktion_mw": 0
     },
     {
-     "namn": "Claus",
-     "kraftslag": "gas",
-     "mw": 1304,
-     "tillganglig_mw": 434.0,
-     "status": "begransad",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Hollandse Kust Zuid",
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
+     "status": "drift"
+    },
+    {
+     "namn": "Claus",
+     "kraftslag": "gas",
+     "mw": 1304,
+     "tillganglig_mw": 1304,
      "status": "drift"
     },
     {
