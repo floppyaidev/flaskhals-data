@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T07:14Z",
+ "uppdaterad": "2026-12-29T07:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2726,7 +2726,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-27T21:00Z",
+   "produktion_tid": "2026-12-28T20:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -3027,16 +3027,6 @@
      "orsak": null
     },
     {
-     "namn": "HKW Merkenich",
-     "kraftslag": "gas",
-     "mw": 185,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T22:59Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Geesthacht",
      "kraftslag": "pumpkraft",
      "mw": 120,
@@ -3102,19 +3092,9 @@
      "mw": 300,
      "tillganglig_mw": 150.0,
      "status": "begransad",
-     "slut": "2026-12-30T23:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 110.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
     },
     {
      "namn": "Neurath",
@@ -3607,6 +3587,13 @@
      "status": "drift"
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
+     "status": "drift"
+    },
+    {
      "namn": "Trianel Windpark Borkum II",
      "kraftslag": "vind_hav",
      "mw": 200,
@@ -3625,6 +3612,13 @@
      "kraftslag": "gas",
      "mw": 190,
      "tillganglig_mw": 190,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Merkenich",
+     "kraftslag": "gas",
+     "mw": 185,
+     "tillganglig_mw": 185,
      "status": "drift"
     },
     {
