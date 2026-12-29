@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T06:59Z",
+ "uppdaterad": "2026-12-29T07:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -1687,6 +1687,17 @@
      "produktion_mw": 0
     },
     {
+     "namn": "Siso",
+     "kraftslag": "vattenkraft",
+     "mw": 180,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T12:00Z",
+     "typ": "planerat",
+     "orsak": "Oil test",
+     "produktion_mw": 97
+    },
+    {
      "namn": "Svartisen",
      "kraftslag": "vattenkraft",
      "mw": 628,
@@ -1721,14 +1732,6 @@
      "mw": 248,
      "tillganglig_mw": 248,
      "status": "drift"
-    },
-    {
-     "namn": "Siso",
-     "kraftslag": "vattenkraft",
-     "mw": 180,
-     "tillganglig_mw": 180,
-     "status": "drift",
-     "produktion_mw": 97
     },
     {
      "namn": "Øvre Røssåga",
