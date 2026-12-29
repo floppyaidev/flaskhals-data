@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T12:14Z",
+ "uppdaterad": "2026-12-29T12:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2674,7 +2674,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-29T08:45Z",
+   "produktion_tid": "2026-12-29T11:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2944,16 +2944,6 @@
      "orsak": null
     },
     {
-     "namn": "KW Hamm-Uentrop",
-     "kraftslag": "gas",
-     "mw": 850,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
      "namn": "Franken I",
      "kraftslag": "gas",
      "mw": 823,
@@ -3094,6 +3084,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 110.0,
+     "status": "begransad",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
@@ -3140,6 +3140,13 @@
      "kraftslag": "gas",
      "mw": 866,
      "tillganglig_mw": 866,
+     "status": "drift"
+    },
+    {
+     "namn": "KW Hamm-Uentrop",
+     "kraftslag": "gas",
+     "mw": 850,
+     "tillganglig_mw": 850,
      "status": "drift"
     },
     {
@@ -3581,13 +3588,6 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
-     "status": "drift"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
