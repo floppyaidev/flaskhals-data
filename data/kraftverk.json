@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T18:59Z",
+ "uppdaterad": "2026-12-29T19:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4521,6 +4521,16 @@
      "orsak": null
     },
     {
+     "namn": "Maasvlakte",
+     "kraftslag": "kol",
+     "mw": 1070,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Velsen",
      "kraftslag": "gas",
      "mw": 869,
@@ -4597,13 +4607,6 @@
      "kraftslag": "vind_hav",
      "mw": 1420,
      "tillganglig_mw": 1420,
-     "status": "drift"
-    },
-    {
-     "namn": "Maasvlakte",
-     "kraftslag": "kol",
-     "mw": 1070,
-     "tillganglig_mw": 1070,
      "status": "drift"
     },
     {
