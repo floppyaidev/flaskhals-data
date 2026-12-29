@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T15:16Z",
+ "uppdaterad": "2026-12-29T15:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2674,7 +2674,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2026-12-29T11:45Z",
+   "produktion_tid": "2026-12-29T14:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2682,7 +2682,7 @@
      "mw": 1369,
      "tillganglig_mw": 1369,
      "status": "drift",
-     "produktion_mw": 22
+     "produktion_mw": 23
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2874,6 +2874,16 @@
      "orsak": null
     },
     {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T09:10Z",
+     "typ": "planerat",
+     "orsak": "Other"
+    },
+    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3014,6 +3024,16 @@
      "orsak": null
     },
     {
+     "namn": "HKW Merkenich",
+     "kraftslag": "gas",
+     "mw": 185,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T22:59Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3082,13 +3102,6 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 2011,
-     "status": "drift"
     },
     {
      "namn": "KW Schwarze Pumpe",
@@ -3599,13 +3612,6 @@
      "kraftslag": "gas",
      "mw": 190,
      "tillganglig_mw": 190,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Merkenich",
-     "kraftslag": "gas",
-     "mw": 185,
-     "tillganglig_mw": 185,
      "status": "drift"
     },
     {
