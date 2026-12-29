@@ -1,18 +1,18 @@
 {
- "uppdaterad": "2026-12-29T02:18Z",
+ "uppdaterad": "2026-12-29T02:27Z",
  "enhet": "MW",
  "zon_tid": {
   "SE1": "2026-12-29T01:00Z",
-  "SE2": "2026-12-29T02:00Z",
+  "SE2": "2026-12-29T02:15Z",
   "SE3": "2026-12-29T01:00Z",
-  "SE4": "2026-12-29T02:00Z",
+  "SE4": "2026-12-29T02:15Z",
   "NO1": "2026-12-29T01:00Z",
   "NO2": "2026-12-29T01:00Z",
-  "NO3": "2026-12-29T02:00Z",
-  "NO4": "2026-12-29T02:00Z",
-  "NO5": "2026-12-29T02:00Z",
-  "DK1": "2026-12-29T02:00Z",
-  "DK2": "2026-12-29T02:00Z",
+  "NO3": "2026-12-29T02:15Z",
+  "NO4": "2026-12-29T02:15Z",
+  "NO5": "2026-12-29T02:15Z",
+  "DK1": "2026-12-28T23:30Z",
+  "DK2": "2026-12-28T23:30Z",
   "FI": "2026-12-29T01:00Z",
   "EE": "2026-12-29T01:00Z",
   "LV": "2026-12-29T02:00Z",
@@ -90,6 +90,53 @@
     "kraftslag": "vattenkraft"
    }
   ],
+  "SE1": [],
+  "SE3": [
+   {
+    "namn": "Ringhals 3",
+    "typ": "planerat",
+    "start": "2026-05-04T03:00Z",
+    "slut": "2026-12-30T22:00Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "NO1": [
+   {
+    "namn": "Vamma",
+    "typ": "oplanerat",
+    "start": "2026-08-10T05:00Z",
+    "slut": "2027-03-20T14:00Z",
+    "nominell_mw": 105.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
+    "kraftslag": "stromkraft"
+   }
+  ],
+  "NO2": [
+   {
+    "namn": "Tonstad",
+    "typ": "oplanerat",
+    "start": "2025-04-05T09:00Z",
+    "slut": "2027-09-01T13:00Z",
+    "nominell_mw": 168.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "oplanerat",
+    "start": "2026-10-09T05:30Z",
+    "slut": "2027-01-15T14:00Z",
+    "nominell_mw": 120.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "High storage temperature",
+    "kraftslag": "vattenkraft"
+   }
+  ],
   "DK1": [
    {
     "namn": "Skaerbaekvaerket",
@@ -144,6 +191,19 @@
     "kraftslag": "kol"
    }
   ],
+  "FI": [
+   {
+    "namn": "Olkiluoto 2",
+    "typ": "planerat",
+    "start": "2026-10-15T11:15Z",
+    "slut": "2027-04-18T15:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 470.0,
+    "orsak": "Generator rotor limitation. Periodic tests",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "EE": [],
   "LV": [],
   "SE1": [],
   "SE3": [
