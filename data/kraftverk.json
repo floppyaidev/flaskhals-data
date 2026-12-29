@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T03:15Z",
+ "uppdaterad": "2026-12-29T03:36Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2874,16 +2874,6 @@
      "orsak": null
     },
     {
-     "namn": "Neurath",
-     "kraftslag": "brunkol",
-     "mw": 2011,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-29T07:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3024,6 +3014,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-29T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "HKW Merkenich",
      "kraftslag": "gas",
      "mw": 185,
@@ -3112,6 +3112,13 @@
      "slut": "2026-12-31T23:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "Neurath",
+     "kraftslag": "brunkol",
+     "mw": 2011,
+     "tillganglig_mw": 2011,
+     "status": "drift"
     },
     {
      "namn": "KW Schwarze Pumpe",
@@ -3426,13 +3433,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
