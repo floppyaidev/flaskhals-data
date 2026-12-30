@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-30T02:44Z",
+ "uppdaterad": "2026-12-30T02:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-24T23:00Z",
+   "produktion_tid": "2026-12-25T02:00Z",
    "alvar": [
     {
      "alv": "Luleälven",
@@ -11,7 +11,7 @@
      "nominell_mw": 3925,
      "tillganglig_mw": 3925,
      "avbrott": [],
-     "produktion_mw": 1784,
+     "produktion_mw": 1620,
      "med_produktion": 9
     },
     {
@@ -20,13 +20,13 @@
      "nominell_mw": 588,
      "tillganglig_mw": 588,
      "avbrott": [],
-     "produktion_mw": 285,
+     "produktion_mw": 288,
      "med_produktion": 2
     }
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-24T23:00Z",
+   "produktion_tid": "2026-12-25T02:00Z",
    "alvar": [
     {
      "alv": "Indalsälven",
@@ -43,7 +43,7 @@
      "nominell_mw": 1116,
      "tillganglig_mw": 1116,
      "avbrott": [],
-     "produktion_mw": 358,
+     "produktion_mw": 228,
      "med_produktion": 1
     },
     {
@@ -52,7 +52,7 @@
      "nominell_mw": 791,
      "tillganglig_mw": 791,
      "avbrott": [],
-     "produktion_mw": 109,
+     "produktion_mw": 0,
      "med_produktion": 1
     },
     {
@@ -85,7 +85,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-24T23:00Z",
+   "produktion_tid": "2026-12-25T02:00Z",
    "alvar": [
     {
      "alv": "Dalälven",
@@ -93,7 +93,7 @@
      "nominell_mw": 450,
      "tillganglig_mw": 450,
      "avbrott": [],
-     "produktion_mw": 63,
+     "produktion_mw": 56,
      "med_produktion": 1
     },
     {
@@ -117,7 +117,7 @@
    ]
   },
   "NO1": {
-   "produktion_tid": "2026-12-24T23:45Z",
+   "produktion_tid": "2026-12-25T02:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -133,13 +133,13 @@
        "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come."
       }
      ],
-     "produktion_mw": 232,
+     "produktion_mw": 235,
      "med_produktion": 3
     }
    ]
   },
   "NO2": {
-   "produktion_tid": "2026-12-24T23:45Z",
+   "produktion_tid": "2026-12-25T02:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -162,7 +162,7 @@
        "orsak": "High storage temperature"
       }
      ],
-     "produktion_mw": 532,
+     "produktion_mw": 572,
      "med_produktion": 15
     }
    ]
@@ -182,7 +182,7 @@
    ]
   },
   "NO4": {
-   "produktion_tid": "2026-12-24T23:45Z",
+   "produktion_tid": "2026-12-25T02:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -205,13 +205,13 @@
        "orsak": "Fix issues with generator and turbine rehabilitation"
       }
      ],
-     "produktion_mw": 398,
+     "produktion_mw": 470,
      "med_produktion": 5
     }
    ]
   },
   "NO5": {
-   "produktion_tid": "2026-12-24T23:45Z",
+   "produktion_tid": "2026-12-25T02:45Z",
    "alvar": [
     {
      "alv": "Stora vattenkraftverk",
@@ -227,7 +227,7 @@
        "orsak": "Reconstruction of control systems."
       }
      ],
-     "produktion_mw": 249,
+     "produktion_mw": 264,
      "med_produktion": 10
     }
    ]
