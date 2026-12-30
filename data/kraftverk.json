@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T23:14Z",
+ "uppdaterad": "2026-12-30T23:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2900,16 +2900,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Weisweiler",
-     "kraftslag": "brunkol",
-     "mw": 1753,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -2930,29 +2920,9 @@
      "orsak": null
     },
     {
-     "namn": "Vianden",
-     "kraftslag": "pumpkraft",
-     "mw": 1294,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "PSW Markersbach",
-     "kraftslag": "pumpkraft",
-     "mw": 960,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-31T23:00Z",
@@ -3010,26 +2980,6 @@
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Voelklingen",
-     "kraftslag": "kol",
-     "mw": 390,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3080,30 +3030,17 @@
      "orsak": null
     },
     {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 150.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
-     "namn": "PSW Erzhausen",
-     "kraftslag": "pumpkraft",
-     "mw": 220,
-     "tillganglig_mw": 110.0,
-     "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "oplanerat",
-     "orsak": null
-    },
-    {
      "namn": "Neurath",
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
+     "status": "drift"
+    },
+    {
+     "namn": "Weisweiler",
+     "kraftslag": "brunkol",
+     "mw": 1753,
+     "tillganglig_mw": 1753,
      "status": "drift"
     },
     {
@@ -3114,10 +3051,24 @@
      "status": "drift"
     },
     {
+     "namn": "Vianden",
+     "kraftslag": "pumpkraft",
+     "mw": 1294,
+     "tillganglig_mw": 1294,
+     "status": "drift"
+    },
+    {
      "namn": "Datteln",
      "kraftslag": "kol",
      "mw": 1052,
      "tillganglig_mw": 1052,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Markersbach",
+     "kraftslag": "pumpkraft",
+     "mw": 960,
+     "tillganglig_mw": 960,
      "status": "drift"
     },
     {
@@ -3359,6 +3310,13 @@
      "status": "drift"
     },
     {
+     "namn": "Voelklingen",
+     "kraftslag": "kol",
+     "mw": 390,
+     "tillganglig_mw": 390,
+     "status": "drift"
+    },
+    {
      "namn": "HAMBORN-KW",
      "kraftslag": "kolgas",
      "mw": 385,
@@ -3468,6 +3426,13 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW Lichterfelde",
+     "kraftslag": "gas",
+     "mw": 300,
+     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
@@ -3594,6 +3559,13 @@
      "kraftslag": "gas",
      "mw": 230,
      "tillganglig_mw": 230,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Erzhausen",
+     "kraftslag": "pumpkraft",
+     "mw": 220,
+     "tillganglig_mw": 220,
      "status": "drift"
     },
     {
@@ -3795,6 +3767,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"

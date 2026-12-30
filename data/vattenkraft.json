@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T23:14Z",
+ "uppdaterad": "2026-12-30T23:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -298,7 +298,7 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 4898.0,
+     "tillganglig_mw": 7382.0,
      "avbrott": [
       {
        "namn": "Vorarlberger Illwerke AG",
@@ -308,23 +308,9 @@
        "orsak": null
       },
       {
-       "namn": "Vianden",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 1294,
-       "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
        "namn": "PSW Goldisthal",
        "tillganglig_mw": 0.0,
        "nominell_mw": 1060,
-       "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Markersbach",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 960,
        "slut": "2026-12-31T23:00Z",
        "orsak": null
       },
@@ -340,20 +326,6 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Erzhausen",
-       "tillganglig_mw": 110.0,
-       "nominell_mw": 220,
-       "slut": "2026-12-31T23:00Z",
-       "orsak": null
-      },
-      {
-       "namn": "PSW Geesthacht",
-       "tillganglig_mw": 0.0,
-       "nominell_mw": 120,
-       "slut": "2026-12-31T05:00Z",
        "orsak": null
       }
      ],
