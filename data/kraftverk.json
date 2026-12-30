@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T11:14Z",
+ "uppdaterad": "2026-12-30T11:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2778,7 +2778,7 @@
      "mw": 1045,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T08:21Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "oplanerat",
      "orsak": "Failure"
     },
@@ -2879,7 +2879,7 @@
      "mw": 2011,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T09:10Z",
+     "slut": "2026-12-30T20:10Z",
      "typ": "planerat",
      "orsak": "Other"
     },
@@ -2939,7 +2939,7 @@
      "mw": 1294,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-30T21:00Z",
+     "slut": "2026-12-31T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3031,16 +3031,6 @@
      "status": "still",
      "slut": "2026-12-30T23:00Z",
      "typ": "oplanerat",
-     "orsak": null
-    },
-    {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-30T13:00Z",
-     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3792,6 +3782,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
