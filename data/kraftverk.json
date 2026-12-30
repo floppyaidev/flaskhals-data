@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T16:15Z",
+ "uppdaterad": "2026-12-30T16:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3916,6 +3916,17 @@
      "produktion_mw": 785
     },
     {
+     "namn": "Kozienice 1",
+     "kraftslag": "kol",
+     "mw": 1674,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-03T21:00Z",
+     "typ": "oplanerat",
+     "orsak": "Unplanned outage",
+     "produktion_mw": 730
+    },
+    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4010,14 +4021,6 @@
      "slut": "2026-12-30T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure"
-    },
-    {
-     "namn": "Kozienice 1",
-     "kraftslag": "kol",
-     "mw": 1674,
-     "tillganglig_mw": 1674,
-     "status": "drift",
-     "produktion_mw": 730
     },
     {
      "namn": "Elektrownia Gryfino",
