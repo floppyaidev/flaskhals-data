@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-30T20:33Z",
+ "uppdaterad": "2026-12-30T20:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-25T17:00Z",
+   "produktion_tid": "2026-12-25T20:00Z",
    "verk": [
     {
      "namn": "Harsprånget",
@@ -12,7 +12,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 255
+     "produktion_mw": 354
     },
     {
      "namn": "MarkbygdenETT",
@@ -28,7 +28,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 263
+     "produktion_mw": 274
     },
     {
      "namn": "Messaure",
@@ -37,7 +37,7 @@
      "tillganglig_mw": 428,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 252
+     "produktion_mw": 334
     },
     {
      "namn": "Porjus",
@@ -46,7 +46,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 176
+     "produktion_mw": 200
     },
     {
      "namn": "Djupdal",
@@ -78,7 +78,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 124
+     "produktion_mw": 125
     },
     {
      "namn": "Ligga",
@@ -87,7 +87,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 136
+     "produktion_mw": 134
     },
     {
      "namn": "Porsi",
@@ -96,7 +96,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 68
+     "produktion_mw": 67
     },
     {
      "namn": "Gråberget",
@@ -119,7 +119,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 74
+     "produktion_mw": 75
     },
     {
      "namn": "Seitevare",
@@ -216,7 +216,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-25T17:00Z",
+   "produktion_tid": "2026-12-25T20:00Z",
    "verk": [
     {
      "namn": "Stornorrfors",
@@ -225,7 +225,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 176
+     "produktion_mw": 151
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -638,7 +638,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-25T17:00Z",
+   "produktion_tid": "2026-12-25T20:00Z",
    "verk": [
     {
      "namn": "Ringhals 3",
@@ -663,7 +663,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1232
+     "produktion_mw": 1233
     },
     {
      "namn": "Ringhals 4",
@@ -686,7 +686,7 @@
      "mw": 1103,
      "tillganglig_mw": 1103,
      "status": "drift",
-     "produktion_mw": 1111
+     "produktion_mw": 1110
     },
     {
      "namn": "Värtaverket",
@@ -702,7 +702,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 22
+     "produktion_mw": 0
     },
     {
      "namn": "Stenungsund B3",
@@ -724,7 +724,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 39
+     "produktion_mw": 27
     },
     {
      "namn": "Storflötten och Lästerhöjden",
@@ -858,7 +858,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-25T16:00Z",
+   "produktion_tid": "2026-12-25T20:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
