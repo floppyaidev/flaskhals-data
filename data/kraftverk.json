@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-30T22:14Z",
+ "uppdaterad": "2026-12-30T22:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2302,6 +2302,16 @@
      "produktion_mw": 740
     },
     {
+     "namn": "Piiparinmäki tuulipuisto",
+     "kraftslag": "vind_land",
+     "mw": 211,
+     "tillganglig_mw": 97.0,
+     "status": "begransad",
+     "slut": "2026-12-31T09:00Z",
+     "typ": "oplanerat",
+     "orsak": "Loss of connections and control to Murronkangas substation."
+    },
+    {
      "namn": "Olkiluoto 3",
      "kraftslag": "karnkraft",
      "mw": 1600,
@@ -2429,13 +2439,6 @@
      "kraftslag": "vind_land",
      "mw": 221,
      "tillganglig_mw": 221,
-     "status": "drift"
-    },
-    {
-     "namn": "Piiparinmäki tuulipuisto",
-     "kraftslag": "vind_land",
-     "mw": 211,
-     "tillganglig_mw": 211,
      "status": "drift"
     },
     {
