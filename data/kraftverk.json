@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T15:16Z",
+ "uppdaterad": "2026-12-31T15:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2897,16 +2897,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "Weisweiler",
-     "kraftslag": "brunkol",
-     "mw": 1753,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -2930,6 +2920,16 @@
      "namn": "PSW Goldisthal",
      "kraftslag": "pumpkraft",
      "mw": 1060,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "Rheinhafen-Dampfkraftwerk Karlsruhe",
+     "kraftslag": "kol",
+     "mw": 842,
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2026-12-31T23:00Z",
@@ -2987,16 +2987,6 @@
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Voelklingen",
-     "kraftslag": "kol",
-     "mw": 390,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Vorarlberger Illwerke AG",
      "kraftslag": "pumpkraft",
      "mw": 2142,
@@ -3051,6 +3041,13 @@
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
+     "status": "drift"
+    },
+    {
+     "namn": "Weisweiler",
+     "kraftslag": "brunkol",
+     "mw": 1753,
+     "tillganglig_mw": 1753,
      "status": "drift"
     },
     {
@@ -3114,13 +3111,6 @@
      "kraftslag": "gas",
      "mw": 845,
      "tillganglig_mw": 845,
-     "status": "drift"
-    },
-    {
-     "namn": "Rheinhafen-Dampfkraftwerk Karlsruhe",
-     "kraftslag": "kol",
-     "mw": 842,
-     "tillganglig_mw": 842,
      "status": "drift"
     },
     {
@@ -3317,6 +3307,13 @@
      "kraftslag": "vind_hav",
      "mw": 396,
      "tillganglig_mw": 396,
+     "status": "drift"
+    },
+    {
+     "namn": "Voelklingen",
+     "kraftslag": "kol",
+     "mw": 390,
+     "tillganglig_mw": 390,
      "status": "drift"
     },
     {
