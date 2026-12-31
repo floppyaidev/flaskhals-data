@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T08:14Z",
+ "uppdaterad": "2026-12-31T08:34Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2897,6 +2897,16 @@
      "orsak": "Other"
     },
     {
+     "namn": "Weisweiler",
+     "kraftslag": "brunkol",
+     "mw": 1753,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2026-12-31T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -3041,13 +3051,6 @@
      "kraftslag": "brunkol",
      "mw": 2011,
      "tillganglig_mw": 2011,
-     "status": "drift"
-    },
-    {
-     "namn": "Weisweiler",
-     "kraftslag": "brunkol",
-     "mw": 1753,
-     "tillganglig_mw": 1753,
      "status": "drift"
     },
     {
