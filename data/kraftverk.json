@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T22:59Z",
+ "uppdaterad": "2026-12-31T23:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2857,32 +2857,12 @@
    "produktion_tid": null,
    "verk": [
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-05-07T20:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2892,19 +2872,9 @@
      "mw": 1782,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-02T17:00Z",
      "typ": "planerat",
      "orsak": "Other"
-    },
-    {
-     "namn": "KW Jänschwalde",
-     "kraftslag": "brunkol",
-     "mw": 1500,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": null
     },
     {
      "namn": "Irsching",
@@ -2912,7 +2882,7 @@
      "mw": 1422,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-03T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2922,7 +2892,7 @@
      "mw": 1060,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-29T15:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2932,7 +2902,7 @@
      "mw": 842,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-02T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2942,7 +2912,7 @@
      "mw": 823,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-06T20:45Z",
      "typ": "planerat",
      "orsak": "External Factors"
     },
@@ -2952,7 +2922,7 @@
      "mw": 600,
      "tillganglig_mw": 3.0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-31T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
     },
@@ -2962,7 +2932,7 @@
      "mw": 564,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-15T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -2972,7 +2942,7 @@
      "mw": 450,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-08T22:30Z",
      "typ": "oplanerat",
      "orsak": null
     },
@@ -2982,17 +2952,27 @@
      "mw": 405,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "External Factors; Other"
     },
     {
-     "namn": "Vorarlberger Illwerke AG",
-     "kraftslag": "pumpkraft",
-     "mw": 2142,
-     "tillganglig_mw": 1846.0,
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 150.0,
      "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-01T03:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
+     "namn": "KW Jänschwalde",
+     "kraftslag": "brunkol",
+     "mw": 1500,
+     "tillganglig_mw": 230.0,
+     "status": "begransad",
+     "slut": "2027-01-06T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3012,7 +2992,7 @@
      "mw": 870,
      "tillganglig_mw": 227.5,
      "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-10T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -3022,19 +3002,33 @@
      "mw": 455,
      "tillganglig_mw": 227.5,
      "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-10T23:00Z",
      "typ": "planerat",
      "orsak": null
     },
     {
-     "namn": "HKW Mitte",
+     "namn": "HKW Lichterfelde",
      "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 121.0,
+     "mw": 300,
+     "tillganglig_mw": 15.0,
      "status": "begransad",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-03T23:00Z",
      "typ": "planerat",
-     "orsak": null
+     "orsak": "Other"
+    },
+    {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 2197,
+     "status": "drift"
+    },
+    {
+     "namn": "Vorarlberger Illwerke AG",
+     "kraftslag": "pumpkraft",
+     "mw": 2142,
+     "tillganglig_mw": 2142,
+     "status": "drift"
     },
     {
      "namn": "Neurath",
@@ -3254,6 +3248,13 @@
      "status": "drift"
     },
     {
+     "namn": "HKW Mitte",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 444,
+     "status": "drift"
+    },
+    {
      "namn": "Knapsack 2",
      "kraftslag": "gas",
      "mw": 426,
@@ -3426,13 +3427,6 @@
      "kraftslag": "vind_hav",
      "mw": 301,
      "tillganglig_mw": 301,
-     "status": "drift"
-    },
-    {
-     "namn": "HKW Lichterfelde",
-     "kraftslag": "gas",
-     "mw": 300,
-     "tillganglig_mw": 300,
      "status": "drift"
     },
     {
@@ -3892,9 +3886,9 @@
      "mw": 1830,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-01T23:00Z",
      "typ": "planerat",
-     "orsak": "Short-term planned outage",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
      "produktion_mw": 417
     },
     {
@@ -4504,8 +4498,8 @@
      "mw": 1580,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "oplanerat",
+     "slut": "2027-01-10T22:00Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -4514,7 +4508,7 @@
      "mw": 1070,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-03T11:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4524,9 +4518,9 @@
      "mw": 869,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-06T14:00Z",
      "typ": "planerat",
-     "orsak": "Other"
+     "orsak": null
     },
     {
      "namn": "Moerdijk",
@@ -4534,17 +4528,7 @@
      "mw": 766,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
-     "typ": "planerat",
-     "orsak": "Other"
-    },
-    {
-     "namn": "Hollandse Kust West VI",
-     "kraftslag": "vind_hav",
-     "mw": 760,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-12-31T23:00Z",
      "typ": "planerat",
      "orsak": "Other"
     },
@@ -4554,7 +4538,7 @@
      "mw": 750,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-01T22:59Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4564,7 +4548,7 @@
      "mw": 440,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2026-12-31T23:00Z",
+     "slut": "2027-01-02T07:00Z",
      "typ": "planerat",
      "orsak": null
     },
@@ -4589,6 +4573,16 @@
      "typ": "planerat",
      "orsak": null,
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hollandse Kust West VI",
+     "kraftslag": "vind_hav",
+     "mw": 760,
+     "tillganglig_mw": 402.0,
+     "status": "begransad",
+     "slut": "2027-02-25T16:00Z",
+     "typ": "planerat",
+     "orsak": "Other"
     },
     {
      "namn": "Hollandse Kust Zuid",
