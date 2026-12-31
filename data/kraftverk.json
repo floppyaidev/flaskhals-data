@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T02:44Z",
+ "uppdaterad": "2026-12-31T03:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3010,16 +3010,6 @@
      "orsak": null
     },
     {
-     "namn": "GKM AG TNG",
-     "kraftslag": "kol",
-     "mw": 607,
-     "tillganglig_mw": 267.5,
-     "status": "begransad",
-     "slut": "2026-12-31T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Schluchseewerk AG",
      "kraftslag": "pumpkraft",
      "mw": 455,
@@ -3191,6 +3181,13 @@
      "kraftslag": "gas",
      "mw": 608,
      "tillganglig_mw": 608,
+     "status": "drift"
+    },
+    {
+     "namn": "GKM AG TNG",
+     "kraftslag": "kol",
+     "mw": 607,
+     "tillganglig_mw": 607,
      "status": "drift"
     },
     {
