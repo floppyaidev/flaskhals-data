@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T14:44Z",
+ "uppdaterad": "2026-12-31T15:00Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2726,7 +2726,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-30T19:00Z",
+   "produktion_tid": "2026-12-29T21:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -4005,17 +4005,6 @@
      "orsak": "Non-usable capacity due to power plant equipment failure"
     },
     {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 520.0,
-     "status": "begransad",
-     "slut": "2026-12-31T15:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 273
-    },
-    {
      "namn": "Elektrownia Gryfino",
      "kraftslag": "gas",
      "mw": 1340,
@@ -4042,6 +4031,14 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
+    },
+    {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 620,
+     "status": "drift",
+     "produktion_mw": 273
     },
     {
      "namn": "EC Siekierki",
