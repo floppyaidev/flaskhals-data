@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T03:44Z",
+ "uppdaterad": "2026-12-31T04:00Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 6,
@@ -15,7 +15,7 @@
  "land_tid": {
   "SE": "2026-12-31T03:00Z",
   "NO": "2026-12-31T03:34Z",
-  "DK": "2026-12-31T00:59Z",
+  "DK": "2026-12-31T04:00Z",
   "FI": "2026-12-31T01:14Z",
   "EE": "2026-12-31T01:14Z",
   "LV": "2026-12-31T02:44Z",
@@ -722,43 +722,43 @@
   },
   "DK2": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-30T00:30Z",
+   "data_tid": "2026-12-30T03:30Z",
    "enheter": [
     {
      "namn": "Roedsand 2",
      "kraftslag": "vind_hav",
-     "mw": 199,
-     "t": "2026-12-30T00:30Z"
-    },
-    {
-     "namn": "Amagervaerket 4",
-     "kraftslag": "biobransle",
-     "mw": 146,
-     "t": "2026-12-30T00:30Z"
+     "mw": 194,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Roedsand 1",
      "kraftslag": "vind_hav",
-     "mw": 144,
-     "t": "2026-12-30T00:30Z"
+     "mw": 136,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Avedoerevaerket 1",
      "kraftslag": "gas",
-     "mw": 83,
-     "t": "2026-12-30T00:30Z"
+     "mw": 108,
+     "t": "2026-12-30T03:30Z"
+    },
+    {
+     "namn": "Amagervaerket 4",
+     "kraftslag": "biobransle",
+     "mw": 88,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Avedoerevaerket 2",
      "kraftslag": "gas",
-     "mw": 3,
-     "t": "2026-12-30T00:30Z"
+     "mw": 5,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Kyndbyvaerket 21",
      "kraftslag": "olja",
      "mw": 1,
-     "t": "2026-12-30T00:30Z"
+     "t": "2026-12-30T03:00Z"
     },
     {
      "namn": "Kyndbyvaerket 22",
@@ -782,49 +782,49 @@
   },
   "DK1": {
    "lag_dagar": 1,
-   "data_tid": "2026-12-30T00:30Z",
+   "data_tid": "2026-12-30T03:30Z",
    "enheter": [
     {
      "namn": "Horns Rev B",
      "kraftslag": "vind_hav",
-     "mw": 192,
-     "t": "2026-12-30T00:30Z"
+     "mw": 195,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Horns Rev A",
      "kraftslag": "vind_hav",
-     "mw": 143,
-     "t": "2026-12-30T00:30Z"
+     "mw": 138,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Vesterhav Syd",
      "kraftslag": "vind_hav",
+     "mw": 80,
+     "t": "2026-12-30T03:30Z"
+    },
+    {
+     "namn": "Vesterhav Nord",
+     "kraftslag": "vind_hav",
      "mw": 73,
-     "t": "2026-12-30T00:30Z"
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Nordjyllandsvaerket 3",
      "kraftslag": "kol",
      "mw": 66,
-     "t": "2026-12-30T00:30Z"
-    },
-    {
-     "namn": "Vesterhav Nord",
-     "kraftslag": "vind_hav",
-     "mw": 38,
-     "t": "2026-12-30T00:30Z"
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Skaerbaekvaerket 3",
      "kraftslag": "gas",
-     "mw": 5,
-     "t": "2026-12-30T00:30Z"
+     "mw": 6,
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Fynsvaerket 7",
      "kraftslag": "kol",
      "mw": 0,
-     "t": "2026-12-30T00:15Z"
+     "t": "2026-12-30T03:30Z"
     },
     {
      "namn": "Studstrupvaerket 3",
