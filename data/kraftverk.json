@@ -1,10 +1,30 @@
 {
- "uppdaterad": "2027-01-01T07:14Z",
+ "uppdaterad": "2027-01-01T07:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-27T06:00Z",
    "verk": [
+    {
+     "namn": "Djupdal",
+     "kraftslag": "vind_land",
+     "mw": 380,
+     "tillganglig_mw": 250.0,
+     "status": "begransad",
+     "slut": "2027-01-02T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
+    },
+    {
+     "namn": "Kallamossen",
+     "kraftslag": "vind_land",
+     "mw": 374,
+     "tillganglig_mw": 282.0,
+     "status": "begransad",
+     "slut": "2027-01-02T07:00Z",
+     "typ": "oplanerat",
+     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
+    },
     {
      "namn": "Gråberget",
      "kraftslag": "vind_land",
@@ -57,20 +77,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 0
-    },
-    {
-     "namn": "Djupdal",
-     "kraftslag": "vind_land",
-     "mw": 380,
-     "tillganglig_mw": 380,
-     "status": "drift"
-    },
-    {
-     "namn": "Kallamossen",
-     "kraftslag": "vind_land",
-     "mw": 374,
-     "tillganglig_mw": 374,
-     "status": "drift"
     },
     {
      "namn": "Ritsem",
@@ -2307,7 +2313,7 @@
      "mw": 430,
      "tillganglig_mw": 195.0,
      "status": "begransad",
-     "slut": "2027-01-01T23:00Z",
+     "slut": "2027-01-02T23:00Z",
      "typ": "oplanerat",
      "orsak": "Icing"
     },
@@ -4005,7 +4011,7 @@
      "tillganglig_mw": 0,
      "status": "still",
      "slut": "2027-01-02T23:00Z",
-     "typ": "oplanerat",
+     "typ": "planerat",
      "orsak": "Unplanned outage",
      "produktion_mw": 0
     },
