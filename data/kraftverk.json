@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T04:59Z",
+ "uppdaterad": "2027-01-01T05:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3027,16 +3027,6 @@
      "orsak": null
     },
     {
-     "namn": "PSW Geesthacht",
-     "kraftslag": "pumpkraft",
-     "mw": 120,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-01T05:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Niederaußem",
      "kraftslag": "brunkol",
      "mw": 2197,
@@ -3801,6 +3791,13 @@
     {
      "namn": "Burghausen_GT",
      "kraftslag": "gas",
+     "mw": 120,
+     "tillganglig_mw": 120,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Geesthacht",
+     "kraftslag": "pumpkraft",
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift"
