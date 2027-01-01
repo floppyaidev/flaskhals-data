@@ -1,41 +1,27 @@
 {
- "uppdaterad": "2027-01-01T04:33Z",
+ "uppdaterad": "2027-01-01T05:33Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2027-01-01T03:15Z",
+  "SE1": "2027-01-01T05:15Z",
   "SE2": "2027-01-01T03:15Z",
   "SE3": "2027-01-01T04:15Z",
   "SE4": "2027-01-01T04:15Z",
   "NO1": "2027-01-01T04:15Z",
   "NO2": "2027-01-01T03:15Z",
   "NO3": "2027-01-01T04:15Z",
-  "NO4": "2027-01-01T02:15Z",
+  "NO4": "2027-01-01T05:15Z",
   "NO5": "2027-01-01T03:15Z",
-  "DK1": "2027-01-01T02:15Z",
+  "DK1": "2027-01-01T05:15Z",
   "DK2": "2027-01-01T03:15Z",
   "FI": "2027-01-01T03:15Z",
   "EE": "2027-01-01T04:15Z",
   "LV": "2027-01-01T04:15Z",
-  "LT": "2027-01-01T02:15Z",
-  "DE": "2027-01-01T02:15Z",
-  "PL": "2027-01-01T01:15Z",
-  "NL": "2027-01-01T02:15Z"
+  "LT": "2027-01-01T05:15Z",
+  "DE": "2027-01-01T05:15Z",
+  "PL": "2027-01-01T05:15Z",
+  "NL": "2027-01-01T05:15Z"
  },
  "zoner": {
-  "NO1": [
-   {
-    "namn": "Vamma",
-    "typ": "oplanerat",
-    "start": "2026-08-10T05:00Z",
-    "slut": "2027-03-20T14:00Z",
-    "nominell_mw": 105.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-    "kraftslag": "stromkraft"
-   }
-  ],
-  "EE": [],
-  "LV": [],
   "PL": [
    {
     "namn": "Opole",
@@ -228,55 +214,6 @@
     "kraftslag": "pumpkraft"
    }
   ],
-  "SE3": [
-   {
-    "namn": "Ringhals 3",
-    "typ": "planerat",
-    "start": "2026-05-04T03:00Z",
-    "slut": "2027-01-06T22:59Z",
-    "nominell_mw": 1081.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Delayed startup after yearly maintenance.",
-    "kraftslag": "karnkraft"
-   }
-  ],
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
-   }
-  ],
-  "NO3": [],
-  "SE1": [],
-  "SE2": [],
-  "NO2": [
-   {
-    "namn": "Tonstad",
-    "typ": "oplanerat",
-    "start": "2025-04-05T09:00Z",
-    "slut": "2027-09-01T13:00Z",
-    "nominell_mw": 168.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Holen",
-    "typ": "oplanerat",
-    "start": "2026-10-09T05:30Z",
-    "slut": "2027-01-15T14:00Z",
-    "nominell_mw": 120.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "High storage temperature",
-    "kraftslag": "vattenkraft"
-   }
-  ],
   "NO4": [
    {
     "namn": "Kobbelv",
@@ -296,28 +233,6 @@
     "nominell_mw": 133.3,
     "tillganglig_mw": 0.0,
     "orsak": "Turbine rehabilitation",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "NO5": [
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-04-07T05:00Z",
-    "slut": "2027-04-19T13:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Reconstruction of control systems.",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-11-24T06:00Z",
-    "slut": "2027-01-04T14:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
     "kraftslag": "vattenkraft"
    }
   ],
@@ -351,50 +266,6 @@
     "tillganglig_mw": 0.0,
     "orsak": "Period 1: Fire in high-voltage distributer. Period 2: Limitation due to repair of high-voltage distributer. Period 3: New available capacity after test. Period ",
     "kraftslag": "kol"
-   }
-  ],
-  "DK2": [
-   {
-    "namn": "Amagervaerket",
-    "typ": "oplanerat",
-    "start": "2026-10-23T13:00Z",
-    "slut": "2027-06-13T22:00Z",
-    "nominell_mw": 149.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-    "kraftslag": "kol"
-   }
-  ],
-  "FI": [
-   {
-    "namn": "Olkiluoto 2",
-    "typ": "planerat",
-    "start": "2026-10-15T11:15Z",
-    "slut": "2027-04-18T15:00Z",
-    "nominell_mw": 890.0,
-    "tillganglig_mw": 470.0,
-    "orsak": "Generator rotor limitation. Periodic tests",
-    "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Alholmens Kraft",
-    "typ": "oplanerat",
-    "start": "2026-12-30T11:37Z",
-    "slut": "2027-01-04T23:00Z",
-    "nominell_mw": 240.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Boiler leakage.",
-    "kraftslag": "torv"
-   },
-   {
-    "namn": "Kosolankankaan tuulivoimapuisto",
-    "typ": "oplanerat",
-    "start": "2026-12-31T15:55Z",
-    "slut": "2027-01-01T23:00Z",
-    "nominell_mw": 430.0,
-    "tillganglig_mw": 195.0,
-    "orsak": "Icing",
-    "kraftslag": "vind_land"
    }
   ],
   "LT": [
@@ -474,9 +345,9 @@
     "namn": "KW Boxberg",
     "typ": "planerat",
     "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-01T03:00Z",
-    "nominell_mw": 630.0,
-    "tillganglig_mw": 150.0,
+    "slut": "2027-01-01T20:00Z",
+    "nominell_mw": 500.0,
+    "tillganglig_mw": 0.0,
     "orsak": null,
     "kraftslag": "brunkol"
    },
@@ -701,16 +572,6 @@
     "kraftslag": "brunkol"
    },
    {
-    "namn": "PSW Geesthacht",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-01T05:00Z",
-    "nominell_mw": 120.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "pumpkraft"
-   },
-   {
     "namn": "Huckingen (HKM)",
     "typ": "oplanerat",
     "start": "2026-12-17T14:00Z",
@@ -862,6 +723,146 @@
     "orsak": null,
     "kraftslag": "gas"
    }
-  ]
+  ],
+  "SE1": [
+   {
+    "namn": "Gråberget",
+    "typ": "oplanerat",
+    "start": "2027-01-01T04:30Z",
+    "slut": "2027-01-02T07:00Z",
+    "nominell_mw": 270.0,
+    "tillganglig_mw": 164.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "SE2": [],
+  "SE3": [
+   {
+    "namn": "Ringhals 3",
+    "typ": "planerat",
+    "start": "2026-05-04T03:00Z",
+    "slut": "2027-01-06T22:59Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
+    "typ": "planerat",
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
+  "NO1": [
+   {
+    "namn": "Vamma",
+    "typ": "oplanerat",
+    "start": "2026-08-10T05:00Z",
+    "slut": "2027-03-20T14:00Z",
+    "nominell_mw": 105.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
+    "kraftslag": "stromkraft"
+   }
+  ],
+  "NO2": [
+   {
+    "namn": "Tonstad",
+    "typ": "oplanerat",
+    "start": "2025-04-05T09:00Z",
+    "slut": "2027-09-01T13:00Z",
+    "nominell_mw": 168.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "oplanerat",
+    "start": "2026-10-09T05:30Z",
+    "slut": "2027-01-15T14:00Z",
+    "nominell_mw": 120.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "High storage temperature",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "NO3": [],
+  "NO5": [
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-04-07T05:00Z",
+    "slut": "2027-04-19T13:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Reconstruction of control systems.",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-11-24T06:00Z",
+    "slut": "2027-01-04T14:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "DK2": [
+   {
+    "namn": "Amagervaerket",
+    "typ": "oplanerat",
+    "start": "2026-10-23T13:00Z",
+    "slut": "2027-06-13T22:00Z",
+    "nominell_mw": 149.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
+    "kraftslag": "kol"
+   }
+  ],
+  "FI": [
+   {
+    "namn": "Olkiluoto 2",
+    "typ": "planerat",
+    "start": "2026-10-15T11:15Z",
+    "slut": "2027-04-18T15:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 470.0,
+    "orsak": "Generator rotor limitation. Periodic tests",
+    "kraftslag": "karnkraft"
+   },
+   {
+    "namn": "Alholmens Kraft",
+    "typ": "oplanerat",
+    "start": "2026-12-30T11:37Z",
+    "slut": "2027-01-04T23:00Z",
+    "nominell_mw": 240.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Boiler leakage.",
+    "kraftslag": "torv"
+   },
+   {
+    "namn": "Kosolankankaan tuulivoimapuisto",
+    "typ": "oplanerat",
+    "start": "2026-12-31T15:55Z",
+    "slut": "2027-01-01T23:00Z",
+    "nominell_mw": 430.0,
+    "tillganglig_mw": 195.0,
+    "orsak": "Icing",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "EE": [],
+  "LV": []
  }
 }
