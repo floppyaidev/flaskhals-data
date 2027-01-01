@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2027-01-01T21:58Z",
+ "uppdaterad": "2027-01-01T22:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-27T18:00Z",
+   "produktion_tid": "2026-12-27T22:00Z",
    "verk": [
     {
      "namn": "Djupdal",
@@ -68,7 +68,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 135
+     "produktion_mw": 186
     },
     {
      "namn": "Messaure",
@@ -77,7 +77,7 @@
      "tillganglig_mw": 428,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 123
+     "produktion_mw": 124
     },
     {
      "namn": "Porjus",
@@ -104,7 +104,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 126
+     "produktion_mw": 0
     },
     {
      "namn": "Ligga",
@@ -113,7 +113,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 58
+     "produktion_mw": 0
     },
     {
      "namn": "Porsi",
@@ -228,7 +228,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-27T18:00Z",
+   "produktion_tid": "2026-12-27T22:00Z",
    "verk": [
     {
      "namn": "Turinge",
@@ -257,7 +257,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 146
+     "produktion_mw": 134
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -479,7 +479,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 10
+     "produktion_mw": 102
     },
     {
      "namn": "Hocksjön",
@@ -656,7 +656,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-27T18:00Z",
+   "produktion_tid": "2026-12-27T22:00Z",
    "verk": [
     {
      "namn": "Ringhals 3",
@@ -681,7 +681,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1003
+     "produktion_mw": 1005
     },
     {
      "namn": "Ringhals 4",
@@ -696,7 +696,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 1003
+     "produktion_mw": 1002
     },
     {
      "namn": "Forsmark block 1",
@@ -720,7 +720,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 59
+     "produktion_mw": 0
     },
     {
      "namn": "Stenungsund B3",
@@ -876,7 +876,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-27T17:00Z",
+   "produktion_tid": "2026-12-27T22:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -3138,16 +3138,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "HKW West",
-     "kraftslag": "gas",
-     "mw": 273,
-     "tillganglig_mw": 273,
-     "status": "begransad",
-     "slut": "2027-01-01T22:00Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
-    },
-    {
      "namn": "PSW Erzhausen",
      "kraftslag": "pumpkraft",
      "mw": 220,
@@ -3554,6 +3544,13 @@
      "kraftslag": "gas",
      "mw": 274,
      "tillganglig_mw": 274,
+     "status": "drift"
+    },
+    {
+     "namn": "HKW West",
+     "kraftslag": "gas",
+     "mw": 273,
+     "tillganglig_mw": 273,
      "status": "drift"
     },
     {
