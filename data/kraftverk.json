@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T19:59Z",
+ "uppdaterad": "2027-01-01T20:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2290,7 +2290,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-27T16:45Z",
+   "produktion_tid": "2026-12-27T20:00Z",
    "verk": [
     {
      "namn": "Alholmens Kraft",
@@ -2311,7 +2311,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation. Periodic tests",
-     "produktion_mw": 741
+     "produktion_mw": 740
     },
     {
      "namn": "Kosolankankaan tuulivoimapuisto",
@@ -2361,7 +2361,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 513
+     "produktion_mw": 515
     },
     {
      "namn": "Vuosaari",
@@ -2415,7 +2415,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 167
+     "produktion_mw": 154
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2423,7 +2423,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 129
+     "produktion_mw": 138
     },
     {
      "namn": "Tahkoluoto",
@@ -2496,7 +2496,7 @@
      "mw": 190,
      "tillganglig_mw": 190,
      "status": "drift",
-     "produktion_mw": 45
+     "produktion_mw": 46
     },
     {
      "namn": "Karhunnevankankaan Tuulipuisto Oy",
@@ -2614,7 +2614,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 91
+     "produktion_mw": 90
     },
     {
      "namn": "Olkiluoto kt",
@@ -2629,7 +2629,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 26
+     "produktion_mw": 22
     },
     {
      "namn": "Paskoonharju",
@@ -2692,7 +2692,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2027-01-01T15:45Z",
+   "produktion_tid": "2027-01-01T19:45Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2703,7 +2703,7 @@
      "slut": "2027-01-06T23:00Z",
      "typ": "oplanerat",
      "orsak": "Leakage in the boiler 8K-1",
-     "produktion_mw": 52
+     "produktion_mw": 56
     },
     {
      "namn": "Balti Elektrijaam",
@@ -2874,16 +2874,6 @@
   "DE": {
    "produktion_tid": null,
    "verk": [
-    {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-01T20:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
     {
      "namn": "Emsland",
      "kraftslag": "gas",
@@ -3143,6 +3133,13 @@
      "slut": "2027-01-22T11:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "Vorarlberger Illwerke AG",
