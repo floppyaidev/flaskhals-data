@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T10:33Z",
+ "uppdaterad": "2027-01-01T10:45Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2076,7 +2076,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-31T07:15Z",
+   "produktion_tid": "2026-12-31T10:15Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2087,7 +2087,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 124
+     "produktion_mw": 110
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2113,7 +2113,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 129
+     "produktion_mw": 225
     },
     {
      "namn": "Fynsvaerket",
@@ -2143,7 +2143,7 @@
      "mw": 303,
      "tillganglig_mw": 303,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 1
     },
     {
      "namn": "Horns Rev B",
@@ -2151,7 +2151,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 168
+     "produktion_mw": 150
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2159,7 +2159,7 @@
      "mw": 200,
      "tillganglig_mw": 200,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 3
     },
     {
      "namn": "Vesterhav Nord",
@@ -2167,7 +2167,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 96
+     "produktion_mw": 95
     },
     {
      "namn": "Solar Park Holsted",
@@ -2175,7 +2175,7 @@
      "mw": 175,
      "tillganglig_mw": 175,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 2
     },
     {
      "namn": "Vesterhav Syd",
@@ -2183,7 +2183,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 138
+     "produktion_mw": 26
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2191,7 +2191,7 @@
      "mw": 165,
      "tillganglig_mw": 165,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 5
     },
     {
      "namn": "Horns Rev A",
@@ -2199,7 +2199,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 100
+     "produktion_mw": 56
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2212,7 +2212,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-31T07:15Z",
+   "produktion_tid": "2026-12-31T10:15Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2223,7 +2223,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 147
+     "produktion_mw": 148
     },
     {
      "namn": "Avedoerevaerket",
@@ -2231,7 +2231,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 251
+     "produktion_mw": 173
     },
     {
      "namn": "Asnaesvaerket",
@@ -2261,7 +2261,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 68
+     "produktion_mw": 137
     },
     {
      "namn": "Roedsand 1",
@@ -2269,7 +2269,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 49
+     "produktion_mw": 84
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2277,7 +2277,7 @@
      "mw": 149,
      "tillganglig_mw": 149,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 23
     },
     {
      "namn": "Solar Park Vedde",
@@ -2285,7 +2285,7 @@
      "mw": 90,
      "tillganglig_mw": 90,
      "status": "drift",
-     "produktion_mw": 0
+     "produktion_mw": 6
     }
    ]
   },
@@ -3052,16 +3052,6 @@
      "orsak": null
     },
     {
-     "namn": "Arcadis Ost 1",
-     "kraftslag": "vind_hav",
-     "mw": 257,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-01T10:43Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Niederaußem",
      "kraftslag": "brunkol",
      "mw": 2197,
@@ -3576,6 +3566,13 @@
      "kraftslag": "gas",
      "mw": 260,
      "tillganglig_mw": 260,
+     "status": "drift"
+    },
+    {
+     "namn": "Arcadis Ost 1",
+     "kraftslag": "vind_hav",
+     "mw": 257,
+     "tillganglig_mw": 257,
      "status": "drift"
     },
     {
