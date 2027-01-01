@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T20:14Z",
+ "uppdaterad": "2027-01-01T20:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -9,7 +9,7 @@
      "namn": "Djupdal",
      "kraftslag": "vind_land",
      "mw": 380,
-     "tillganglig_mw": 207.0,
+     "tillganglig_mw": 181.0,
      "status": "begransad",
      "slut": "2027-01-02T07:00Z",
      "typ": "oplanerat",
@@ -19,7 +19,7 @@
      "namn": "Kallamossen",
      "kraftslag": "vind_land",
      "mw": 374,
-     "tillganglig_mw": 266.0,
+     "tillganglig_mw": 205.0,
      "status": "begransad",
      "slut": "2027-01-02T07:00Z",
      "typ": "oplanerat",
@@ -29,7 +29,7 @@
      "namn": "Gråberget",
      "kraftslag": "vind_land",
      "mw": 270,
-     "tillganglig_mw": 116.0,
+     "tillganglig_mw": 96.0,
      "status": "begransad",
      "slut": "2027-01-02T07:00Z",
      "typ": "oplanerat",
@@ -39,9 +39,9 @@
      "namn": "Markbygden 2 North",
      "kraftslag": "vind_land",
      "mw": 253,
-     "tillganglig_mw": 153.0,
+     "tillganglig_mw": 60.0,
      "status": "begransad",
-     "slut": "2027-01-01T21:00Z",
+     "slut": "2027-01-02T09:00Z",
      "typ": "oplanerat",
      "orsak": "Severe icing conditions"
     },
@@ -231,6 +231,16 @@
    "produktion_tid": "2026-12-27T18:00Z",
    "verk": [
     {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 138.0,
+     "status": "begransad",
+     "slut": "2027-01-01T22:03Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
@@ -312,13 +322,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
