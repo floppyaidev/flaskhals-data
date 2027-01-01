@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T09:13Z",
+ "uppdaterad": "2027-01-01T09:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -34,6 +34,16 @@
      "slut": "2027-01-02T07:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
+    {
+     "namn": "Markbygden 2 North",
+     "kraftslag": "vind_land",
+     "mw": 253,
+     "tillganglig_mw": 153.0,
+     "status": "begransad",
+     "slut": "2027-01-01T12:00Z",
+     "typ": "oplanerat",
+     "orsak": "Severe icing conditions"
     },
     {
      "namn": "Harsprånget",
@@ -113,13 +123,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 39
-    },
-    {
-     "namn": "Markbygden 2 North",
-     "kraftslag": "vind_land",
-     "mw": 253,
-     "tillganglig_mw": 253,
-     "status": "drift"
     },
     {
      "namn": "Gallejaur",
@@ -2738,7 +2741,7 @@
    ]
   },
   "LV": {
-   "produktion_tid": "2026-12-30T19:00Z",
+   "produktion_tid": "2026-12-31T08:00Z",
    "verk": [
     {
      "namn": "Plavinas HPP",
@@ -2999,6 +3002,16 @@
      "orsak": null
     },
     {
+     "namn": "Sued GuD1",
+     "kraftslag": "gas",
+     "mw": 444,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-03-31T21:59Z",
+     "typ": "planerat",
+     "orsak": "External Factors"
+    },
+    {
      "namn": "Gersteinwerk",
      "kraftslag": "gas",
      "mw": 405,
@@ -3036,6 +3049,16 @@
      "status": "still",
      "slut": "2027-01-01T23:00Z",
      "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Arcadis Ost 1",
+     "kraftslag": "vind_hav",
+     "mw": 257,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-01T10:43Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3325,13 +3348,6 @@
      "status": "drift"
     },
     {
-     "namn": "Sued GuD1",
-     "kraftslag": "gas",
-     "mw": 444,
-     "tillganglig_mw": 444,
-     "status": "drift"
-    },
-    {
      "namn": "Knapsack 2",
      "kraftslag": "gas",
      "mw": 426,
@@ -3560,13 +3576,6 @@
      "kraftslag": "gas",
      "mw": 260,
      "tillganglig_mw": 260,
-     "status": "drift"
-    },
-    {
-     "namn": "Arcadis Ost 1",
-     "kraftslag": "vind_hav",
-     "mw": 257,
-     "tillganglig_mw": 257,
      "status": "drift"
     },
     {
