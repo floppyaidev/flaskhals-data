@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2027-01-01T15:44Z",
+ "uppdaterad": "2027-01-01T15:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-27T12:00Z",
+   "produktion_tid": "2026-12-27T15:00Z",
    "verk": [
     {
      "namn": "Djupdal",
@@ -52,7 +52,7 @@
      "tillganglig_mw": 811,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 247
     },
     {
      "namn": "MarkbygdenETT",
@@ -68,7 +68,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 238
+     "produktion_mw": 259
     },
     {
      "namn": "Messaure",
@@ -77,7 +77,7 @@
      "tillganglig_mw": 428,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 124
+     "produktion_mw": 123
     },
     {
      "namn": "Porjus",
@@ -86,7 +86,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 8
+     "produktion_mw": 0
     },
     {
      "namn": "Ritsem",
@@ -113,7 +113,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 109
     },
     {
      "namn": "Porsi",
@@ -122,7 +122,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 40
+     "produktion_mw": 39
     },
     {
      "namn": "Gallejaur",
@@ -131,7 +131,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 142
+     "produktion_mw": 82
     },
     {
      "namn": "Seitevare",
@@ -228,7 +228,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-27T12:00Z",
+   "produktion_tid": "2026-12-27T15:00Z",
    "verk": [
     {
      "namn": "Blaiken",
@@ -476,7 +476,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 7
+     "produktion_mw": 66
     },
     {
      "namn": "Hocksjön",
@@ -653,7 +653,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-27T12:00Z",
+   "produktion_tid": "2026-12-27T15:00Z",
    "verk": [
     {
      "namn": "Ringhals 3",
@@ -717,7 +717,7 @@
      "tillganglig_mw": 330,
      "status": "drift",
      "alv": "Dalälven",
-     "produktion_mw": 43
+     "produktion_mw": 92
     },
     {
      "namn": "Stenungsund B3",
@@ -873,7 +873,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-27T12:00Z",
+   "produktion_tid": "2026-12-27T15:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
