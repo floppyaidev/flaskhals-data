@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T00:14Z",
+ "uppdaterad": "2027-01-01T00:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -298,13 +298,27 @@
      "alv": "Stora vattenkraftverk",
      "verk": 19,
      "nominell_mw": 9608,
-     "tillganglig_mw": 7678.0,
+     "tillganglig_mw": 5194.0,
      "avbrott": [
+      {
+       "namn": "Vianden",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 1294,
+       "slut": "2027-01-06T21:00Z",
+       "orsak": null
+      },
       {
        "namn": "PSW Goldisthal",
        "tillganglig_mw": 0.0,
        "nominell_mw": 1060,
        "slut": "2027-01-29T15:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Markersbach",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 960,
+       "slut": "2027-02-26T15:00Z",
        "orsak": null
       },
       {
@@ -319,6 +333,20 @@
        "tillganglig_mw": 227.5,
        "nominell_mw": 455,
        "slut": "2027-01-10T23:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Erzhausen",
+       "tillganglig_mw": 110.0,
+       "nominell_mw": 220,
+       "slut": "2027-01-22T11:00Z",
+       "orsak": null
+      },
+      {
+       "namn": "PSW Geesthacht",
+       "tillganglig_mw": 0.0,
+       "nominell_mw": 120,
+       "slut": "2027-01-01T05:00Z",
        "orsak": null
       }
      ],
