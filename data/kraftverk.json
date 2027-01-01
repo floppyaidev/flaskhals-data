@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T23:14Z",
+ "uppdaterad": "2027-01-01T23:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -231,6 +231,16 @@
    "produktion_tid": "2026-12-27T22:00Z",
    "verk": [
     {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 132.0,
+     "status": "begransad",
+     "slut": "2027-01-02T01:04Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
@@ -312,13 +322,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
@@ -3085,16 +3088,6 @@
      "orsak": "Other"
     },
     {
-     "namn": "PSW Hohenwarte II",
-     "kraftslag": "pumpkraft",
-     "mw": 320,
-     "tillganglig_mw": 160.0,
-     "status": "begransad",
-     "slut": "2027-01-02T11:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "HKW Lichterfelde",
      "kraftslag": "gas",
      "mw": 300,
@@ -3439,6 +3432,13 @@
     {
      "namn": "RUHRORT-KW",
      "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 320,
+     "status": "drift"
+    },
+    {
+     "namn": "PSW Hohenwarte II",
+     "kraftslag": "pumpkraft",
      "mw": 320,
      "tillganglig_mw": 320,
      "status": "drift"
