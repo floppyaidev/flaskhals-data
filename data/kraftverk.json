@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T12:15Z",
+ "uppdaterad": "2027-01-01T12:35Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -34,6 +34,16 @@
      "slut": "2027-01-02T07:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
+    },
+    {
+     "namn": "Markbygden 2 North",
+     "kraftslag": "vind_land",
+     "mw": 253,
+     "tillganglig_mw": 153.0,
+     "status": "begransad",
+     "slut": "2027-01-01T15:00Z",
+     "typ": "oplanerat",
+     "orsak": "Severe icing conditions"
     },
     {
      "namn": "Harsprånget",
@@ -113,13 +123,6 @@
      "status": "drift",
      "alv": "Luleälven",
      "produktion_mw": 39
-    },
-    {
-     "namn": "Markbygden 2 North",
-     "kraftslag": "vind_land",
-     "mw": 253,
-     "tillganglig_mw": 253,
-     "status": "drift"
     },
     {
      "namn": "Gallejaur",

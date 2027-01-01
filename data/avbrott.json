@@ -1,96 +1,27 @@
 {
- "uppdaterad": "2027-01-01T11:33Z",
+ "uppdaterad": "2027-01-01T12:33Z",
  "enhet": "MW",
  "zon_tid": {
-  "SE1": "2027-01-01T09:15Z",
+  "SE1": "2027-01-01T12:15Z",
   "SE2": "2027-01-01T10:15Z",
   "SE3": "2027-01-01T10:15Z",
   "SE4": "2027-01-01T10:15Z",
   "NO1": "2027-01-01T11:15Z",
   "NO2": "2027-01-01T11:15Z",
   "NO3": "2027-01-01T11:15Z",
-  "NO4": "2027-01-01T09:15Z",
+  "NO4": "2027-01-01T12:15Z",
   "NO5": "2027-01-01T11:15Z",
   "DK1": "2027-01-01T09:15Z",
   "DK2": "2027-01-01T11:15Z",
-  "FI": "2027-01-01T09:15Z",
-  "EE": "2027-01-01T09:15Z",
+  "FI": "2027-01-01T12:15Z",
+  "EE": "2027-01-01T12:15Z",
   "LV": "2027-01-01T09:15Z",
-  "LT": "2027-01-01T09:15Z",
+  "LT": "2027-01-01T12:15Z",
   "DE": "2027-01-01T09:15Z",
   "PL": "2027-01-01T10:15Z",
   "NL": "2027-01-01T10:15Z"
  },
  "zoner": {
-  "NO1": [
-   {
-    "namn": "Vamma",
-    "typ": "oplanerat",
-    "start": "2026-08-10T05:00Z",
-    "slut": "2027-03-20T14:00Z",
-    "nominell_mw": 105.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-    "kraftslag": "stromkraft"
-   }
-  ],
-  "NO2": [
-   {
-    "namn": "Tonstad",
-    "typ": "oplanerat",
-    "start": "2025-04-05T09:00Z",
-    "slut": "2027-09-01T13:00Z",
-    "nominell_mw": 168.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Holen",
-    "typ": "oplanerat",
-    "start": "2026-10-09T05:30Z",
-    "slut": "2027-01-15T14:00Z",
-    "nominell_mw": 120.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "High storage temperature",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "NO3": [],
-  "NO5": [
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-04-07T05:00Z",
-    "slut": "2027-04-19T13:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Reconstruction of control systems.",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Aurland1",
-    "typ": "planerat",
-    "start": "2026-11-24T06:00Z",
-    "slut": "2027-01-04T14:00Z",
-    "nominell_mw": 280.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "DK2": [
-   {
-    "namn": "Amagervaerket",
-    "typ": "oplanerat",
-    "start": "2026-10-23T13:00Z",
-    "slut": "2027-06-13T22:00Z",
-    "nominell_mw": 149.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-    "kraftslag": "kol"
-   }
-  ],
   "SE1": [
    {
     "namn": "Kilberget",
@@ -126,7 +57,7 @@
     "namn": "Markbygden 2 North",
     "typ": "oplanerat",
     "start": "2027-01-01T08:00Z",
-    "slut": "2027-01-01T12:00Z",
+    "slut": "2027-01-01T15:00Z",
     "nominell_mw": 253.0,
     "tillganglig_mw": 153.0,
     "orsak": "Severe icing conditions",
@@ -141,42 +72,6 @@
     "tillganglig_mw": 282.0,
     "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b",
     "kraftslag": "vind_land"
-   }
-  ],
-  "SE2": [
-   {
-    "namn": "Blaiken",
-    "typ": "oplanerat",
-    "start": "2027-01-01T06:45Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 237.0,
-    "tillganglig_mw": 124.0,
-    "orsak": "Technical unavailability due to weather",
-    "kraftslag": "vind_land"
-   }
-  ],
-  "SE3": [
-   {
-    "namn": "Ringhals 3",
-    "typ": "planerat",
-    "start": "2026-05-04T03:00Z",
-    "slut": "2027-01-06T22:59Z",
-    "nominell_mw": 1081.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Delayed startup after yearly maintenance.",
-    "kraftslag": "karnkraft"
-   }
-  ],
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
    }
   ],
   "NO4": [
@@ -297,6 +192,111 @@
     "tillganglig_mw": 0.0,
     "orsak": "Planned maintenance",
     "kraftslag": "pumpkraft"
+   }
+  ],
+  "SE2": [
+   {
+    "namn": "Blaiken",
+    "typ": "oplanerat",
+    "start": "2027-01-01T06:45Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 237.0,
+    "tillganglig_mw": 124.0,
+    "orsak": "Technical unavailability due to weather",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "SE3": [
+   {
+    "namn": "Ringhals 3",
+    "typ": "planerat",
+    "start": "2026-05-04T03:00Z",
+    "slut": "2027-01-06T22:59Z",
+    "nominell_mw": 1081.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Delayed startup after yearly maintenance.",
+    "kraftslag": "karnkraft"
+   }
+  ],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
+    "typ": "planerat",
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
+  "NO1": [
+   {
+    "namn": "Vamma",
+    "typ": "oplanerat",
+    "start": "2026-08-10T05:00Z",
+    "slut": "2027-03-20T14:00Z",
+    "nominell_mw": 105.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
+    "kraftslag": "stromkraft"
+   }
+  ],
+  "NO2": [
+   {
+    "namn": "Tonstad",
+    "typ": "oplanerat",
+    "start": "2025-04-05T09:00Z",
+    "slut": "2027-09-01T13:00Z",
+    "nominell_mw": 168.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "oplanerat",
+    "start": "2026-10-09T05:30Z",
+    "slut": "2027-01-15T14:00Z",
+    "nominell_mw": 120.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "High storage temperature",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "NO3": [],
+  "NO5": [
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-04-07T05:00Z",
+    "slut": "2027-04-19T13:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Reconstruction of control systems.",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Aurland1",
+    "typ": "planerat",
+    "start": "2026-11-24T06:00Z",
+    "slut": "2027-01-04T14:00Z",
+    "nominell_mw": 280.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 22.12.2026:\nThe generator will be stopped +7 pm wednesday 23rd and will be unavailable untill 04.01.2027. \nDue to continued uncertainty regarding the gen",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "DK2": [
+   {
+    "namn": "Amagervaerket",
+    "typ": "oplanerat",
+    "start": "2026-10-23T13:00Z",
+    "slut": "2027-06-13T22:00Z",
+    "nominell_mw": 149.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
+    "kraftslag": "kol"
    }
   ],
   "DE": [
