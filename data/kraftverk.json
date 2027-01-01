@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T22:44Z",
+ "uppdaterad": "2027-01-01T22:59Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2079,7 +2079,7 @@
    ]
   },
   "DK1": {
-   "produktion_tid": "2026-12-31T19:30Z",
+   "produktion_tid": "2026-12-31T22:30Z",
    "verk": [
     {
      "namn": "Nordjyllandsvaerket",
@@ -2090,7 +2090,7 @@
      "slut": "2027-08-13T21:59Z",
      "typ": "planerat",
      "orsak": "Limitation extended, due to risk assessment on production unit.",
-     "produktion_mw": 178
+     "produktion_mw": 102
     },
     {
      "namn": "Skaerbaekvaerket",
@@ -2116,7 +2116,7 @@
      "mw": 730,
      "tillganglig_mw": 730,
      "status": "drift",
-     "produktion_mw": 252
+     "produktion_mw": 202
     },
     {
      "namn": "Fynsvaerket",
@@ -2154,7 +2154,7 @@
      "mw": 209,
      "tillganglig_mw": 209,
      "status": "drift",
-     "produktion_mw": 54
+     "produktion_mw": 36
     },
     {
      "namn": "Solar Park Viuf and Håstrup",
@@ -2170,7 +2170,7 @@
      "mw": 176,
      "tillganglig_mw": 176,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 4
     },
     {
      "namn": "Solar Park Holsted",
@@ -2186,7 +2186,7 @@
      "mw": 168,
      "tillganglig_mw": 168,
      "status": "drift",
-     "produktion_mw": 50
+     "produktion_mw": 4
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -2202,7 +2202,7 @@
      "mw": 160,
      "tillganglig_mw": 160,
      "status": "drift",
-     "produktion_mw": 34
+     "produktion_mw": 82
     },
     {
      "namn": "Silkeborgvaerket",
@@ -2215,7 +2215,7 @@
    ]
   },
   "DK2": {
-   "produktion_tid": "2026-12-31T19:30Z",
+   "produktion_tid": "2026-12-31T22:30Z",
    "verk": [
     {
      "namn": "Amagervaerket",
@@ -2226,7 +2226,7 @@
      "slut": "2027-06-13T22:00Z",
      "typ": "oplanerat",
      "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-     "produktion_mw": 128
+     "produktion_mw": 146
     },
     {
      "namn": "Avedoerevaerket",
@@ -2234,7 +2234,7 @@
      "mw": 815,
      "tillganglig_mw": 815,
      "status": "drift",
-     "produktion_mw": 334
+     "produktion_mw": 165
     },
     {
      "namn": "Asnaesvaerket",
@@ -2264,7 +2264,7 @@
      "mw": 207,
      "tillganglig_mw": 207,
      "status": "drift",
-     "produktion_mw": 196
+     "produktion_mw": 185
     },
     {
      "namn": "Roedsand 1",
@@ -2272,7 +2272,7 @@
      "mw": 161,
      "tillganglig_mw": 161,
      "status": "drift",
-     "produktion_mw": 137
+     "produktion_mw": 133
     },
     {
      "namn": "Solar Park Lidsø",
@@ -2794,7 +2794,7 @@
    ]
   },
   "LT": {
-   "produktion_tid": "2026-12-31T20:00Z",
+   "produktion_tid": "2026-12-31T23:00Z",
    "verk": [
     {
      "namn": "Lietuvos elektrine",
@@ -3899,7 +3899,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2027-01-01T19:00Z",
+   "produktion_tid": "2027-01-01T22:00Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3910,7 +3910,7 @@
      "slut": "2027-01-05T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 1439
+     "produktion_mw": 1002
     },
     {
      "namn": "Opole",
@@ -3921,7 +3921,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 587
+     "produktion_mw": 578
     },
     {
      "namn": "Kozienice 2",
@@ -3932,7 +3932,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 620
+     "produktion_mw": 976
     },
     {
      "namn": "Turów",
@@ -3943,7 +3943,7 @@
      "slut": "2027-01-01T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 680
+     "produktion_mw": 352
     },
     {
      "namn": "Kozienice 1",
@@ -3954,7 +3954,7 @@
      "slut": "2027-01-03T21:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 472
+     "produktion_mw": 497
     },
     {
      "namn": "Jaworzno 3",
@@ -3965,7 +3965,7 @@
      "slut": "2027-03-07T23:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 0
+     "produktion_mw": 117
     },
     {
      "namn": "Łaziska 3",
@@ -3975,7 +3975,8 @@
      "status": "still",
      "slut": "2027-01-06T23:00Z",
      "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 0
     },
     {
      "namn": "Rybnik",
@@ -3986,7 +3987,7 @@
      "slut": "2027-01-04T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 123
+     "produktion_mw": 124
     },
     {
      "namn": "Ostrołęka B",
@@ -4006,8 +4007,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 228
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "Pątnów 2",
@@ -4027,7 +4027,8 @@
      "status": "still",
      "slut": "2027-01-02T23:00Z",
      "typ": "planerat",
-     "orsak": "Unplanned outage"
+     "orsak": "Unplanned outage",
+     "produktion_mw": 0
     },
     {
      "namn": "Siersza",
@@ -4045,7 +4046,7 @@
      "mw": 1350,
      "tillganglig_mw": 1350,
      "status": "drift",
-     "produktion_mw": 457
+     "produktion_mw": 447
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4081,7 +4082,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 267
+     "produktion_mw": 283
     },
     {
      "namn": "EC Siekierki",
@@ -4117,7 +4118,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 174
+     "produktion_mw": 169
     },
     {
      "namn": "Kraków Łęg",
@@ -4140,7 +4141,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 40
+     "produktion_mw": 41
     },
     {
      "namn": "Karolin 2",
@@ -4183,7 +4184,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 109
+     "produktion_mw": 110
     },
     {
      "namn": "Wrocław",
@@ -4205,7 +4206,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 78
+     "produktion_mw": 84
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4234,7 +4235,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 186
+     "produktion_mw": 147
     },
     {
      "namn": "Mondi Świecie",
@@ -4299,7 +4300,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 697
+     "produktion_mw": 742
     },
     {
      "namn": "Blachownia",
@@ -4349,7 +4350,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 80
+     "produktion_mw": 103
     },
     {
      "namn": "FW Potegowo Zachód",
@@ -4526,7 +4527,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 263
+     "produktion_mw": 256
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
