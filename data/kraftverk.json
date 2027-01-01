@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T23:59Z",
+ "uppdaterad": "2027-01-01T00:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3903,17 +3903,6 @@
      "produktion_mw": 713
     },
     {
-     "namn": "Połaniec",
-     "kraftslag": "kol",
-     "mw": 1350,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-01T00:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 538
-    },
-    {
      "namn": "Jaworzno 3",
      "kraftslag": "kol",
      "mw": 1258,
@@ -3997,14 +3986,12 @@
      "orsak": "Short-term planned outage"
     },
     {
-     "namn": "Połaniec 2-Pasywna",
-     "kraftslag": "biobransle",
-     "mw": 208,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-01T00:00Z",
-     "typ": "planerat",
-     "orsak": "Non-usable capacity due to power plant equipment failure"
+     "namn": "Połaniec",
+     "kraftslag": "kol",
+     "mw": 1350,
+     "tillganglig_mw": 1350,
+     "status": "drift",
+     "produktion_mw": 538
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4149,6 +4136,13 @@
      "kraftslag": "kol",
      "mw": 218,
      "tillganglig_mw": 218,
+     "status": "drift"
+    },
+    {
+     "namn": "Połaniec 2-Pasywna",
+     "kraftslag": "biobransle",
+     "mw": 208,
+     "tillganglig_mw": 208,
      "status": "drift"
     },
     {
