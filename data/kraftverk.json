@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-01T02:59Z",
+ "uppdaterad": "2027-01-01T03:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3037,16 +3037,6 @@
      "orsak": null
     },
     {
-     "namn": "KW Boxberg",
-     "kraftslag": "brunkol",
-     "mw": 2470,
-     "tillganglig_mw": 150.0,
-     "status": "begransad",
-     "slut": "2027-01-01T03:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Niederaußem",
      "kraftslag": "brunkol",
      "mw": 2197,
@@ -3135,6 +3125,13 @@
      "slut": "2027-01-22T11:00Z",
      "typ": "oplanerat",
      "orsak": null
+    },
+    {
+     "namn": "KW Boxberg",
+     "kraftslag": "brunkol",
+     "mw": 2470,
+     "tillganglig_mw": 2470,
+     "status": "drift"
     },
     {
      "namn": "Vorarlberger Illwerke AG",
