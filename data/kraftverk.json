@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T09:14Z",
+ "uppdaterad": "2027-01-02T09:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3020,9 +3020,9 @@
      "mw": 444,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-03-31T21:59Z",
-     "typ": "planerat",
-     "orsak": "External Factors"
+     "slut": "2027-01-02T11:00Z",
+     "typ": "oplanerat",
+     "orsak": null
     },
     {
      "namn": "Gersteinwerk",
@@ -3062,6 +3062,16 @@
      "status": "still",
      "slut": "2027-01-02T23:00Z",
      "typ": "oplanerat",
+     "orsak": null
+    },
+    {
+     "namn": "Arcadis Ost 1",
+     "kraftslag": "vind_hav",
+     "mw": 257,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-02T10:42Z",
+     "typ": "planerat",
      "orsak": null
     },
     {
@@ -3566,13 +3576,6 @@
      "kraftslag": "gas",
      "mw": 260,
      "tillganglig_mw": 260,
-     "status": "drift"
-    },
-    {
-     "namn": "Arcadis Ost 1",
-     "kraftslag": "vind_hav",
-     "mw": 257,
-     "tillganglig_mw": 257,
      "status": "drift"
     },
     {
