@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2027-01-02T06:59Z",
+ "uppdaterad": "2027-01-02T07:15Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
-   "produktion_tid": "2026-12-28T04:00Z",
+   "produktion_tid": "2026-12-28T07:00Z",
    "verk": [
     {
      "namn": "Harsprånget",
@@ -15,7 +15,7 @@
      "typ": "oplanerat",
      "orsak": "Failure",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 386
     },
     {
      "namn": "Djupdal",
@@ -71,7 +71,7 @@
      "tillganglig_mw": 474,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 107
+     "produktion_mw": 277
     },
     {
      "namn": "Messaure",
@@ -80,7 +80,7 @@
      "tillganglig_mw": 428,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 231
+     "produktion_mw": 359
     },
     {
      "namn": "Porjus",
@@ -89,7 +89,7 @@
      "tillganglig_mw": 422,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 141
+     "produktion_mw": 197
     },
     {
      "namn": "Ritsem",
@@ -107,7 +107,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 246
     },
     {
      "namn": "Ligga",
@@ -116,7 +116,7 @@
      "tillganglig_mw": 320,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 139
     },
     {
      "namn": "Porsi",
@@ -125,7 +125,7 @@
      "tillganglig_mw": 273,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 62
+     "produktion_mw": 69
     },
     {
      "namn": "Gallejaur",
@@ -134,7 +134,7 @@
      "tillganglig_mw": 207,
      "status": "drift",
      "alv": "Skellefteälven",
-     "produktion_mw": 93
+     "produktion_mw": 157
     },
     {
      "namn": "Seitevare",
@@ -143,7 +143,7 @@
      "tillganglig_mw": 201,
      "status": "drift",
      "alv": "Luleälven",
-     "produktion_mw": 0
+     "produktion_mw": 173
     },
     {
      "namn": "Laxede",
@@ -231,7 +231,7 @@
    ]
   },
   "SE2": {
-   "produktion_tid": "2026-12-28T04:00Z",
+   "produktion_tid": "2026-12-28T07:00Z",
    "verk": [
     {
      "namn": "Turinge",
@@ -260,7 +260,7 @@
      "tillganglig_mw": 602,
      "status": "drift",
      "alv": "Umeälven",
-     "produktion_mw": 81
+     "produktion_mw": 215
     },
     {
      "namn": "Björnberget Vindkraft",
@@ -482,7 +482,7 @@
      "tillganglig_mw": 132,
      "status": "drift",
      "alv": "Ångermanälven",
-     "produktion_mw": 0
+     "produktion_mw": 107
     },
     {
      "namn": "Hocksjön",
@@ -659,7 +659,7 @@
    ]
   },
   "SE3": {
-   "produktion_tid": "2026-12-28T04:00Z",
+   "produktion_tid": "2026-12-28T07:00Z",
    "verk": [
     {
      "namn": "Ringhals 3",
@@ -684,7 +684,7 @@
      "mw": 1172,
      "tillganglig_mw": 1172,
      "status": "drift",
-     "produktion_mw": 1211
+     "produktion_mw": 1231
     },
     {
      "namn": "Ringhals 4",
@@ -699,7 +699,7 @@
      "mw": 1121,
      "tillganglig_mw": 1121,
      "status": "drift",
-     "produktion_mw": 1112
+     "produktion_mw": 1121
     },
     {
      "namn": "Forsmark block 1",
@@ -707,7 +707,7 @@
      "mw": 1103,
      "tillganglig_mw": 1103,
      "status": "drift",
-     "produktion_mw": 1097
+     "produktion_mw": 1109
     },
     {
      "namn": "Värtaverket",
@@ -879,7 +879,7 @@
    ]
   },
   "SE4": {
-   "produktion_tid": "2026-12-28T04:00Z",
+   "produktion_tid": "2026-12-28T07:00Z",
    "verk": [
     {
      "namn": "Öresundsverket CHP",
@@ -4591,16 +4591,6 @@
      "orsak": null
     },
     {
-     "namn": "Hemweg",
-     "kraftslag": "gas",
-     "mw": 440,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-02T07:00Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "Eems 5",
      "kraftslag": "gas",
      "mw": 360,
@@ -4727,6 +4717,13 @@
      "tillganglig_mw": 443,
      "status": "drift",
      "produktion_mw": 0
+    },
+    {
+     "namn": "Hemweg",
+     "kraftslag": "gas",
+     "mw": 440,
+     "tillganglig_mw": 440,
+     "status": "drift"
     },
     {
      "namn": "Sloe Centrale 20",
