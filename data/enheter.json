@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T13:14Z",
+ "uppdaterad": "2027-01-02T13:34Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -13,7 +13,7 @@
   "PL": 0
  },
  "land_tid": {
-  "SE": "2027-01-02T10:33Z",
+  "SE": "2027-01-02T13:34Z",
   "NO": "2027-01-02T10:59Z",
   "DK": "2027-01-02T11:33Z",
   "FI": "2027-01-02T11:44Z",
@@ -26,43 +26,49 @@
  "zoner": {
   "SE3": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-28T10:00Z",
+   "data_tid": "2026-12-28T13:00Z",
    "enheter": [
     {
      "namn": "Forsmark block 3 G31",
      "kraftslag": "karnkraft",
      "mw": 1230,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Forsmark block 2 G21",
+     "kraftslag": "karnkraft",
+     "mw": 563,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Forsmark block 2 G22",
      "kraftslag": "karnkraft",
      "mw": 562,
-     "t": "2026-12-28T10:00Z"
-    },
-    {
-     "namn": "Forsmark block 2 G21",
-     "kraftslag": "karnkraft",
-     "mw": 561,
-     "t": "2026-12-28T10:00Z"
-    },
-    {
-     "namn": "Forsmark block 1 G12",
-     "kraftslag": "karnkraft",
-     "mw": 556,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Forsmark block 1 G11",
      "kraftslag": "karnkraft",
      "mw": 555,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Forsmark block 1 G12",
+     "kraftslag": "karnkraft",
+     "mw": 555,
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Trängslet G2",
+     "kraftslag": "vattenkraft",
+     "mw": 55,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Rya KVV",
      "kraftslag": "gas",
-     "mw": 11,
-     "t": "2026-12-28T10:00Z"
+     "mw": 8,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Trängslet G1",
@@ -71,34 +77,28 @@
      "t": "2026-12-28T00:00Z"
     },
     {
-     "namn": "Trängslet G2",
-     "kraftslag": "vattenkraft",
-     "mw": 0,
-     "t": "2026-12-28T00:00Z"
-    },
-    {
      "namn": "Trängslet G3",
      "kraftslag": "vattenkraft",
      "mw": 0,
-     "t": "2026-12-28T00:00Z"
+     "t": "2026-12-28T12:00Z"
     }
    ]
   },
   "SE4": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-28T10:00Z",
+   "data_tid": "2026-12-28T13:00Z",
    "enheter": [
     {
      "namn": "Karlshamn G1",
      "kraftslag": "olja",
      "mw": 4,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T12:00Z"
     },
     {
      "namn": "Karlshamn G2",
      "kraftslag": "olja",
      "mw": 0,
-     "t": "2026-12-28T09:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Karlshamn G3",
@@ -122,97 +122,97 @@
   },
   "SE1": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-28T10:00Z",
+   "data_tid": "2026-12-28T13:00Z",
    "enheter": [
     {
      "namn": "Harsprånget G5",
      "kraftslag": "vattenkraft",
      "mw": 385,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Porjus G12",
      "kraftslag": "vattenkraft",
      "mw": 197,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Seitevare G1",
      "kraftslag": "vattenkraft",
      "mw": 174,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Letsi G2",
      "kraftslag": "vattenkraft",
-     "mw": 145,
-     "t": "2026-12-28T10:00Z"
-    },
-    {
-     "namn": "Ligga G3",
-     "kraftslag": "vattenkraft",
-     "mw": 138,
-     "t": "2026-12-28T10:00Z"
+     "mw": 162,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Letsi G3",
      "kraftslag": "vattenkraft",
-     "mw": 132,
-     "t": "2026-12-28T10:00Z"
+     "mw": 141,
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Ligga G3",
+     "kraftslag": "vattenkraft",
+     "mw": 140,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Vietas G2",
      "kraftslag": "vattenkraft",
      "mw": 129,
-     "t": "2026-12-28T10:00Z"
-    },
-    {
-     "namn": "Messaure G2",
-     "kraftslag": "vattenkraft",
-     "mw": 128,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Messaure G1",
      "kraftslag": "vattenkraft",
-     "mw": 123,
-     "t": "2026-12-28T10:00Z"
+     "mw": 121,
+     "t": "2026-12-28T13:00Z"
     },
     {
-     "namn": "Messaure G3",
+     "namn": "Messaure G2",
      "kraftslag": "vattenkraft",
-     "mw": 117,
-     "t": "2026-12-28T10:00Z"
+     "mw": 121,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Vietas G1",
      "kraftslag": "vattenkraft",
      "mw": 116,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Messaure G3",
+     "kraftslag": "vattenkraft",
+     "mw": 107,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Bastusel G1",
      "kraftslag": "vattenkraft",
      "mw": 95,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Gallejaur G1",
      "kraftslag": "vattenkraft",
      "mw": 81,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Gallejaur G2",
      "kraftslag": "vattenkraft",
      "mw": 76,
-     "t": "2026-12-28T10:00Z"
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Porsi G3",
      "kraftslag": "vattenkraft",
-     "mw": 51,
-     "t": "2026-12-28T10:00Z"
+     "mw": 54,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Ritsem G1",
@@ -254,34 +254,34 @@
   },
   "SE2": {
    "lag_dagar": 5,
-   "data_tid": "2026-12-28T10:00Z",
+   "data_tid": "2026-12-28T13:00Z",
    "enheter": [
     {
      "namn": "Stornorrfors G2",
      "kraftslag": "vattenkraft",
-     "mw": 123,
-     "t": "2026-12-28T10:00Z"
+     "mw": 120,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Stornorrfors G4",
      "kraftslag": "vattenkraft",
-     "mw": 92,
-     "t": "2026-12-28T10:00Z"
+     "mw": 120,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Stalon G1",
      "kraftslag": "vattenkraft",
-     "mw": 69,
-     "t": "2026-12-28T10:00Z"
-    },
-    {
-     "namn": "Stornorrfors G1",
-     "kraftslag": "vattenkraft",
-     "mw": 0,
-     "t": "2026-12-28T00:00Z"
+     "mw": 105,
+     "t": "2026-12-28T13:00Z"
     },
     {
      "namn": "Stornorrfors G3",
+     "kraftslag": "vattenkraft",
+     "mw": 2,
+     "t": "2026-12-28T13:00Z"
+    },
+    {
+     "namn": "Stornorrfors G1",
      "kraftslag": "vattenkraft",
      "mw": 0,
      "t": "2026-12-28T00:00Z"
