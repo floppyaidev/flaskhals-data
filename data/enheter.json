@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T07:59Z",
+ "uppdaterad": "2027-01-02T08:15Z",
  "enhet": "MW",
  "lag_land": {
   "SE": 5,
@@ -15,11 +15,11 @@
  "land_tid": {
   "SE": "2027-01-02T07:15Z",
   "NO": "2027-01-02T07:46Z",
-  "DK": "2027-01-02T05:14Z",
+  "DK": "2027-01-02T08:15Z",
   "FI": "2027-01-02T05:33Z",
   "EE": "2027-01-02T05:34Z",
   "LV": "2027-01-02T06:44Z",
-  "LT": "2027-01-02T05:14Z",
+  "LT": "2027-01-02T08:15Z",
   "PL": "2027-01-02T05:34Z",
   "NL": "2027-01-02T05:44Z"
  },
@@ -722,43 +722,43 @@
   },
   "DK2": {
    "lag_dagar": 1,
-   "data_tid": "2027-01-01T04:45Z",
+   "data_tid": "2027-01-01T07:45Z",
    "enheter": [
     {
      "namn": "Roedsand 2",
      "kraftslag": "vind_hav",
-     "mw": 199,
-     "t": "2027-01-01T04:45Z"
+     "mw": 197,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Roedsand 1",
      "kraftslag": "vind_hav",
-     "mw": 148,
-     "t": "2027-01-01T04:45Z"
+     "mw": 149,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Amagervaerket 4",
      "kraftslag": "biobransle",
-     "mw": 122,
-     "t": "2027-01-01T04:45Z"
+     "mw": 147,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Avedoerevaerket 2",
      "kraftslag": "gas",
-     "mw": 58,
-     "t": "2027-01-01T04:45Z"
+     "mw": 59,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Avedoerevaerket 1",
      "kraftslag": "gas",
-     "mw": 44,
-     "t": "2027-01-01T04:45Z"
+     "mw": 42,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Kyndbyvaerket 21",
      "kraftslag": "olja",
      "mw": 1,
-     "t": "2027-01-01T04:00Z"
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Kyndbyvaerket 22",
@@ -770,67 +770,67 @@
      "namn": "Solar Park Vedde",
      "kraftslag": "sol",
      "mw": 0,
-     "t": "2027-01-01T00:00Z"
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Solar Park Lidsø",
      "kraftslag": "sol",
      "mw": 0,
-     "t": "2027-01-01T00:00Z"
+     "t": "2027-01-01T07:45Z"
     }
    ]
   },
   "DK1": {
    "lag_dagar": 1,
-   "data_tid": "2027-01-01T04:45Z",
+   "data_tid": "2027-01-01T07:45Z",
    "enheter": [
     {
      "namn": "Nordjyllandsvaerket 3",
      "kraftslag": "kol",
-     "mw": 178,
-     "t": "2027-01-01T04:45Z"
-    },
-    {
-     "namn": "Studstrupvaerket 3",
-     "kraftslag": "kol",
-     "mw": 121,
-     "t": "2027-01-01T04:45Z"
+     "mw": 174,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Horns Rev B",
      "kraftslag": "vind_hav",
-     "mw": 66,
-     "t": "2027-01-01T04:45Z"
+     "mw": 131,
+     "t": "2027-01-01T07:45Z"
     },
     {
-     "namn": "Horns Rev A",
-     "kraftslag": "vind_hav",
-     "mw": 23,
-     "t": "2027-01-01T04:45Z"
-    },
-    {
-     "namn": "Vesterhav Nord",
-     "kraftslag": "vind_hav",
-     "mw": 15,
-     "t": "2027-01-01T04:45Z"
-    },
-    {
-     "namn": "Skaerbaekvaerket 3",
-     "kraftslag": "gas",
-     "mw": 6,
-     "t": "2027-01-01T04:45Z"
+     "namn": "Studstrupvaerket 3",
+     "kraftslag": "kol",
+     "mw": 118,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Vesterhav Syd",
      "kraftslag": "vind_hav",
-     "mw": 3,
-     "t": "2027-01-01T04:45Z"
+     "mw": 79,
+     "t": "2027-01-01T07:45Z"
+    },
+    {
+     "namn": "Vesterhav Nord",
+     "kraftslag": "vind_hav",
+     "mw": 73,
+     "t": "2027-01-01T07:45Z"
+    },
+    {
+     "namn": "Horns Rev A",
+     "kraftslag": "vind_hav",
+     "mw": 38,
+     "t": "2027-01-01T07:45Z"
+    },
+    {
+     "namn": "Skaerbaekvaerket 3",
+     "kraftslag": "gas",
+     "mw": 7,
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Fynsvaerket 7",
      "kraftslag": "kol",
      "mw": 0,
-     "t": "2027-01-01T04:45Z"
+     "t": "2027-01-01T07:30Z"
     },
     {
      "namn": "Silkeborgvaerket",
@@ -842,7 +842,7 @@
      "namn": "Solar Park Kassoe",
      "kraftslag": "sol",
      "mw": 0,
-     "t": "2027-01-01T00:00Z"
+     "t": "2027-01-01T07:45Z"
     },
     {
      "namn": "Solar Park Gedmosen",
@@ -860,7 +860,7 @@
      "namn": "Solar Park Viuf and Håstrup",
      "kraftslag": "sol",
      "mw": 0,
-     "t": "2027-01-01T00:00Z"
+     "t": "2027-01-01T07:45Z"
     }
    ]
   },
