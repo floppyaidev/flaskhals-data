@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T01:14Z",
+ "uppdaterad": "2027-01-02T01:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2888,6 +2888,16 @@
      "orsak": null
     },
     {
+     "namn": "Niederaußem",
+     "kraftslag": "brunkol",
+     "mw": 2197,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-03T23:00Z",
+     "typ": "planerat",
+     "orsak": null
+    },
+    {
      "namn": "Emsland",
      "kraftslag": "gas",
      "mw": 1820,
@@ -3048,6 +3058,16 @@
      "orsak": null
     },
     {
+     "namn": "RUHRORT-KW",
+     "kraftslag": "kolgas",
+     "mw": 320,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-02T23:00Z",
+     "typ": "oplanerat",
+     "orsak": null
+    },
+    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -3116,13 +3136,6 @@
      "slut": "2027-01-22T11:00Z",
      "typ": "oplanerat",
      "orsak": null
-    },
-    {
-     "namn": "Niederaußem",
-     "kraftslag": "brunkol",
-     "mw": 2197,
-     "tillganglig_mw": 2197,
-     "status": "drift"
     },
     {
      "namn": "Vorarlberger Illwerke AG",
@@ -3430,13 +3443,6 @@
      "kraftslag": "gas",
      "mw": 321,
      "tillganglig_mw": 321,
-     "status": "drift"
-    },
-    {
-     "namn": "RUHRORT-KW",
-     "kraftslag": "kolgas",
-     "mw": 320,
-     "tillganglig_mw": 320,
      "status": "drift"
     },
     {
