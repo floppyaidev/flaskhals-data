@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T11:34Z",
+ "uppdaterad": "2027-01-02T11:44Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -2278,7 +2278,7 @@
    ]
   },
   "FI": {
-   "produktion_tid": "2026-12-28T08:30Z",
+   "produktion_tid": "2026-12-28T11:30Z",
    "verk": [
     {
      "namn": "Alholmens Kraft",
@@ -2299,7 +2299,7 @@
      "slut": "2027-04-18T15:00Z",
      "typ": "planerat",
      "orsak": "Generator rotor limitation. Periodic tests",
-     "produktion_mw": 741
+     "produktion_mw": 739
     },
     {
      "namn": "Kosolankankaan tuulivoimapuisto",
@@ -2325,7 +2325,7 @@
      "mw": 890,
      "tillganglig_mw": 890,
      "status": "drift",
-     "produktion_mw": 894
+     "produktion_mw": 893
     },
     {
      "namn": "Meri-Pori",
@@ -2341,7 +2341,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 504
+     "produktion_mw": 503
     },
     {
      "namn": "Loviisa 2",
@@ -2349,7 +2349,7 @@
      "mw": 496,
      "tillganglig_mw": 496,
      "status": "drift",
-     "produktion_mw": 516
+     "produktion_mw": 514
     },
     {
      "namn": "Vuosaari",
@@ -2403,7 +2403,7 @@
      "mw": 260,
      "tillganglig_mw": 260,
      "status": "drift",
-     "produktion_mw": 176
+     "produktion_mw": 175
     },
     {
      "namn": "Metsä Fibre Kemi",
@@ -2411,7 +2411,7 @@
      "mw": 250,
      "tillganglig_mw": 250,
      "status": "drift",
-     "produktion_mw": 179
+     "produktion_mw": 177
     },
     {
      "namn": "Tahkoluoto",
@@ -2513,7 +2513,7 @@
      "mw": 170,
      "tillganglig_mw": 170,
      "status": "drift",
-     "produktion_mw": 4
+     "produktion_mw": 5
     },
     {
      "namn": "Martinlaakso",
@@ -2602,7 +2602,7 @@
      "mw": 125,
      "tillganglig_mw": 125,
      "status": "drift",
-     "produktion_mw": 94
+     "produktion_mw": 82
     },
     {
      "namn": "Olkiluoto kt",
@@ -2680,7 +2680,7 @@
    ]
   },
   "EE": {
-   "produktion_tid": "2027-01-02T07:45Z",
+   "produktion_tid": "2027-01-02T10:30Z",
    "verk": [
     {
      "namn": "Eesti Elektrijaam",
@@ -2691,7 +2691,7 @@
      "slut": "2027-01-06T23:00Z",
      "typ": "oplanerat",
      "orsak": "Leakage in the boiler 8K-1",
-     "produktion_mw": 51
+     "produktion_mw": 54
     },
     {
      "namn": "Balti Elektrijaam",
@@ -3881,7 +3881,7 @@
    ]
   },
   "PL": {
-   "produktion_tid": "2027-01-02T07:30Z",
+   "produktion_tid": "2027-01-02T10:45Z",
    "verk": [
     {
      "namn": "Bełchatów",
@@ -3892,7 +3892,7 @@
      "slut": "2027-01-05T23:00Z",
      "typ": "planerat",
      "orsak": "Short-term planned outage",
-     "produktion_mw": 2144
+     "produktion_mw": 2079
     },
     {
      "namn": "Opole",
@@ -3903,7 +3903,7 @@
      "slut": "2027-02-12T23:00Z",
      "typ": "planerat",
      "orsak": "Medium-term planned overhaul",
-     "produktion_mw": 578
+     "produktion_mw": 580
     },
     {
      "namn": "Kozienice 2",
@@ -3914,7 +3914,7 @@
      "slut": "2027-03-20T21:00Z",
      "typ": "planerat",
      "orsak": "Long-term planned overhaul",
-     "produktion_mw": 540
+     "produktion_mw": 594
     },
     {
      "namn": "Turów",
@@ -3925,7 +3925,7 @@
      "slut": "2027-01-02T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 786
+     "produktion_mw": 789
     },
     {
      "namn": "Kozienice 1",
@@ -3936,7 +3936,7 @@
      "slut": "2027-01-03T21:00Z",
      "typ": "oplanerat",
      "orsak": "Unplanned outage",
-     "produktion_mw": 604
+     "produktion_mw": 594
     },
     {
      "namn": "Jaworzno 3",
@@ -3958,7 +3958,7 @@
      "slut": "2027-01-06T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 37
+     "produktion_mw": 129
     },
     {
      "namn": "Rybnik",
@@ -3969,7 +3969,7 @@
      "slut": "2027-01-04T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 124
+     "produktion_mw": 123
     },
     {
      "namn": "Ostrołęka B",
@@ -3980,7 +3980,7 @@
      "slut": "2027-01-10T23:00Z",
      "typ": "planerat",
      "orsak": "Non-usable capacity due to power plant equipment failure",
-     "produktion_mw": 131
+     "produktion_mw": 142
     },
     {
      "namn": "Porąbka Żar",
@@ -3990,8 +3990,7 @@
      "status": "still",
      "slut": "2030-02-10T22:45Z",
      "typ": "planerat",
-     "orsak": "Long-term planned overhaul",
-     "produktion_mw": 78
+     "orsak": "Long-term planned overhaul"
     },
     {
      "namn": "Pątnów 2",
@@ -4029,7 +4028,7 @@
      "mw": 1350,
      "tillganglig_mw": 1350,
      "status": "drift",
-     "produktion_mw": 567
+     "produktion_mw": 542
     },
     {
      "namn": "Elektrownia Gryfino",
@@ -4065,7 +4064,7 @@
      "mw": 620,
      "tillganglig_mw": 620,
      "status": "drift",
-     "produktion_mw": 267
+     "produktion_mw": 258
     },
     {
      "namn": "EC Siekierki",
@@ -4101,7 +4100,7 @@
      "mw": 444,
      "tillganglig_mw": 444,
      "status": "drift",
-     "produktion_mw": 169
+     "produktion_mw": 171
     },
     {
      "namn": "Kraków Łęg",
@@ -4124,7 +4123,7 @@
      "mw": 300,
      "tillganglig_mw": 300,
      "status": "drift",
-     "produktion_mw": 49
+     "produktion_mw": 48
     },
     {
      "namn": "Karolin 2",
@@ -4167,7 +4166,7 @@
      "mw": 226,
      "tillganglig_mw": 226,
      "status": "drift",
-     "produktion_mw": 109
+     "produktion_mw": 110
     },
     {
      "namn": "Wrocław",
@@ -4189,7 +4188,7 @@
      "mw": 208,
      "tillganglig_mw": 208,
      "status": "drift",
-     "produktion_mw": 64
+     "produktion_mw": 82
     },
     {
      "namn": "Elektrownia fotowoltaiczna Zwartowo",
@@ -4218,7 +4217,7 @@
      "mw": 194,
      "tillganglig_mw": 194,
      "status": "drift",
-     "produktion_mw": 151
+     "produktion_mw": 157
     },
     {
      "namn": "Mondi Świecie",
@@ -4283,7 +4282,7 @@
      "mw": 162,
      "tillganglig_mw": 162,
      "status": "drift",
-     "produktion_mw": 418
+     "produktion_mw": 415
     },
     {
      "namn": "Blachownia",
@@ -4333,7 +4332,7 @@
      "mw": 120,
      "tillganglig_mw": 120,
      "status": "drift",
-     "produktion_mw": 61
+     "produktion_mw": 91
     },
     {
      "namn": "FW Potegowo Zachód",
@@ -4510,7 +4509,7 @@
      "mw": 0,
      "tillganglig_mw": 0,
      "status": "drift",
-     "produktion_mw": 258
+     "produktion_mw": 374
     },
     {
      "namn": "Stalowa Wola Pasywna blok 7",
