@@ -1,102 +1,27 @@
 {
- "uppdaterad": "2027-01-02T03:33Z",
+ "uppdaterad": "2027-01-02T04:33Z",
  "enhet": "MW",
  "zon_tid": {
   "SE1": "2027-01-02T03:15Z",
   "SE2": "2027-01-02T03:15Z",
-  "SE3": "2027-01-02T01:15Z",
+  "SE3": "2027-01-02T04:15Z",
   "SE4": "2027-01-02T03:15Z",
   "NO1": "2027-01-02T03:15Z",
   "NO2": "2027-01-02T03:15Z",
   "NO3": "2027-01-02T03:15Z",
-  "NO4": "2027-01-02T01:15Z",
-  "NO5": "2027-01-02T01:15Z",
-  "DK1": "2027-01-02T01:15Z",
+  "NO4": "2027-01-02T04:15Z",
+  "NO5": "2027-01-02T04:15Z",
+  "DK1": "2027-01-02T04:15Z",
   "DK2": "2027-01-02T02:15Z",
   "FI": "2027-01-02T02:15Z",
   "EE": "2027-01-02T02:15Z",
   "LV": "2027-01-02T03:15Z",
   "LT": "2027-01-02T02:15Z",
-  "DE": "2027-01-02T01:15Z",
+  "DE": "2027-01-02T04:15Z",
   "PL": "2027-01-02T02:15Z",
-  "NL": "2027-01-02T01:15Z"
+  "NL": "2027-01-02T04:15Z"
  },
  "zoner": {
-  "LV": [],
-  "SE1": [
-   {
-    "namn": "Djupdal",
-    "typ": "oplanerat",
-    "start": "2026-12-31T20:55Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 380.0,
-    "tillganglig_mw": 181.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Markbygden 2 North",
-    "typ": "oplanerat",
-    "start": "2027-01-01T08:00Z",
-    "slut": "2027-01-02T09:00Z",
-    "nominell_mw": 253.0,
-    "tillganglig_mw": 60.0,
-    "orsak": "Severe icing conditions",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Gråberget",
-    "typ": "oplanerat",
-    "start": "2027-01-01T04:30Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 270.0,
-    "tillganglig_mw": 96.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Kallamossen",
-    "typ": "oplanerat",
-    "start": "2026-12-31T20:55Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 374.0,
-    "tillganglig_mw": 205.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Kilberget",
-    "typ": "oplanerat",
-    "start": "2027-01-01T06:00Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 259.0,
-    "tillganglig_mw": 103.0,
-    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
-    "kraftslag": "vind_land"
-   }
-  ],
-  "SE2": [
-   {
-    "namn": "Turinge",
-    "typ": "oplanerat",
-    "start": "2027-01-02T02:19Z",
-    "slut": "2027-01-02T05:19Z",
-    "nominell_mw": 241.0,
-    "tillganglig_mw": 119.0,
-    "orsak": "Icing condition.",
-    "kraftslag": "vind_land"
-   },
-   {
-    "namn": "Blaiken",
-    "typ": "oplanerat",
-    "start": "2027-01-01T06:45Z",
-    "slut": "2027-01-02T11:00Z",
-    "nominell_mw": 237.0,
-    "tillganglig_mw": 124.0,
-    "orsak": "Technical unavailability due to weather",
-    "kraftslag": "vind_land"
-   }
-  ],
   "SE3": [
    {
     "namn": "Ringhals 3",
@@ -109,53 +34,6 @@
     "kraftslag": "karnkraft"
    }
   ],
-  "SE4": [
-   {
-    "namn": "Öresundsverket CHP",
-    "typ": "planerat",
-    "start": "2026-08-28T22:00Z",
-    "slut": "2027-01-15T22:59Z",
-    "nominell_mw": 450.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Outage",
-    "kraftslag": "gas"
-   }
-  ],
-  "NO1": [
-   {
-    "namn": "Vamma",
-    "typ": "oplanerat",
-    "start": "2026-08-10T05:00Z",
-    "slut": "2027-03-20T14:00Z",
-    "nominell_mw": 105.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
-    "kraftslag": "stromkraft"
-   }
-  ],
-  "NO2": [
-   {
-    "namn": "Tonstad",
-    "typ": "oplanerat",
-    "start": "2025-04-05T09:00Z",
-    "slut": "2027-09-01T13:00Z",
-    "nominell_mw": 168.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
-    "kraftslag": "vattenkraft"
-   },
-   {
-    "namn": "Holen",
-    "typ": "oplanerat",
-    "start": "2026-10-09T05:30Z",
-    "slut": "2027-01-15T14:00Z",
-    "nominell_mw": 120.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "High storage temperature",
-    "kraftslag": "vattenkraft"
-   }
-  ],
-  "NO3": [],
   "NO4": [
    {
     "namn": "Kobbelv",
@@ -232,84 +110,6 @@
     "kraftslag": "kol"
    }
   ],
-  "DK2": [
-   {
-    "namn": "Amagervaerket",
-    "typ": "oplanerat",
-    "start": "2026-10-23T13:00Z",
-    "slut": "2027-06-13T22:00Z",
-    "nominell_mw": 149.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
-    "kraftslag": "kol"
-   }
-  ],
-  "FI": [
-   {
-    "namn": "Olkiluoto 2",
-    "typ": "planerat",
-    "start": "2026-10-15T11:15Z",
-    "slut": "2027-04-18T15:00Z",
-    "nominell_mw": 890.0,
-    "tillganglig_mw": 470.0,
-    "orsak": "Generator rotor limitation. Periodic tests",
-    "kraftslag": "karnkraft"
-   },
-   {
-    "namn": "Alholmens Kraft",
-    "typ": "oplanerat",
-    "start": "2026-12-30T11:37Z",
-    "slut": "2027-01-04T23:00Z",
-    "nominell_mw": 240.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Boiler leakage.",
-    "kraftslag": "torv"
-   },
-   {
-    "namn": "Kosolankankaan tuulivoimapuisto",
-    "typ": "oplanerat",
-    "start": "2026-12-31T15:55Z",
-    "slut": "2027-01-02T23:00Z",
-    "nominell_mw": 430.0,
-    "tillganglig_mw": 195.0,
-    "orsak": "Icing",
-    "kraftslag": "vind_land"
-   }
-  ],
-  "EE": [
-   {
-    "namn": "Eesti Elektrijaam",
-    "typ": "oplanerat",
-    "start": "2027-01-01T15:15Z",
-    "slut": "2027-01-06T23:00Z",
-    "nominell_mw": 194.0,
-    "tillganglig_mw": 85.0,
-    "orsak": "Leakage in the boiler 8K-1",
-    "kraftslag": "oljeskiffer"
-   }
-  ],
-  "LT": [
-   {
-    "namn": "Lietuvos elektrine",
-    "typ": "planerat",
-    "start": "2025-08-11T05:00Z",
-    "slut": "2027-02-07T22:59Z",
-    "nominell_mw": 300.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance.",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "KruonioHAE",
-    "typ": "planerat",
-    "start": "2026-05-26T05:00Z",
-    "slut": "2027-04-02T21:59Z",
-    "nominell_mw": 225.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Planned maintenance",
-    "kraftslag": "pumpkraft"
-   }
-  ],
   "DE": [
    {
     "namn": "KW Lippendorf",
@@ -375,7 +175,7 @@
     "namn": "KW Boxberg",
     "typ": "planerat",
     "start": "2027-01-01T23:30Z",
-    "slut": "2027-01-02T11:00Z",
+    "slut": "2027-01-02T12:00Z",
     "nominell_mw": 500.0,
     "tillganglig_mw": 0.0,
     "orsak": null,
@@ -662,6 +462,308 @@
     "kraftslag": "kol"
    }
   ],
+  "NL": [
+   {
+    "namn": "Maasvlakte",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-01-03T11:00Z",
+    "nominell_mw": 1070.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Eemshaven",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-01-10T22:00Z",
+    "nominell_mw": 790.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Eemshaven",
+    "typ": "planerat",
+    "start": "2027-01-02T05:00Z",
+    "slut": "2027-01-02T10:00Z",
+    "nominell_mw": 790.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "kol"
+   },
+   {
+    "namn": "Hemweg",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-01-02T07:00Z",
+    "nominell_mw": 440.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Eems 5",
+    "typ": "oplanerat",
+    "start": "2026-12-23T09:00Z",
+    "slut": "2027-01-06T23:00Z",
+    "nominell_mw": 360.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Hollandse Kust West VI",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-02-25T16:00Z",
+    "nominell_mw": 760.0,
+    "tillganglig_mw": 402.0,
+    "orsak": "Other",
+    "kraftslag": "vind_hav"
+   },
+   {
+    "namn": "Velsen",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-01-06T14:00Z",
+    "nominell_mw": 350.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Moerdijk",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-12-31T23:00Z",
+    "nominell_mw": 348.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Other",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "Rijnmond 1",
+    "typ": "planerat",
+    "start": "2026-12-31T23:00Z",
+    "slut": "2027-01-02T22:59Z",
+    "nominell_mw": 250.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "NAM Schoonebeek",
+    "typ": "planerat",
+    "start": "2024-12-31T23:00Z",
+    "slut": "2028-02-02T11:00Z",
+    "nominell_mw": 128.0,
+    "tillganglig_mw": 0.0,
+    "orsak": null,
+    "kraftslag": "gas"
+   }
+  ],
+  "SE1": [
+   {
+    "namn": "Djupdal",
+    "typ": "oplanerat",
+    "start": "2026-12-31T20:55Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 380.0,
+    "tillganglig_mw": 181.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Markbygden 2 North",
+    "typ": "oplanerat",
+    "start": "2027-01-01T08:00Z",
+    "slut": "2027-01-02T09:00Z",
+    "nominell_mw": 253.0,
+    "tillganglig_mw": 60.0,
+    "orsak": "Severe icing conditions",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Gråberget",
+    "typ": "oplanerat",
+    "start": "2027-01-01T04:30Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 270.0,
+    "tillganglig_mw": 96.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Kallamossen",
+    "typ": "oplanerat",
+    "start": "2026-12-31T20:55Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 374.0,
+    "tillganglig_mw": 205.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Kilberget",
+    "typ": "oplanerat",
+    "start": "2027-01-01T06:00Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 259.0,
+    "tillganglig_mw": 103.0,
+    "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate ",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "SE2": [
+   {
+    "namn": "Turinge",
+    "typ": "oplanerat",
+    "start": "2027-01-02T02:19Z",
+    "slut": "2027-01-02T05:19Z",
+    "nominell_mw": 241.0,
+    "tillganglig_mw": 119.0,
+    "orsak": "Icing condition.",
+    "kraftslag": "vind_land"
+   },
+   {
+    "namn": "Blaiken",
+    "typ": "oplanerat",
+    "start": "2027-01-01T06:45Z",
+    "slut": "2027-01-02T11:00Z",
+    "nominell_mw": 237.0,
+    "tillganglig_mw": 124.0,
+    "orsak": "Technical unavailability due to weather",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "SE4": [
+   {
+    "namn": "Öresundsverket CHP",
+    "typ": "planerat",
+    "start": "2026-08-28T22:00Z",
+    "slut": "2027-01-15T22:59Z",
+    "nominell_mw": 450.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Outage",
+    "kraftslag": "gas"
+   }
+  ],
+  "NO1": [
+   {
+    "namn": "Vamma",
+    "typ": "oplanerat",
+    "start": "2026-08-10T05:00Z",
+    "slut": "2027-03-20T14:00Z",
+    "nominell_mw": 105.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Intake gates must be rehabilitated. Outage period is highly uncertain, will be adjusted in the time to come.",
+    "kraftslag": "stromkraft"
+   }
+  ],
+  "NO2": [
+   {
+    "namn": "Tonstad",
+    "typ": "oplanerat",
+    "start": "2025-04-05T09:00Z",
+    "slut": "2027-09-01T13:00Z",
+    "nominell_mw": 168.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Update 07.04.2025: Oil samples show signs of gas development in transformer. Unavailable while searching  for fault.\n\nOriginal message: Reduced capacity while w",
+    "kraftslag": "vattenkraft"
+   },
+   {
+    "namn": "Holen",
+    "typ": "oplanerat",
+    "start": "2026-10-09T05:30Z",
+    "slut": "2027-01-15T14:00Z",
+    "nominell_mw": 120.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "High storage temperature",
+    "kraftslag": "vattenkraft"
+   }
+  ],
+  "NO3": [],
+  "DK2": [
+   {
+    "namn": "Amagervaerket",
+    "typ": "oplanerat",
+    "start": "2026-10-23T13:00Z",
+    "slut": "2027-06-13T22:00Z",
+    "nominell_mw": 149.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Following completion of planned maintenance, the unit is operating at reduced capacity. No corrective action is currently planned before the next major maintena",
+    "kraftslag": "kol"
+   }
+  ],
+  "FI": [
+   {
+    "namn": "Olkiluoto 2",
+    "typ": "planerat",
+    "start": "2026-10-15T11:15Z",
+    "slut": "2027-04-18T15:00Z",
+    "nominell_mw": 890.0,
+    "tillganglig_mw": 470.0,
+    "orsak": "Generator rotor limitation. Periodic tests",
+    "kraftslag": "karnkraft"
+   },
+   {
+    "namn": "Alholmens Kraft",
+    "typ": "oplanerat",
+    "start": "2026-12-30T11:37Z",
+    "slut": "2027-01-04T23:00Z",
+    "nominell_mw": 240.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Boiler leakage.",
+    "kraftslag": "torv"
+   },
+   {
+    "namn": "Kosolankankaan tuulivoimapuisto",
+    "typ": "oplanerat",
+    "start": "2026-12-31T15:55Z",
+    "slut": "2027-01-02T23:00Z",
+    "nominell_mw": 430.0,
+    "tillganglig_mw": 195.0,
+    "orsak": "Icing",
+    "kraftslag": "vind_land"
+   }
+  ],
+  "EE": [
+   {
+    "namn": "Eesti Elektrijaam",
+    "typ": "oplanerat",
+    "start": "2027-01-01T15:15Z",
+    "slut": "2027-01-06T23:00Z",
+    "nominell_mw": 194.0,
+    "tillganglig_mw": 85.0,
+    "orsak": "Leakage in the boiler 8K-1",
+    "kraftslag": "oljeskiffer"
+   }
+  ],
+  "LV": [],
+  "LT": [
+   {
+    "namn": "Lietuvos elektrine",
+    "typ": "planerat",
+    "start": "2025-08-11T05:00Z",
+    "slut": "2027-02-07T22:59Z",
+    "nominell_mw": 300.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance.",
+    "kraftslag": "gas"
+   },
+   {
+    "namn": "KruonioHAE",
+    "typ": "planerat",
+    "start": "2026-05-26T05:00Z",
+    "slut": "2027-04-02T21:59Z",
+    "nominell_mw": 225.0,
+    "tillganglig_mw": 0.0,
+    "orsak": "Planned maintenance",
+    "kraftslag": "pumpkraft"
+   }
+  ],
   "PL": [
    {
     "namn": "Opole",
@@ -891,98 +993,6 @@
     "nominell_mw": 620.0,
     "tillganglig_mw": 520.0,
     "orsak": "Non-usable capacity due to power plant equipment failure",
-    "kraftslag": "gas"
-   }
-  ],
-  "NL": [
-   {
-    "namn": "Maasvlakte",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-03T11:00Z",
-    "nominell_mw": 1070.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Eemshaven",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-10T22:00Z",
-    "nominell_mw": 790.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "kol"
-   },
-   {
-    "namn": "Hemweg",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-02T07:00Z",
-    "nominell_mw": 440.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Eems 5",
-    "typ": "oplanerat",
-    "start": "2026-12-23T09:00Z",
-    "slut": "2027-01-06T23:00Z",
-    "nominell_mw": 360.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Hollandse Kust West VI",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-02-25T16:00Z",
-    "nominell_mw": 760.0,
-    "tillganglig_mw": 402.0,
-    "orsak": "Other",
-    "kraftslag": "vind_hav"
-   },
-   {
-    "namn": "Velsen",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-06T14:00Z",
-    "nominell_mw": 350.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Moerdijk",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-12-31T23:00Z",
-    "nominell_mw": 348.0,
-    "tillganglig_mw": 0.0,
-    "orsak": "Other",
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "Rijnmond 1",
-    "typ": "planerat",
-    "start": "2026-12-31T23:00Z",
-    "slut": "2027-01-02T22:59Z",
-    "nominell_mw": 250.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
-    "kraftslag": "gas"
-   },
-   {
-    "namn": "NAM Schoonebeek",
-    "typ": "planerat",
-    "start": "2024-12-31T23:00Z",
-    "slut": "2028-02-02T11:00Z",
-    "nominell_mw": 128.0,
-    "tillganglig_mw": 0.0,
-    "orsak": null,
     "kraftslag": "gas"
    }
   ]
