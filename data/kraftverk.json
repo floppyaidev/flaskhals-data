@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T10:33Z",
+ "uppdaterad": "2027-01-02T10:45Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -3062,16 +3062,6 @@
      "orsak": null
     },
     {
-     "namn": "Arcadis Ost 1",
-     "kraftslag": "vind_hav",
-     "mw": 257,
-     "tillganglig_mw": 0,
-     "status": "still",
-     "slut": "2027-01-02T10:42Z",
-     "typ": "planerat",
-     "orsak": null
-    },
-    {
      "namn": "KW Jänschwalde",
      "kraftslag": "brunkol",
      "mw": 1500,
@@ -3573,6 +3563,13 @@
      "kraftslag": "gas",
      "mw": 260,
      "tillganglig_mw": 260,
+     "status": "drift"
+    },
+    {
+     "namn": "Arcadis Ost 1",
+     "kraftslag": "vind_hav",
+     "mw": 257,
+     "tillganglig_mw": 257,
      "status": "drift"
     },
     {
