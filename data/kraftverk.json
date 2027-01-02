@@ -1,10 +1,22 @@
 {
- "uppdaterad": "2027-01-02T06:14Z",
+ "uppdaterad": "2027-01-02T06:34Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
    "produktion_tid": "2026-12-28T04:00Z",
    "verk": [
+    {
+     "namn": "Harsprånget",
+     "kraftslag": "vattenkraft",
+     "mw": 811,
+     "tillganglig_mw": 0,
+     "status": "still",
+     "slut": "2027-01-02T07:30Z",
+     "typ": "oplanerat",
+     "orsak": "Failure",
+     "alv": "Luleälven",
+     "produktion_mw": 0
+    },
     {
      "namn": "Djupdal",
      "kraftslag": "vind_land",
@@ -44,15 +56,6 @@
      "slut": "2027-01-02T09:00Z",
      "typ": "oplanerat",
      "orsak": "Severe icing conditions"
-    },
-    {
-     "namn": "Harsprånget",
-     "kraftslag": "vattenkraft",
-     "mw": 811,
-     "tillganglig_mw": 811,
-     "status": "drift",
-     "alv": "Luleälven",
-     "produktion_mw": 0
     },
     {
      "namn": "MarkbygdenETT",
@@ -236,7 +239,7 @@
      "mw": 241,
      "tillganglig_mw": 119.0,
      "status": "begransad",
-     "slut": "2027-01-02T07:20Z",
+     "slut": "2027-01-02T08:20Z",
      "typ": "oplanerat",
      "orsak": "Icing condition."
     },
@@ -2973,7 +2976,7 @@
      "mw": 842,
      "tillganglig_mw": 0,
      "status": "still",
-     "slut": "2027-01-02T23:00Z",
+     "slut": "2027-01-03T17:00Z",
      "typ": "planerat",
      "orsak": null
     },
