@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T08:59Z",
+ "uppdaterad": "2027-01-02T09:14Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -4036,6 +4036,17 @@
      "orsak": "Short-term planned outage"
     },
     {
+     "namn": "Płock",
+     "kraftslag": "gas",
+     "mw": 620,
+     "tillganglig_mw": 520.0,
+     "status": "begransad",
+     "slut": "2027-01-02T10:00Z",
+     "typ": "planerat",
+     "orsak": "Non-usable capacity due to power plant equipment failure",
+     "produktion_mw": 267
+    },
+    {
      "namn": "Połaniec",
      "kraftslag": "kol",
      "mw": 1350,
@@ -4070,14 +4081,6 @@
      "mw": 714,
      "tillganglig_mw": 714,
      "status": "drift"
-    },
-    {
-     "namn": "Płock",
-     "kraftslag": "gas",
-     "mw": 620,
-     "tillganglig_mw": 620,
-     "status": "drift",
-     "produktion_mw": 267
     },
     {
      "namn": "EC Siekierki",
