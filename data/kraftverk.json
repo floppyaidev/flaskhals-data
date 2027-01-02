@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2027-01-02T03:14Z",
+ "uppdaterad": "2027-01-02T03:33Z",
  "enhet": "MW",
  "zoner": {
   "SE1": {
@@ -11,7 +11,7 @@
      "mw": 380,
      "tillganglig_mw": 181.0,
      "status": "begransad",
-     "slut": "2027-01-02T07:00Z",
+     "slut": "2027-01-02T11:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
     },
@@ -21,7 +21,7 @@
      "mw": 374,
      "tillganglig_mw": 205.0,
      "status": "begransad",
-     "slut": "2027-01-02T07:00Z",
+     "slut": "2027-01-02T11:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \nDue to forecast uncertainty, the actual unavailability may deviate b"
     },
@@ -31,7 +31,7 @@
      "mw": 270,
      "tillganglig_mw": 96.0,
      "status": "begransad",
-     "slut": "2027-01-02T07:00Z",
+     "slut": "2027-01-02T11:00Z",
      "typ": "oplanerat",
      "orsak": "Reduced production due to icing, and available capacity levels are expected to fluctuate.  \n\nDue to forecast uncertainty, the actual unavailability may deviate "
     },
@@ -231,6 +231,16 @@
    "produktion_tid": "2026-12-28T01:00Z",
    "verk": [
     {
+     "namn": "Turinge",
+     "kraftslag": "vind_land",
+     "mw": 241,
+     "tillganglig_mw": 119.0,
+     "status": "begransad",
+     "slut": "2027-01-02T05:19Z",
+     "typ": "oplanerat",
+     "orsak": "Icing condition."
+    },
+    {
      "namn": "Blaiken",
      "kraftslag": "vind_land",
      "mw": 237,
@@ -312,13 +322,6 @@
      "kraftslag": "vind_land",
      "mw": 249,
      "tillganglig_mw": 249,
-     "status": "drift"
-    },
-    {
-     "namn": "Turinge",
-     "kraftslag": "vind_land",
-     "mw": 241,
-     "tillganglig_mw": 241,
      "status": "drift"
     },
     {
